@@ -75,7 +75,7 @@ class _AchievementTile extends StatelessWidget {
     final scheme = Theme.of(context).colorScheme;
     final text = Theme.of(context).textTheme;
     final done = a.unlocked;
-    final accent = done ? AppColors.ochre : scheme.outline;
+    final accent = done ? ochreOf(context) : scheme.outline;
 
     return Container(
       margin: const EdgeInsets.only(bottom: 8),

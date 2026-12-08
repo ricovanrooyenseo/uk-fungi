@@ -19,6 +19,7 @@ class AboutScreen extends ConsumerWidget {
     final text = Theme.of(context).textTheme;
     final mode = ref.watch(themeModeProvider);
     final motionOn = ref.watch(motionProvider);
+    final highContrast = ref.watch(highContrastProvider);
 
     void open(Widget page) =>
         Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => page));
@@ -60,6 +61,13 @@ class AboutScreen extends ConsumerWidget {
                 ref.read(themeModeProvider.notifier).set(s.first),
           ),
           const SizedBox(height: 4),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text('High contrast'),
+            subtitle: const Text('Stronger text, borders and warning colours'),
+            value: highContrast,
+            onChanged: (v) => ref.read(highContrastProvider.notifier).set(v),
+          ),
           SwitchListTile(
             contentPadding: EdgeInsets.zero,
             title: const Text('Animations'),

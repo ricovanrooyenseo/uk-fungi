@@ -7,6 +7,7 @@ import '../models.dart';
 import '../motion.dart';
 import '../providers.dart';
 import '../theme.dart';
+import '../today_picks.dart';
 import '../widgets.dart';
 import 'species_screen.dart';
 
@@ -24,20 +25,17 @@ class TodayScreen extends ConsumerWidget {
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
 
-    final inSeason = species.where((s) => s.inSeason(now.month)).toList()
-      ..sort((a, b) {
-        final aFound = found.contains(a.id) ? 1 : 0;
-        final bFound = found.contains(b.id) ? 1 : 0;
-        if (aFound != bFound) return aFound - bFound;
-        if (habitat.isNotEmpty) {
-          final aHere = a.habitats.contains(habitat) ? 0 : 1;
-          final bHere = b.habitats.contains(habitat) ? 0 : 1;
-          if (aHere != bHere) return aHere - bHere;
-        }
-        if (a.beginner != b.beginner) return a.beginner ? -1 : 1;
-        return b.records.compareTo(a.records);
-      });
-    final picks = inSeason.take(3).toList();
+    final shuffle = ref.watch(todayShuffleProvider);
+    // A new set each day, and again each time "Show different ones" is tapped.
+    final seed = (now.year - 2020) * 372 + now.month * 31 + now.day + shuffle * 977;
+    final picks = pickToday(
+      all: species,
+      month: now.month,
+      found: found,
+      habitat: habitat,
+      seed: seed,
+    );
+    final dated = picks.where((p) => p.seasonKnown).length;
 
     return ListView(
       padding: const EdgeInsets.fromLTRB(20, 4, 20, 28),
@@ -54,16 +52,38 @@ class TodayScreen extends ConsumerWidget {
               ),
               const SizedBox(height: 4),
               Text(
-                habitat.isEmpty
-                    ? 'Up to three. No pressure.'
-                    : 'Up to three, leaning towards ${habitat.toLowerCase()}.',
+                dated < picks.length
+                    ? (dated == 0
+                        ? 'No recorded season this month, so these are common '
+                            'species to look out for.'
+                        : 'Only $dated ${dated == 1 ? 'has' : 'have'} a recorded '
+                            'season this month. The rest are species we have not '
+                            'dated yet.')
+                    : (habitat.isEmpty
+                        ? 'Up to three. No pressure.'
+                        : 'Up to three, leaning towards ${habitat.toLowerCase()}.'),
                 style: text.bodyLarge?.copyWith(color: scheme.onSurfaceVariant),
               ),
             ],
           ),
         ),
         const SizedBox(height: 14),
-        const FadeSlideIn(index: 1, child: _HabitatNow()),
+        FadeSlideIn(
+          index: 1,
+          child: Wrap(
+            spacing: 8,
+            runSpacing: 4,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              const _HabitatNow(),
+              TextButton.icon(
+                onPressed: () => ref.read(todayShuffleProvider.notifier).next(),
+                icon: const Icon(Icons.shuffle_rounded, size: 18),
+                label: const Text('Show different ones'),
+              ),
+            ],
+          ),
+        ),
         const SizedBox(height: 14),
         if (picks.isEmpty)
           Padding(
@@ -77,7 +97,10 @@ class TodayScreen extends ConsumerWidget {
         for (var i = 0; i < picks.length; i++)
           FadeSlideIn(
             index: i + 1,
-            child: _SeasonCard(species: picks[i]),
+            child: _SeasonCard(
+              species: picks[i].species,
+              seasonKnown: picks[i].seasonKnown,
+            ),
           ),
         const SizedBox(height: 4),
         const DisclaimerLine(),
@@ -87,9 +110,10 @@ class TodayScreen extends ConsumerWidget {
 }
 
 class _SeasonCard extends ConsumerWidget {
-  const _SeasonCard({required this.species});
+  const _SeasonCard({required this.species, required this.seasonKnown});
 
   final Species species;
+  final bool seasonKnown;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -126,8 +150,20 @@ class _SeasonCard extends ConsumerWidget {
             ),
           ),
           const SizedBox(height: 6),
+          if (!seasonKnown)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 4),
+              child: Text(
+                'Season not recorded yet',
+                style: text.labelMedium?.copyWith(color: ochreOf(context)),
+              ),
+            ),
           Text(
-            species.habitat,
+            species.habitat.isNotEmpty
+                ? species.habitat
+                : (species.note.isNotEmpty
+                    ? species.note
+                    : species.habitats.join(' · ')),
             maxLines: 2,
             overflow: TextOverflow.ellipsis,
             style: text.bodyMedium,
@@ -149,9 +185,7 @@ class _HabitatNow extends ConsumerWidget {
     final habitat = ref.watch(habitatNowProvider);
     final scheme = Theme.of(context).colorScheme;
     final set = habitat.isNotEmpty;
-    return Align(
-      alignment: Alignment.centerLeft,
-      child: OutlinedButton.icon(
+    return OutlinedButton.icon(
         style: OutlinedButton.styleFrom(
           foregroundColor: set ? scheme.primary : scheme.onSurfaceVariant,
           side: BorderSide(color: set ? scheme.primary : scheme.outlineVariant),
@@ -165,7 +199,6 @@ class _HabitatNow extends ConsumerWidget {
             ref.read(habitatNowProvider.notifier).set(pick);
           }
         },
-      ),
     );
   }
 }

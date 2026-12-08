@@ -42,7 +42,7 @@ class _HomeShellState extends ConsumerState<HomeShell> {
             tooltip: motionOn ? 'Turn animations off' : 'Turn animations on',
             icon: Icon(
               motionOn ? Icons.auto_awesome_rounded : Icons.auto_awesome_outlined,
-              color: motionOn ? AppColors.ochre : scheme.outline,
+              color: motionOn ? ochreOf(context) : scheme.outline,
             ),
             onPressed: () => ref.read(motionProvider.notifier).toggle(),
           ),

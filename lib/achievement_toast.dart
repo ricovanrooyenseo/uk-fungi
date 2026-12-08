@@ -97,7 +97,7 @@ class _AchievementToastState extends State<_AchievementToast>
                                   decoration: BoxDecoration(
                                     shape: BoxShape.circle,
                                     border: Border.all(
-                                      color: AppColors.ochre
+                                      color: ochreOf(context)
                                           .withAlpha(((1 - pulse) * 140).round()),
                                       width: 2,
                                     ),
@@ -108,11 +108,11 @@ class _AchievementToastState extends State<_AchievementToast>
                                 width: 40,
                                 height: 40,
                                 decoration: BoxDecoration(
-                                  color: AppColors.ochre.withAlpha(36),
+                                  color: ochreOf(context).withAlpha(36),
                                   shape: BoxShape.circle,
                                 ),
                                 child: Icon(widget.a.icon,
-                                    size: 22, color: AppColors.ochre),
+                                    size: 22, color: ochreOf(context)),
                               ),
                             ],
                           ),

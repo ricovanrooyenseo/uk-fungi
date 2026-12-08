@@ -14,6 +14,7 @@ Future<void> main() async {
       overrides: [
         initialThemeModeProvider.overrideWithValue(settings.mode),
         initialOnboardedProvider.overrideWithValue(settings.onboarded),
+        initialHighContrastProvider.overrideWithValue(settings.highContrast),
       ],
       child: const FungiApp(),
     ),
@@ -27,11 +28,12 @@ class FungiApp extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final themeMode = ref.watch(themeModeProvider);
     final onboarded = ref.watch(onboardedProvider);
+    final highContrast = ref.watch(highContrastProvider);
     return MaterialApp(
       title: 'UK Fungi',
       debugShowCheckedModeBanner: false,
-      theme: buildTheme(Brightness.light),
-      darkTheme: buildTheme(Brightness.dark),
+      theme: buildTheme(Brightness.light, highContrast: highContrast),
+      darkTheme: buildTheme(Brightness.dark, highContrast: highContrast),
       themeMode: themeMode,
       // Chrome can briefly report a tiny window while it opens or resizes.
       // Skip drawing then, so layouts never see a zero-width screen.

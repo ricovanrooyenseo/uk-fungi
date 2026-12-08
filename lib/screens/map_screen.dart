@@ -305,7 +305,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
                     decoration: BoxDecoration(
                       border: Border.all(
                         color: placing != null
-                            ? AppColors.ochre
+                            ? ochreOf(context)
                             : (Theme.of(context).brightness == Brightness.dark
                                 ? const Color(0xFF4A5548)
                                 : const Color(0xFF2C2A1C)),

@@ -51,7 +51,8 @@ class HazardBadge extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     if (hazard.isEmpty) return const SizedBox.shrink();
-    final color = hazardColor(hazard, Theme.of(context).brightness);
+    final color = hazardColor(hazard, Theme.of(context).brightness,
+        highContrast: isHighContrast(context));
     final icon = switch (hazard) {
       'Deadly' => Icons.dangerous_rounded,
       'Poisonous' => Icons.warning_amber_rounded,
@@ -201,8 +202,8 @@ class SeasonBar extends ConsumerWidget {
                 ? Container(
                     width: 5,
                     height: 5,
-                    decoration: const BoxDecoration(
-                      color: AppColors.ochre,
+                    decoration: BoxDecoration(
+                      color: ochreOf(context),
                       shape: BoxShape.circle,
                     ),
                   )

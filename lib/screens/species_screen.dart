@@ -147,7 +147,7 @@ class SpeciesScreen extends ConsumerWidget {
                                 mainAxisSize: MainAxisSize.min,
                                 children: [
                                   Icon(Icons.star_rounded,
-                                      size: 16, color: AppColors.ochre),
+                                      size: 16, color: ochreOf(context)),
                                   const SizedBox(width: 3),
                                   Text('Beginner pick', style: text.bodySmall),
                                 ],
@@ -292,7 +292,8 @@ class _Warning extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final red = hazardColor('Deadly', Theme.of(context).brightness);
+    final red = hazardColor('Deadly', Theme.of(context).brightness,
+        highContrast: isHighContrast(context));
     return ClipRRect(
       borderRadius: BorderRadius.circular(10),
       child: IntrinsicHeight(

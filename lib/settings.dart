@@ -6,9 +6,11 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// the wrong theme or the intro screen. Overridden in main().
 final initialThemeModeProvider = Provider<ThemeMode>((ref) => ThemeMode.system);
 final initialOnboardedProvider = Provider<bool>((ref) => true);
+final initialHighContrastProvider = Provider<bool>((ref) => false);
 
 const _themeKey = 'theme_mode_v1';
 const _onboardedKey = 'onboarded_v1';
+const _contrastKey = 'high_contrast_v1';
 
 ThemeMode themeModeFromName(String? name) {
   return switch (name) {
@@ -19,15 +21,17 @@ ThemeMode themeModeFromName(String? name) {
 }
 
 /// Reads the saved settings. Never throws: on any problem, defaults are used.
-Future<({ThemeMode mode, bool onboarded})> loadSettings() async {
+Future<({ThemeMode mode, bool onboarded, bool highContrast})>
+    loadSettings() async {
   try {
     final prefs = await SharedPreferences.getInstance();
     return (
       mode: themeModeFromName(prefs.getString(_themeKey)),
       onboarded: prefs.getBool(_onboardedKey) ?? false,
+      highContrast: prefs.getBool(_contrastKey) ?? false,
     );
   } catch (_) {
-    return (mode: ThemeMode.system, onboarded: false);
+    return (mode: ThemeMode.system, onboarded: false, highContrast: false);
   }
 }
 
@@ -60,3 +64,18 @@ class OnboardedNotifier extends Notifier<bool> {
 
 final onboardedProvider =
     NotifierProvider<OnboardedNotifier, bool>(OnboardedNotifier.new);
+
+/// Stronger text, borders and warning colours, for light and dark.
+class HighContrastNotifier extends Notifier<bool> {
+  @override
+  bool build() => ref.read(initialHighContrastProvider);
+
+  Future<void> set(bool on) async {
+    state = on;
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(_contrastKey, on);
+  }
+}
+
+final highContrastProvider =
+    NotifierProvider<HighContrastNotifier, bool>(HighContrastNotifier.new);

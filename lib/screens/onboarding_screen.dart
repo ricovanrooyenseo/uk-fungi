@@ -205,7 +205,7 @@ class _WelcomePage extends StatelessWidget {
         const SizedBox(height: 16),
         Text(
           'Photograph, do not pick.',
-          style: serif(text.titleMedium?.copyWith(color: AppColors.ochre)),
+          style: serif(text.titleMedium?.copyWith(color: ochreOf(context))),
         ),
       ],
     );
