@@ -63,8 +63,17 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -100,8 +109,20 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -135,8 +156,25 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -322,8 +360,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -359,8 +405,20 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   4,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -441,8 +499,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -477,8 +543,22 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -512,8 +592,25 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   4,
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -547,8 +644,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -583,8 +687,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -619,8 +731,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -654,8 +773,19 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   3,
+   4,
+   5,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -690,8 +820,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -772,8 +910,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -895,8 +1040,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -931,8 +1084,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -966,8 +1127,18 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   5,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1001,8 +1172,14 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1038,8 +1215,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1074,8 +1258,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1155,8 +1347,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1191,8 +1390,21 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1227,8 +1439,24 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1262,8 +1490,23 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1297,8 +1540,18 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   8,
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1332,8 +1585,20 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   1,
+   2,
+   12
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1413,8 +1678,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1449,8 +1721,24 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1484,8 +1772,17 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1519,8 +1816,18 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1555,8 +1862,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1591,8 +1906,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1673,8 +1995,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1708,8 +2037,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1743,8 +2079,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1779,8 +2123,14 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1815,8 +2165,24 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1851,8 +2217,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1887,8 +2261,25 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1922,8 +2313,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1958,8 +2356,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -1994,8 +2400,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2029,8 +2443,22 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   1,
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2065,8 +2493,25 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2100,8 +2545,18 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   8,
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2135,8 +2590,17 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2218,8 +2682,17 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "peak": [
+   8,
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2253,8 +2726,18 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2289,8 +2772,19 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   1,
+   12
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2325,8 +2819,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2361,8 +2863,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2396,8 +2906,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2431,8 +2949,24 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2466,8 +3000,26 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   1,
+   10,
+   11,
+   12
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2501,8 +3053,14 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2536,8 +3094,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2571,8 +3137,28 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2606,8 +3192,27 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2641,8 +3246,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2676,8 +3289,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2712,8 +3333,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2747,8 +3376,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2782,8 +3419,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2818,8 +3462,14 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2853,8 +3503,20 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11,
+   12
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2888,8 +3550,14 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2923,8 +3591,18 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2958,8 +3636,24 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -2993,8 +3687,22 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3028,8 +3736,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3065,8 +3780,18 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3100,8 +3825,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3135,8 +3867,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   4,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3219,8 +3958,17 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3254,8 +4002,17 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3289,8 +4046,28 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3324,8 +4101,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3360,8 +4144,22 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   7,
+   8,
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3396,8 +4194,19 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3432,8 +4241,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3468,8 +4285,30 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3503,8 +4342,17 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3538,8 +4386,19 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3573,8 +4432,19 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3609,8 +4479,20 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3644,8 +4526,17 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3680,8 +4571,23 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3715,8 +4621,26 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   4,
+   8,
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3750,8 +4674,28 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3785,8 +4729,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3820,8 +4772,17 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3856,8 +4817,14 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3891,8 +4858,17 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3926,8 +4902,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3962,8 +4946,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -3997,8 +4989,18 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "peak": [
+   8,
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4032,8 +5034,19 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   8,
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4067,8 +5080,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4103,8 +5124,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4186,8 +5215,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4222,8 +5259,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4257,8 +5302,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4292,8 +5345,17 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4327,8 +5389,17 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4363,8 +5434,17 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4399,8 +5479,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4434,8 +5522,26 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   1,
+   9,
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4469,8 +5575,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4505,8 +5618,25 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   8,
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4540,8 +5670,14 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4576,8 +5712,17 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4612,8 +5757,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4648,8 +5801,14 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4683,8 +5842,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4719,8 +5885,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4799,8 +5972,15 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10,
+   11
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4834,8 +6014,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4870,8 +6058,24 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4906,8 +6110,14 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",
@@ -4942,8 +6152,16 @@
   "status": "Draft",
   "features": "",
   "lookalikes": "",
-  "months": [],
-  "peak": [],
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
+   9,
+   10
+  ],
   "habitat": "",
   "trees": "",
   "frequency": "",

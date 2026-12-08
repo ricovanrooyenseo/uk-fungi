@@ -39,6 +39,22 @@ for n, line in enumerate((DATA / "pilot_entries.txt").read_text(encoding="utf-8"
     pilot[sci] = dict(features=feat, lookalikes=look, months=months(mon), peak=months(peak),
                       habitat=hab, trees=trees, frequency=freq)
 
+# Seasons derived from GBIF UK records by month (tool/data/gbif_months.json).
+# A month counts as "recorded" when it has at least 10% of the busiest month's records,
+# and as "peak" at 55% or more. Hand-written pilot entries always win over these.
+SEASON_MIN, PEAK_MIN = 0.10, 0.55
+gbif_path = DATA / "gbif_months.json"
+gbif_months = json.loads(gbif_path.read_text(encoding="utf-8")) if gbif_path.exists() else {}
+
+
+def derive_season(counts):
+    top = max(counts)
+    if top <= 0:
+        return [], []
+    return ([i + 1 for i, c in enumerate(counts) if c >= SEASON_MIN * top],
+            [i + 1 for i, c in enumerate(counts) if c >= PEAK_MIN * top])
+
+
 credits_path = ROOT / "assets" / "photos" / "credits.json"
 credits = json.loads(credits_path.read_text(encoding="utf-8")) if credits_path.exists() else {}
 
@@ -60,6 +76,8 @@ with open(DATA / "uk_fungi_shortlist.csv", newline="", encoding="utf-8") as fh:
         )
         if sci in pilot:
             entry.update(pilot.pop(sci))
+        elif sci in gbif_months and len(gbif_months[sci]) == 12:
+            entry["months"], entry["peak"] = derive_season(gbif_months[sci])
         species.append(entry)
 
 if pilot:
@@ -68,5 +86,5 @@ if pilot:
 out = ROOT / "assets" / "species.json"
 out.parent.mkdir(exist_ok=True)
 out.write_text(json.dumps(species, ensure_ascii=False, indent=1), encoding="utf-8")
-print(f"Wrote {len(species)} species ({sum(1 for s in species if s['months'])} with detail, "
+print(f"Wrote {len(species)} species ({sum(1 for s in species if s['months'])} with a season, "
       f"{sum(1 for s in species if s['photos'])} with photos) to {out}")

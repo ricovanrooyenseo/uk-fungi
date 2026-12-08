@@ -26,7 +26,7 @@ A quiet naturalist field guide: warm paper, ink, deep green, one ochre accent. P
 - **Settings and about** also holds Appearance (Auto / Light / Dark, remembered), the animations switch, the full *dangerous ones* list (Deadly, then Poisonous) and Credits.
 - **Credits** lists every photo's photographer, licence and link (tap to copy the link) from `assets/species.json`, and the map data credits. If the accurate map is not built, it says the map is hand-drawn instead. Run `python tool/build_seed.py` first so photos are in the data.
 - **High contrast** (in Settings and about) gives stronger text, borders and warning colours in both light and dark.
-- **Today's three picks** change each day, follow the habitat you choose, and **Show different ones** reshuffles them. Species with no recorded season yet are only used to top up, and are marked *Season not recorded yet*. Deadly and controlled-substance species are never suggested there.
+- **Today's three picks** change each day, follow the habitat you choose, and **Show different ones** reshuffles them. Species with no recorded season yet (now 223 of 363) are only used to top up, and are marked *Season not recorded yet*. Deadly and controlled-substance species are never suggested there.
 - **Dark mode** uses a deep green-black with soft off-white ink. Hazard colours get lighter tones in dark so they stay readable. The pixel map keeps its daylight colours.
 
 ## Adding photos
@@ -45,7 +45,7 @@ Check the licences before release; this script does not do your legal checking f
 
 - **Today:** up to three species in season this month, each with a photo and one Found it button.
 - **Checklist:** all 363 species as a picture grid, progress ring, search, filters (In season, Not found yet, Beginner picks). Found species are in full colour with a tick, unfound ones are soft.
-- **Species:** hazard badge, what to look for, 12-month season bar, habitat and trees, look-alike warning, Found it button. Only the 20 pilot species have full notes; the rest show name, group, hazard and a short note.
+- **Species:** hazard badge, what to look for, 12-month season bar, habitat and trees, look-alike warning, Found it button. A **Read more** block links to Wikipedia, GBIF and iNaturalist, built from the scientific name (`lib/read_more.dart`, uses the `url_launcher` package). Only the 20 pilot species have full notes, and 120 more have a season worked out from GBIF month counts (`tool/data/gbif_months.json`, rule in `tool/build_seed.py`); the rest show name, group, hazard and a short note.
 - **My finds:** timeline of finds, swipe to remove, Undo on everything. Each find can have a habitat and a map pin.
 - **Map:** a hand-drawn pixel map of Great Britain and Ireland (original art, inspired by classic adventure-game overworlds). Tap "Place a pin", pick a find, tap land. Pins are joined by a trail in the order you found things. "Fog" hides the places you have not been. Illustrative only, not for navigation. Pinch to zoom: from about 2x the map switches to a finer layer (a rougher coast, islands, rivers and lakes, small trees, hills and mountains, houses for towns), and names fade in as you zoom (countries and seas first, then cities, towns, and named woods like the New Forest). Pins shrink as you zoom so they never cover the detail.
 - **Achievements:** worked out from your finds list (nothing extra is saved, no streaks, none for dangerous species). A small toast slides in when you earn one.

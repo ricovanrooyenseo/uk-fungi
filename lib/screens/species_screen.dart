@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../found_button.dart';
 import '../models.dart';
 import '../motion.dart';
+import '../read_more.dart';
 import '../theme.dart';
 import '../widgets.dart';
 import 'photo_viewer.dart';
@@ -225,6 +226,8 @@ class SpeciesScreen extends ConsumerWidget {
                       )),
                     ],
                   ],
+                  const _Rule(),
+                  step(ReadMoreSection(species)),
                   const _Rule(),
                   step(const DisclaimerLine()),
                 ],

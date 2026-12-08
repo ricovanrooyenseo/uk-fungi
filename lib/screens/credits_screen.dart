@@ -82,7 +82,12 @@ class CreditsScreen extends ConsumerWidget {
                       'Species names, seasons, habitats and notes are a draft '
                       'and have not been reviewed by an expert. Hazard labels '
                       'are a warning only. There is no photo identification '
-                      'and no edible or safe label, on purpose.',
+                      'and no edible or safe label, on purpose.\n\n'
+                      'Many seasons are worked out from the months in which '
+                      'people recorded each species in the UK, using '
+                      'occurrence records from GBIF (gbif.org). That shows '
+                      'when a species gets recorded, not exactly when it '
+                      'fruits, so treat it as a rough guide.',
                       style: text.bodyMedium?.copyWith(height: 1.4),
                     ),
                     const SizedBox(height: 12),
