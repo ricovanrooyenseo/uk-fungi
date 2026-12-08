@@ -19,6 +19,14 @@ class PhotoInfo {
       );
 }
 
+/// A short label and value, such as Size: Cap 5 to 10 cm.
+class QuickFact {
+  const QuickFact(this.label, this.value);
+
+  final String label;
+  final String value;
+}
+
 class Species {
   const Species({
     required this.id,
@@ -39,6 +47,9 @@ class Species {
     required this.frequency,
     required this.photos,
     this.habitats = const [],
+    this.spot = const [],
+    this.facts = const [],
+    this.hook = '',
   });
 
   final String id;
@@ -59,8 +70,13 @@ class Species {
   final String frequency;
   final List<PhotoInfo> photos;
   final List<String> habitats; // draft habitat tags, names from habitats.dart
+  final List<String> spot; // three short recognition clues (draft)
+  final List<QuickFact> facts; // size, grows on, smell (draft)
+  final String hook; // one memorable line
 
   bool get hasDetail => features.isNotEmpty;
+
+  bool get hasQuickNotes => spot.isNotEmpty || hook.isNotEmpty;
 
   PhotoInfo? get photo => photos.isEmpty ? null : photos.first;
 
@@ -84,6 +100,11 @@ class Species {
         trees: j['trees'] as String,
         frequency: j['frequency'] as String,
         habitats: ((j['habitats'] as List?) ?? const []).cast<String>(),
+        spot: ((j['spot'] as List?) ?? const []).cast<String>(),
+        facts: ((j['facts'] as List?) ?? const [])
+            .map((f) => QuickFact((f as List)[0] as String, f[1] as String))
+            .toList(),
+        hook: (j['hook'] as String?) ?? '',
         photos: ((j['photos'] as List?) ?? const [])
             .cast<Map<String, dynamic>>()
             .map(PhotoInfo.fromJson)

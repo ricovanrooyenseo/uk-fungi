@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../found_button.dart';
 import '../models.dart';
 import '../motion.dart';
+import '../quick_notes.dart';
 import '../read_more.dart';
 import '../theme.dart';
 import '../widgets.dart';
@@ -161,6 +162,18 @@ class SpeciesScreen extends ConsumerWidget {
                   if (hasWarning && warningText.isNotEmpty) ...[
                     const SizedBox(height: 18),
                     step(_Warning(text: warningText)),
+                  ],
+                  if (species.hasQuickNotes) ...[
+                    if (species.hook.isNotEmpty) ...[
+                      const SizedBox(height: 18),
+                      step(HookLine(species.hook)),
+                    ],
+                    const SizedBox(height: 18),
+                    step(QuickFacts(species)),
+                    if (species.spot.isNotEmpty) ...[
+                      const _Rule(),
+                      step(SpotInThree(species.spot)),
+                    ],
                   ],
                   if (species.hasDetail) ...[
                     const _Rule(),

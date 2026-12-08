@@ -1,0 +1,910 @@
+{
+ "Trametes versicolor": {
+  "spot": [
+   "Thin, wavy, fan-shaped brackets",
+   "Colour rings across each fan",
+   "Tiny pores underneath, no gills"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Fans 3 to 8 cm across"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood logs and stumps, in layers"
+   ]
+  ],
+  "hook": "No two are the same colour, but every one looks like a tiny turkey's tail."
+ },
+ "Hypholoma fasciculare": {
+  "spot": [
+   "Grows in dense clumps on wood",
+   "Sulphur-yellow cap, orange-brown in the middle",
+   "Gills go from yellow to olive"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 7 cm"
+   ],
+   [
+    "Grows on",
+    "Dead wood, stumps and buried roots"
+   ]
+  ],
+  "hook": "It fruits in almost every month of the year, even in winter."
+ },
+ "Xylaria hypoxylon": {
+  "spot": [
+   "Black, antler-like branching sticks",
+   "White powdery tips when young",
+   "Tough and woody, not soft"
+  ],
+  "facts": [
+   [
+    "Size",
+    "3 to 8 cm tall"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood stumps and logs"
+   ]
+  ],
+  "hook": "Looks like a snuffed-out candle wick, or a tiny set of antlers."
+ },
+ "Auricularia auricula-judae": {
+  "spot": [
+   "Floppy, ear-shaped, rubbery lobes",
+   "Brown, with a fine velvety outside",
+   "Often on elder branches"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Ears 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Elder, sometimes other hardwoods"
+   ]
+  ],
+  "hook": "It dries to a hard black crisp, then swells back up when it rains."
+ },
+ "Fomitopsis betulina": {
+  "spot": [
+   "Smooth, rounded bracket, only on birch",
+   "Pale brown top, white underneath",
+   "Thick, with a rubbery feel"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 10 to 20 cm across"
+   ],
+   [
+    "Grows on",
+    "Birch (living, dying or dead)"
+   ]
+  ],
+  "hook": "Otzi, the 5,000-year-old ice mummy, was found carrying pieces of it."
+ },
+ "Amanita muscaria": {
+  "spot": [
+   "Bright red cap with white flecks",
+   "White gills and a ring on the stem",
+   "Swollen bulb at the base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 8 to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under birch and pine"
+   ]
+  ],
+  "hook": "The white flecks are scraps of the 'egg' it hatched from, and rain can wash them off."
+ },
+ "Rhytisma acerinum": {
+  "spot": [
+   "Shiny black blotches on sycamore leaves",
+   "Often a yellow halo round each blotch",
+   "Easy to find from late summer"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Blotches 1 to 2 cm across"
+   ],
+   [
+    "Grows on",
+    "Sycamore and other maple leaves"
+   ]
+  ],
+  "hook": "A leaf disease, not a mushroom. It does badly in polluted air, so it is a sign of clean air."
+ },
+ "Daedaleopsis confragosa": {
+  "spot": [
+   "Brown-and-grey bracket, zoned like tree rings",
+   "Pores underneath",
+   "Scratch the pores and they turn pink"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 5 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Dead willow and other hardwoods"
+   ]
+  ],
+  "hook": "Rub the underside and it blushes pink."
+ },
+ "Daldinia concentrica": {
+  "spot": [
+   "Hard, shiny black lumps, like burnt buns",
+   "Looks like coal on a branch",
+   "Cut open: silvery rings inside"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Lumps 2 to 9 cm"
+   ],
+   [
+    "Grows on",
+    "Dead ash, mostly"
+   ]
+  ],
+  "hook": "Folklore says to carry one in your pocket to ward off cramp."
+ },
+ "Scleroderma citrinum": {
+  "spot": [
+   "Hard, warty, yellow-brown ball",
+   "Cut open: dark purple-black inside",
+   "Thick skin, almost no stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "5 to 10 cm across"
+   ],
+   [
+    "Grows on",
+    "Soil in woods and heaths, often by paths"
+   ]
+  ],
+  "hook": "Looks like a puffball but is not one. The thick skin and dark inside give it away."
+ },
+ "Coprinus comatus": {
+  "spot": [
+   "Tall white, shaggy-scaled, bullet-shaped cap",
+   "Edges turn black and drip",
+   "Slim white stem with a loose ring"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Up to 15 cm tall"
+   ],
+   [
+    "Grows on",
+    "Grass, verges and disturbed ground"
+   ]
+  ],
+  "hook": "It dissolves itself into black ink within hours of opening."
+ },
+ "Lycoperdon perlatum": {
+  "spot": [
+   "Pear-shaped, white to pale brown",
+   "Small spines that rub off",
+   "Solid white inside when young"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Up to 7 cm tall"
+   ],
+   [
+    "Grows on",
+    "Soil on woodland floors and paths"
+   ]
+  ],
+  "hook": "When ripe, a hole opens on top and spores puff out like smoke."
+ },
+ "Gliophorus psittacinus": {
+  "spot": [
+   "Slimy, bright green cap when young",
+   "Fades to yellow, pink and orange",
+   "Waxy gills, slimy stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Old, unfertilised grassland"
+   ]
+  ],
+  "hook": "It starts out parrot-green and fades as it ages."
+ },
+ "Armillaria mellea": {
+  "spot": [
+   "Honey-coloured caps in big clumps",
+   "A ring on the stem",
+   "Black bootlace strands under the bark"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Base of living or dead trees"
+   ]
+  ],
+  "hook": "Its black 'bootlaces' creep through the soil to reach new trees."
+ },
+ "Apioperdon pyriforme": {
+  "spot": [
+   "Pear-shaped puffballs in tight clusters",
+   "Growing on rotten wood, not soil",
+   "White root-like strands at the base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "2 to 4.5 cm"
+   ],
+   [
+    "Grows on",
+    "Rotting stumps and logs"
+   ]
+  ],
+  "hook": "Most puffballs grow in soil. This one grows on wood."
+ },
+ "Phallus impudicus": {
+  "spot": [
+   "Smell first: strong, rotting-meat stench",
+   "White 'egg' hatches into a tall pale stalk",
+   "Slimy olive-green cap, covered in flies"
+  ],
+  "facts": [
+   [
+    "Size",
+    "10 to 20 cm tall"
+   ],
+   [
+    "Grows on",
+    "Leaf litter in woods and gardens"
+   ],
+   [
+    "Smell",
+    "Rotting meat, carries a long way"
+   ]
+  ],
+  "hook": "It grows from a soft white egg in a few hours, and the smell calls in flies to spread its spores."
+ },
+ "Laccaria amethystina": {
+  "spot": [
+   "Vivid purple all over when fresh",
+   "Thick, widely spaced gills",
+   "Fades to dull pale brown as it dries"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in woods, often beech and oak"
+   ]
+  ],
+  "hook": "It fades when it dries out, so the colour deceives you."
+ },
+ "Nectria cinnabarina": {
+  "spot": [
+   "Tiny pink-orange pimples, packed together",
+   "On dead twigs and branches",
+   "Like drops of coral paint on bark"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Pimples 1 to 2 mm"
+   ],
+   [
+    "Grows on",
+    "Dead twigs and branches"
+   ]
+  ],
+  "hook": "Tiny, but easy to find: coral-coloured dots on bare winter twigs."
+ },
+ "Cerioporus squamosus": {
+  "spot": [
+   "Big, flat, fan-shaped bracket with brown scales",
+   "Honeycomb pores underneath",
+   "Short, fat stem with a black base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Up to 60 cm across"
+   ],
+   [
+    "Grows on",
+    "Living and dead hardwoods, such as sycamore and elm"
+   ]
+  ],
+  "hook": "Named after the dryads (tree spirits), who could use the big flat cap as a saddle."
+ },
+ "Tremella mesenterica": {
+  "spot": [
+   "Bright yellow, wobbly, brain-like folds",
+   "Soft and jelly-like",
+   "On dead branches"
+  ],
+  "facts": [
+   [
+    "Size",
+    "2 to 7 cm"
+   ],
+   [
+    "Grows on",
+    "Dead twigs and branches"
+   ]
+  ],
+  "hook": "In dry weather it shrivels to a tiny orange crust, then plumps up again in the wet."
+ },
+ "Laetiporus sulphureus": {
+  "spot": [
+   "Shelves of bright yellow and orange",
+   "Soft and thick, in overlapping tiers",
+   "Pores underneath, no gills"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Shelves 10 to 40 cm across"
+   ],
+   [
+    "Grows on",
+    "Oak, cherry, willow and yew, living or dead"
+   ]
+  ],
+  "hook": "One clump can weigh several kilos, and it fades to pale chalk with age."
+ },
+ "Dacrymyces stillatus": {
+  "spot": [
+   "Tiny orange jelly blobs",
+   "On damp dead wood, often fence posts",
+   "Dries to a thin orange crust"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Blobs 2 to 5 mm"
+   ],
+   [
+    "Grows on",
+    "Damp dead wood"
+   ]
+  ],
+  "hook": "Rain turns the dry crusts back into little golden drops."
+ },
+ "Calocera viscosa": {
+  "spot": [
+   "Bright yellow-orange, antler-like branches",
+   "Tough and rubbery, not brittle",
+   "Grows from buried conifer wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "3 to 8 cm tall"
+   ],
+   [
+    "Grows on",
+    "Conifer stumps and buried roots"
+   ]
+  ],
+  "hook": "Like a tiny set of golden antlers poking up from the ground."
+ },
+ "Hygrocybe coccinea": {
+  "spot": [
+   "Deep scarlet, bell-shaped cap",
+   "Waxy look and feel",
+   "Waxy, thick gills"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1.5 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Old, unfertilised grassland"
+   ]
+  ],
+  "hook": "Waxcaps vanish when a field is fertilised or ploughed, so finding them is a sign of ancient grassland."
+ },
+ "Boletus edulis": {
+  "spot": [
+   "Fat, bun-brown, rounded cap",
+   "Sponge-like pores, white then olive-yellow",
+   "Thick stem with a fine white net near the top"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 7 to 25 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under beech, oak, spruce and pine"
+   ]
+  ],
+  "hook": "Named for its bun-shaped cap. In Italy it is called porcino, which means 'little pig'."
+ },
+ "Imleria badia": {
+  "spot": [
+   "Chestnut-brown, smooth cap",
+   "Pores underneath, pale yellow",
+   "Pores bruise blue-green when pressed"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 14 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine and spruce, sometimes oak"
+   ]
+  ],
+  "hook": "Press the pores and a blue-green bruise spreads within a minute."
+ },
+ "Fistulina hepatica": {
+  "spot": [
+   "Looks like a raw tongue or steak",
+   "Fleshy, red, on oak or sweet chestnut",
+   "Cut flesh is marbled and oozes red"
+  ],
+  "facts": [
+   [
+    "Size",
+    "10 to 25 cm"
+   ],
+   [
+    "Grows on",
+    "Oak and sweet chestnut"
+   ]
+  ],
+  "hook": "Cut it and it bleeds red juice, like raw meat."
+ },
+ "Oudemansiella mucida": {
+  "spot": [
+   "Glossy white cap, almost see-through",
+   "Slimy, in groups high on beech",
+   "Slim stem with a ring"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Beech trunks and fallen branches"
+   ]
+  ],
+  "hook": "It looks like porcelain, but it is coated in slime."
+ },
+ "Tricholomopsis rutilans": {
+  "spot": [
+   "Plum-purple cap covered in tiny scales",
+   "Custard-yellow gills",
+   "Grows on conifer stumps"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Conifer stumps and logs, often pine"
+   ]
+  ],
+  "hook": "Named for plum-coloured caps over custard-yellow gills."
+ },
+ "Meripilus giganteus": {
+  "spot": [
+   "Huge rosette of overlapping brown fans",
+   "Turns black where touched or damaged",
+   "At the base of a beech tree"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Clump up to 80 cm across"
+   ],
+   [
+    "Grows on",
+    "Base of beech and other hardwoods"
+   ]
+  ],
+  "hook": "It fruits at the foot of a tree, which can be a clue that the roots are rotting."
+ },
+ "Clavulinopsis helvola": {
+  "spot": [
+   "Bright yellow, thin and unbranched",
+   "Slender club or spindle shape",
+   "In grass or moss"
+  ],
+  "facts": [
+   [
+    "Size",
+    "4 to 8 cm tall"
+   ],
+   [
+    "Grows on",
+    "Soil in grassland and mossy woods"
+   ]
+  ],
+  "hook": "It fruits late in the year, often in the same fields as waxcaps."
+ },
+ "Coprinellus disseminatus": {
+  "spot": [
+   "Hundreds of tiny, pale bell-shaped caps",
+   "Grooved caps, greyer in the middle",
+   "On stumps, in dense crowds"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Caps 0.5 to 1.5 cm"
+   ],
+   [
+    "Grows on",
+    "Old stumps and buried roots"
+   ]
+  ],
+  "hook": "One stump can carry thousands of caps, and they hardly turn to ink like their cousins."
+ },
+ "Macrolepiota procera": {
+  "spot": [
+   "Very tall stem with a snakeskin pattern",
+   "Big cap with shaggy scales and a central bump",
+   "Double ring that slides on the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 10 to 25 cm, stem up to 30 cm"
+   ],
+   [
+    "Grows on",
+    "Grassy places, wood edges and clearings"
+   ]
+  ],
+  "hook": "The cap can be as wide as a dinner plate."
+ },
+ "Exidia glandulosa": {
+  "spot": [
+   "Black, glossy jelly blobs that merge",
+   "Wrinkled and brain-like",
+   "On fallen oak or hazel branches"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Blobs 1 to 5 cm, merging"
+   ],
+   [
+    "Grows on",
+    "Fallen oak and hazel branches"
+   ]
+  ],
+  "hook": "Named witches' butter for its shiny black, buttery look."
+ },
+ "Ascocoryne sarcoides": {
+  "spot": [
+   "Purple jelly cushions or small cups",
+   "Tiny, in groups",
+   "On dead hardwood stumps, esp. beech"
+  ],
+  "facts": [
+   [
+    "Size",
+    "0.5 to 2 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood stumps and logs"
+   ]
+  ],
+  "hook": "It has two looks: purple jelly lumps first, then little cups."
+ },
+ "Xylaria polymorpha": {
+  "spot": [
+   "Black, finger-like clubs poking from wood",
+   "Rough, dull surface",
+   "Cut open: white inside, thin black skin"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Fingers 3 to 8 cm tall"
+   ],
+   [
+    "Grows on",
+    "Base of beech stumps and dead hardwood"
+   ]
+  ],
+  "hook": "Looks like a buried hand reaching up from the ground."
+ },
+ "Chlorociboria aeruginascens": {
+  "spot": [
+   "Tiny blue-green cups",
+   "Blue-green stained wood is the giveaway",
+   "On fallen oak"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cups 3 to 8 mm"
+   ],
+   [
+    "Grows on",
+    "Fallen oak branches and logs"
+   ]
+  ],
+  "hook": "The stain it leaves in the wood was used in Tunbridge ware, a kind of inlaid woodwork."
+ },
+ "Fomes fomentarius": {
+  "spot": [
+   "Hoof-shaped, hard grey bracket",
+   "Thick, with a hard crust and ridges",
+   "On birch or beech"
+  ],
+  "facts": [
+   [
+    "Size",
+    "10 to 40 cm"
+   ],
+   [
+    "Grows on",
+    "Birch and beech"
+   ]
+  ],
+  "hook": "Also called tinder fungus: people once used it to carry fire."
+ },
+ "Marasmius rotula": {
+  "spot": [
+   "Tiny white, ribbed parachute cap",
+   "Black, hair-thin stem",
+   "Gills joined to a ring, like a collar"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 1.5 cm"
+   ],
+   [
+    "Grows on",
+    "Fallen twigs and woody litter in woods"
+   ]
+  ],
+  "hook": "The gills attach to a small ring, like the lines of a parachute."
+ },
+ "Clavulina coralloides": {
+  "spot": [
+   "White to cream coral-like branches",
+   "Frilly, crested tips",
+   "On the ground in woodland"
+  ],
+  "facts": [
+   [
+    "Size",
+    "3 to 8 cm tall"
+   ],
+   [
+    "Grows on",
+    "Woodland soil"
+   ]
+  ],
+  "hook": "It looks like a piece of sea coral, but it grows on a woodland floor."
+ },
+ "Ganoderma applanatum": {
+  "spot": [
+   "Big, flat, woody bracket, grey-brown",
+   "White pores underneath, turning brown when scratched",
+   "Brown spore dust on nearby leaves"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Up to 50 cm across"
+   ],
+   [
+    "Grows on",
+    "Living and dead hardwoods, esp. beech"
+   ]
+  ],
+  "hook": "Scratch the white underside and the drawing stays. Artists have etched pictures into it."
+ },
+ "Mycena haematopus": {
+  "spot": [
+   "Burgundy red-brown, bell-shaped cap",
+   "Snap the stem: dark red juice",
+   "Small clumps on dead wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3.5 cm"
+   ],
+   [
+    "Grows on",
+    "Rotting hardwood stumps and logs"
+   ]
+  ],
+  "hook": "Snap the stem and it bleeds dark red."
+ },
+ "Hydnum repandum": {
+  "spot": [
+   "Pale orange-cream, irregular cap",
+   "Soft spines, not gills, underneath",
+   "Short, often off-centre stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in woods, under beech, oak and pine"
+   ]
+  ],
+  "hook": "Turn it over: it has spines where other mushrooms have gills."
+ },
+ "Aleuria aurantia": {
+  "spot": [
+   "Bright orange, wavy-edged cup",
+   "Pale and slightly furry outside",
+   "No stem, sits flat on the ground"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cups 2 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Bare soil, gravel paths and verges"
+   ]
+  ],
+  "hook": "It looks just like orange peel dropped on the ground."
+ },
+ "Geastrum triplex": {
+  "spot": [
+   "A round spore ball sitting in a star",
+   "Outer skin splits into a collar",
+   "Small hole on top of the ball"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Open star 5 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter in woods"
+   ]
+  ],
+  "hook": "Earthstars start as a round ball, then split open into a star as they ripen."
+ },
+ "Auricularia mesenterica": {
+  "spot": [
+   "Wavy, leathery shelf, hairy on top",
+   "Ribbed purple-grey underside",
+   "Tough and rubbery, in tiers"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Shelves 3 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood, esp. elm"
+   ]
+  ],
+  "hook": "The underside looks like the stomach lining called tripe."
+ },
+ "Scutellinia scutellata": {
+  "spot": [
+   "Tiny bright red-orange cup",
+   "Dark hairs round the rim, like eyelashes",
+   "On damp rotten wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cups 3 to 10 mm"
+   ],
+   [
+    "Grows on",
+    "Damp rotten wood and wet soil"
+   ]
+  ],
+  "hook": "A hand lens shows the eyelashes properly, and they are how it got its name."
+ },
+ "Mutinus caninus": {
+  "spot": [
+   "Thin, pale, finger-like stalk",
+   "Orange-red tip with dark olive slime",
+   "Hatches from a half-buried pale egg"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Up to 10 cm tall"
+   ],
+   [
+    "Grows on",
+    "Leaf litter and rotting wood"
+   ],
+   [
+    "Smell",
+    "Faint, much weaker than the stinkhorn"
+   ]
+  ],
+  "hook": "A smaller, much less smelly cousin of the stinkhorn."
+ },
+ "Clavaria fragilis": {
+  "spot": [
+   "Thin white spindles in tufts",
+   "Unbranched, hollow and fragile",
+   "Often in grassland with waxcaps"
+  ],
+  "facts": [
+   [
+    "Size",
+    "2 to 7 cm tall"
+   ],
+   [
+    "Grows on",
+    "Old grassland and mossy lawns"
+   ]
+  ],
+  "hook": "Like a patch of tiny white fingers poking up through the grass."
+ },
+ "Coprinopsis picacea": {
+  "spot": [
+   "White patches on a dark grey cap",
+   "Egg-shaped, then bell-shaped cap",
+   "Gills turn ink-black with age"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 8 cm, stem up to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in beech woods, often on chalk"
+   ]
+  ],
+  "hook": "Named for the magpie: the white veil patches stay on the cap."
+ }
+}

@@ -55,6 +55,11 @@ def derive_season(counts):
             [i + 1 for i, c in enumerate(counts) if c >= PEAK_MIN * top])
 
 
+# Short, scannable notes (spot it in 3, quick facts, fun hook), written in
+# tool/data/make_quick_notes.py. Draft and unreviewed, like everything else.
+quick_path = DATA / "quick_notes.json"
+quick_notes = json.loads(quick_path.read_text(encoding="utf-8")) if quick_path.exists() else {}
+
 credits_path = ROOT / "assets" / "photos" / "credits.json"
 credits = json.loads(credits_path.read_text(encoding="utf-8")) if credits_path.exists() else {}
 
@@ -78,7 +83,12 @@ with open(DATA / "uk_fungi_shortlist.csv", newline="", encoding="utf-8") as fh:
             entry.update(pilot.pop(sci))
         elif sci in gbif_months and len(gbif_months[sci]) == 12:
             entry["months"], entry["peak"] = derive_season(gbif_months[sci])
+        if sci in quick_notes:
+            entry.update(quick_notes.pop(sci))
         species.append(entry)
+
+if quick_notes:
+    sys.exit(f"Quick notes for species missing from shortlist: {sorted(quick_notes)}")
 
 if pilot:
     sys.exit(f"Pilot species missing from shortlist: {sorted(pilot)}")
@@ -87,4 +97,4 @@ out = ROOT / "assets" / "species.json"
 out.parent.mkdir(exist_ok=True)
 out.write_text(json.dumps(species, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"Wrote {len(species)} species ({sum(1 for s in species if s['months'])} with a season, "
-      f"{sum(1 for s in species if s['photos'])} with photos) to {out}")
+      f"{sum(1 for s in species if s['photos'])} with photos, {sum(1 for s in species if s.get('spot'))} with quick notes) to {out}")
