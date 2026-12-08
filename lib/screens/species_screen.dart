@@ -6,6 +6,7 @@ import '../models.dart';
 import '../motion.dart';
 import '../theme.dart';
 import '../widgets.dart';
+import 'photo_viewer.dart';
 
 /// Opens a species with a soft fade, while its picture grows from the tile.
 Future<void> openSpecies(BuildContext context, Species s, String heroTag) {
@@ -66,21 +67,39 @@ class SpeciesScreen extends ConsumerWidget {
               background: Stack(
                 fit: StackFit.expand,
                 children: [
-                  SpeciesPhoto(species: species, heroTag: heroTag, radius: 0),
-                  const DecoratedBox(
-                    decoration: BoxDecoration(
-                      gradient: LinearGradient(
-                        begin: Alignment.topCenter,
-                        end: Alignment.bottomCenter,
-                        colors: [Color(0x00000000), Color(0x66000000)],
-                        stops: [0.6, 1],
+                  GestureDetector(
+                    behavior: HitTestBehavior.opaque,
+                    onTap: photo == null
+                        ? null
+                        : () => openPhotoViewer(context, species),
+                    child: SpeciesPhoto(
+                        species: species, heroTag: heroTag, radius: 0),
+                  ),
+                  const IgnorePointer(
+                    child: DecoratedBox(
+                      decoration: BoxDecoration(
+                        gradient: LinearGradient(
+                          begin: Alignment.topCenter,
+                          end: Alignment.bottomCenter,
+                          colors: [Color(0x00000000), Color(0x66000000)],
+                          stops: [0.6, 1],
+                        ),
                       ),
                     ),
                   ),
+                  if (photo != null)
+                    const Positioned(
+                      right: 12,
+                      bottom: 8,
+                      child: IgnorePointer(
+                        child: Icon(Icons.fullscreen_rounded,
+                            color: Colors.white70, size: 24),
+                      ),
+                    ),
                   if (photo != null && photo.credit.isNotEmpty)
                     Positioned(
                       left: 16,
-                      right: 16,
+                      right: 48,
                       bottom: 10,
                       child: Text(
                         '${photo.credit} · ${photo.licence}',
@@ -273,7 +292,7 @@ class _Warning extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const red = Color(0xFFB3261E);
+    final red = hazardColor('Deadly', Theme.of(context).brightness);
     return ClipRRect(
       borderRadius: BorderRadius.circular(10),
       child: IntrinsicHeight(
@@ -288,7 +307,7 @@ class _Warning extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    const Text(
+                    Text(
                       'LOOK-ALIKES',
                       style: TextStyle(
                         color: red,

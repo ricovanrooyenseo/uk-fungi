@@ -250,12 +250,8 @@ class _HazardDot extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final color = switch (hazard) {
-      'Deadly' => const Color(0xFFB3261E),
-      'Poisonous' => const Color(0xFFB4570A),
-      'Caution' => const Color(0xFF8A6A12),
-      _ => const Color(0xFF6B4C9A),
-    };
+    // The dot sits on a photo, so it keeps the stronger light-mode tones.
+    final color = hazardColor(hazard, Brightness.light);
     return Container(
       width: 22,
       height: 22,

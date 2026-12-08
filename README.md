@@ -20,6 +20,13 @@ A quiet naturalist field guide: warm paper, ink, deep green, one ochre accent. P
 - **Motion kept small:** a soft fade-in, pictures that grow into the detail page, a season bar that fades in month by month, a thin progress bar that only fills, and a tiny squeeze on Found it.
 - **Animations switch:** the sparkle button in the top bar turns all of it off. It is also off if the phone asks for reduced motion.
 
+## Intro, settings and credits
+
+- **First launch** shows three short pages: welcome, *Know the dangerous ones* (the Deadly species with photos, tap one to open it) and how it works. It is saved as seen (`onboarded_v1`). **Settings and about** (the cog in the top bar) can show it again.
+- **Settings and about** also holds Appearance (Auto / Light / Dark, remembered), the animations switch, the full *dangerous ones* list (Deadly, then Poisonous) and Credits.
+- **Credits** lists every photo's photographer, licence and link (tap to copy the link) from `assets/species.json`, and the map data credits. If the accurate map is not built, it says the map is hand-drawn instead. Run `python tool/build_seed.py` first so photos are in the data.
+- **Dark mode** uses a deep green-black with soft off-white ink. Hazard colours get lighter tones in dark so they stay readable. The pixel map keeps its daylight colours.
+
 ## Adding photos
 
 Needs Python 3.9+ and internet, run on your own PC from this folder:

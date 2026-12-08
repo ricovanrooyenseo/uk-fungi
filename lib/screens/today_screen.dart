@@ -154,7 +154,7 @@ class _HabitatNow extends ConsumerWidget {
       child: OutlinedButton.icon(
         style: OutlinedButton.styleFrom(
           foregroundColor: set ? scheme.primary : scheme.onSurfaceVariant,
-          side: BorderSide(color: set ? scheme.primary : AppColors.line),
+          side: BorderSide(color: set ? scheme.primary : scheme.outlineVariant),
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
         ),
         icon: Icon(habitatIcon(habitat), size: 18),

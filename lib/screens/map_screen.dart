@@ -306,7 +306,9 @@ class _MapScreenState extends ConsumerState<MapScreen> {
                       border: Border.all(
                         color: placing != null
                             ? AppColors.ochre
-                            : const Color(0xFF2C2A1C),
+                            : (Theme.of(context).brightness == Brightness.dark
+                                ? const Color(0xFF4A5548)
+                                : const Color(0xFF2C2A1C)),
                         width: frame,
                       ),
                     ),
@@ -400,7 +402,7 @@ class _InfoCard extends StatelessWidget {
       decoration: BoxDecoration(
         color: scheme.surfaceContainerLow,
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: AppColors.line),
+        border: Border.all(color: scheme.outlineVariant),
       ),
       child: child,
     );

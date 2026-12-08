@@ -51,16 +51,17 @@ class HazardBadge extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     if (hazard.isEmpty) return const SizedBox.shrink();
-    final (color, icon) = switch (hazard) {
-      'Deadly' => (const Color(0xFFB3261E), Icons.dangerous_rounded),
-      'Poisonous' => (const Color(0xFFB4570A), Icons.warning_amber_rounded),
-      'Caution' => (const Color(0xFF8A6A12), Icons.error_outline_rounded),
-      _ => (const Color(0xFF6B4C9A), Icons.block_rounded),
+    final color = hazardColor(hazard, Theme.of(context).brightness);
+    final icon = switch (hazard) {
+      'Deadly' => Icons.dangerous_rounded,
+      'Poisonous' => Icons.warning_amber_rounded,
+      'Caution' => Icons.error_outline_rounded,
+      _ => Icons.block_rounded,
     };
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
       decoration: BoxDecoration(
-        color: color.withAlpha(28),
+        color: color.withAlpha(Theme.of(context).brightness == Brightness.dark ? 40 : 28),
         borderRadius: BorderRadius.circular(6),
       ),
       child: Row(

@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../motion.dart';
 import '../providers.dart';
 import '../theme.dart';
+import 'about_screen.dart';
 import 'achievements_screen.dart';
 import 'checklist_screen.dart';
 import 'finds_screen.dart';
@@ -44,6 +45,13 @@ class _HomeShellState extends ConsumerState<HomeShell> {
               color: motionOn ? AppColors.ochre : scheme.outline,
             ),
             onPressed: () => ref.read(motionProvider.notifier).toggle(),
+          ),
+          IconButton(
+            tooltip: 'Settings and about',
+            icon: Icon(Icons.settings_outlined, color: scheme.onSurfaceVariant),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const AboutScreen()),
+            ),
           ),
           const SizedBox(width: 4),
         ],
