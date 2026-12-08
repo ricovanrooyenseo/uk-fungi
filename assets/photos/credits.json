@@ -1,0 +1,5064 @@
+{
+ "trametes-versicolor": [
+  {
+   "file": "assets/photos/trametes-versicolor-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/17714364"
+  },
+  {
+   "file": "assets/photos/trametes-versicolor-2.jpg",
+   "credit": "(c) Christine Young, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/96503798"
+  }
+ ],
+ "auricularia-auricula-judae": [
+  {
+   "file": "assets/photos/auricularia-auricula-judae-1.jpg",
+   "credit": "(c) Matej Frančeškin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/246607005"
+  },
+  {
+   "file": "assets/photos/auricularia-auricula-judae-2.jpg",
+   "credit": "(c) Nick Carey, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/145352813"
+  }
+ ],
+ "fomitopsis-betulina": [
+  {
+   "file": "assets/photos/fomitopsis-betulina-1.jpg",
+   "credit": "(c) Deana Tempest Thomas, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/60145473"
+  },
+  {
+   "file": "assets/photos/fomitopsis-betulina-2.jpg",
+   "credit": "(c) snaily_naily, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/137157067"
+  }
+ ],
+ "amanita-muscaria": [
+  {
+   "file": "assets/photos/amanita-muscaria-1.jpg",
+   "credit": "(c) Johan Adler, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/242423358"
+  },
+  {
+   "file": "assets/photos/amanita-muscaria-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/253224587"
+  }
+ ],
+ "amanita-rubescens": [
+  {
+   "file": "assets/photos/amanita-rubescens-1.jpg",
+   "credit": "(c) Oleksii Vasyliuk, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/171392404"
+  },
+  {
+   "file": "assets/photos/amanita-rubescens-2.jpg",
+   "credit": "(c) Myles McSweeney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/304920154"
+  }
+ ],
+ "coprinus-comatus": [
+  {
+   "file": "assets/photos/coprinus-comatus-1.jpg",
+   "credit": "(c) Tom Norton, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/58497477"
+  },
+  {
+   "file": "assets/photos/coprinus-comatus-2.jpg",
+   "credit": "(c) Thomas Mesaglio, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/214538250"
+  }
+ ],
+ "lycoperdon-perlatum": [
+  {
+   "file": "assets/photos/lycoperdon-perlatum-1.jpg",
+   "credit": "(c) Michael Nerrie, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/255872820"
+  },
+  {
+   "file": "assets/photos/lycoperdon-perlatum-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/96516433"
+  }
+ ],
+ "gliophorus-psittacinus": [
+  {
+   "file": "assets/photos/gliophorus-psittacinus-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/106194300"
+  },
+  {
+   "file": "assets/photos/gliophorus-psittacinus-2.jpg",
+   "credit": "(c) Hannah Hickli, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/195029647"
+  }
+ ],
+ "phallus-impudicus": [
+  {
+   "file": "assets/photos/phallus-impudicus-1.jpg",
+   "credit": "(c) K Bar, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/96110723"
+  },
+  {
+   "file": "assets/photos/phallus-impudicus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/87188680"
+  }
+ ],
+ "laetiporus-sulphureus": [
+  {
+   "file": "assets/photos/laetiporus-sulphureus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/61805691"
+  },
+  {
+   "file": "assets/photos/laetiporus-sulphureus-2.jpg",
+   "credit": "(c) zebedeugalinha, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/244362018"
+  }
+ ],
+ "hygrophoropsis-aurantiaca": [
+  {
+   "file": "assets/photos/hygrophoropsis-aurantiaca-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/144822207"
+  },
+  {
+   "file": "assets/photos/hygrophoropsis-aurantiaca-2.jpg",
+   "credit": "(c) Christine Young, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/61491873"
+  }
+ ],
+ "cantharellus-cibarius": [
+  {
+   "file": "assets/photos/cantharellus-cibarius-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/136662503"
+  },
+  {
+   "file": "assets/photos/cantharellus-cibarius-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/137153632"
+  }
+ ],
+ "marasmius-oreades": [
+  {
+   "file": "assets/photos/marasmius-oreades-1.jpg",
+   "credit": "(c) Peter Chen 2.0, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/321956296"
+  },
+  {
+   "file": "assets/photos/marasmius-oreades-2.jpg",
+   "credit": "(c) Thomas Nataprawira, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/47868416"
+  }
+ ],
+ "kuehneromyces-mutabilis": [
+  {
+   "file": "assets/photos/kuehneromyces-mutabilis-1.jpg",
+   "credit": "(c) Phil James, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/100185937"
+  },
+  {
+   "file": "assets/photos/kuehneromyces-mutabilis-2.jpg",
+   "credit": "(c) Alina Martin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/223045296"
+  }
+ ],
+ "agaricus-campestris": [
+  {
+   "file": "assets/photos/agaricus-campestris-1.jpg",
+   "credit": "(c) Kevin Speray, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/53201854"
+  },
+  {
+   "file": "assets/photos/agaricus-campestris-2.jpg",
+   "credit": "(c) Thomas Mesaglio, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/72002631"
+  }
+ ],
+ "clitocybe-rivulosa": [
+  {
+   "file": "assets/photos/clitocybe-rivulosa-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/57124250"
+  },
+  {
+   "file": "assets/photos/clitocybe-rivulosa-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/327334583"
+  }
+ ],
+ "psilocybe-semilanceata": [
+  {
+   "file": "assets/photos/psilocybe-semilanceata-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4742720"
+  },
+  {
+   "file": "assets/photos/psilocybe-semilanceata-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/190550978"
+  }
+ ],
+ "amanita-phalloides": [
+  {
+   "file": "assets/photos/amanita-phalloides-1.jpg",
+   "credit": "(c) Sofia Zvolanek, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/221717534"
+  },
+  {
+   "file": "assets/photos/amanita-phalloides-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/197463930"
+  }
+ ],
+ "galerina-marginata": [
+  {
+   "file": "assets/photos/galerina-marginata-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/322915721"
+  },
+  {
+   "file": "assets/photos/galerina-marginata-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/254940148"
+  }
+ ],
+ "amanita-pantherina": [
+  {
+   "file": "assets/photos/amanita-pantherina-1.jpg",
+   "credit": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/99389943"
+  },
+  {
+   "file": "assets/photos/amanita-pantherina-2.jpg",
+   "credit": "(c) Anastasiia Kryvenko, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/63981054"
+  }
+ ],
+ "hypholoma-fasciculare": [
+  {
+   "file": "assets/photos/hypholoma-fasciculare-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/67946061"
+  },
+  {
+   "file": "assets/photos/hypholoma-fasciculare-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/132831642"
+  }
+ ],
+ "xylaria-hypoxylon": [
+  {
+   "file": "assets/photos/xylaria-hypoxylon-1.jpg",
+   "credit": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4506"
+  },
+  {
+   "file": "assets/photos/xylaria-hypoxylon-2.jpg",
+   "credit": "(c) rober025, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/65913478"
+  }
+ ],
+ "stereum-hirsutum": [
+  {
+   "file": "assets/photos/stereum-hirsutum-1.jpg",
+   "credit": "(c) Justin Johnsen, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/4969487"
+  },
+  {
+   "file": "assets/photos/stereum-hirsutum-2.jpg",
+   "credit": "(c) Jason Hernandez, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/251206699"
+  }
+ ],
+ "laccaria-laccata": [
+  {
+   "file": "assets/photos/laccaria-laccata-1.jpg",
+   "credit": "(c) Robert M Hallock, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/178943056"
+  },
+  {
+   "file": "assets/photos/laccaria-laccata-2.jpg",
+   "credit": "(c) Ellie B, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/137394309"
+  }
+ ],
+ "rhytisma-acerinum": [
+  {
+   "file": "assets/photos/rhytisma-acerinum-1.jpg",
+   "credit": "(c) Andrey Polstianoi, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/393152481"
+  },
+  {
+   "file": "assets/photos/rhytisma-acerinum-2.jpg",
+   "credit": "(c) Elena Obradović, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/251554920"
+  }
+ ],
+ "russula-ochroleuca": [
+  {
+   "file": "assets/photos/russula-ochroleuca-1.jpg",
+   "credit": "(c) Richard Jacob, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/101648328"
+  },
+  {
+   "file": "assets/photos/russula-ochroleuca-2.jpg",
+   "credit": "(c) Richard Jacob, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/101636845"
+  }
+ ],
+ "daedaleopsis-confragosa": [
+  {
+   "file": "assets/photos/daedaleopsis-confragosa-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/140197269"
+  },
+  {
+   "file": "assets/photos/daedaleopsis-confragosa-2.jpg",
+   "credit": "(c) juncojams, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/265491297"
+  }
+ ],
+ "daldinia-concentrica": [
+  {
+   "file": "assets/photos/daldinia-concentrica-1.jpg",
+   "credit": "(c) Kieran Roy Powell, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/336681765"
+  },
+  {
+   "file": "assets/photos/daldinia-concentrica-2.jpg",
+   "credit": "(c) Dave Hernon, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/109739878"
+  }
+ ],
+ "cuphophyllus-virgineus": [
+  {
+   "file": "assets/photos/cuphophyllus-virgineus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/254239701"
+  },
+  {
+   "file": "assets/photos/cuphophyllus-virgineus-2.jpg",
+   "credit": "(c) Alex, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/105441188"
+  }
+ ],
+ "paxillus-involutus": [
+  {
+   "file": "assets/photos/paxillus-involutus-1.jpg",
+   "credit": "(c) Victoria M., some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/97027061"
+  },
+  {
+   "file": "assets/photos/paxillus-involutus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/323148461"
+  }
+ ],
+ "mycena-galericulata": [
+  {
+   "file": "assets/photos/mycena-galericulata-1.jpg",
+   "credit": "(c) Jason Grant, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/64231161"
+  },
+  {
+   "file": "assets/photos/mycena-galericulata-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/197096945"
+  }
+ ],
+ "coprinellus-micaceus": [
+  {
+   "file": "assets/photos/coprinellus-micaceus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/19824193"
+  },
+  {
+   "file": "assets/photos/coprinellus-micaceus-2.jpg",
+   "credit": "(c) redrovertracy, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/21175902"
+  }
+ ],
+ "scleroderma-citrinum": [
+  {
+   "file": "assets/photos/scleroderma-citrinum-1.jpg",
+   "credit": "(c) Beth Ace, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/10259135"
+  },
+  {
+   "file": "assets/photos/scleroderma-citrinum-2.jpg",
+   "credit": "(c) Will Kuhn, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/98367929"
+  }
+ ],
+ "clitocybe-nebularis": [
+  {
+   "file": "assets/photos/clitocybe-nebularis-1.jpg",
+   "credit": "(c) Alexandr Stanislavschi, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/190412637"
+  },
+  {
+   "file": "assets/photos/clitocybe-nebularis-2.jpg",
+   "credit": "(c) Eugene Popov, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/97348887"
+  }
+ ],
+ "rhodocollybia-butyracea": [
+  {
+   "file": "assets/photos/rhodocollybia-butyracea-1.jpg",
+   "credit": "(c) Matej Frančeškin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/249208384"
+  },
+  {
+   "file": "assets/photos/rhodocollybia-butyracea-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/99792513"
+  }
+ ],
+ "cuphophyllus-pratensis": [
+  {
+   "file": "assets/photos/cuphophyllus-pratensis-1.jpg",
+   "credit": "(c) Annie Weissman, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/103843192"
+  },
+  {
+   "file": "assets/photos/cuphophyllus-pratensis-2.jpg",
+   "credit": "(c) uxbridgebirder, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/252293860"
+  }
+ ],
+ "pluteus-cervinus": [
+  {
+   "file": "assets/photos/pluteus-cervinus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/374076225"
+  },
+  {
+   "file": "assets/photos/pluteus-cervinus-2.jpg",
+   "credit": "(c) Ross Krisztina, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/192572273"
+  }
+ ],
+ "armillaria-mellea": [
+  {
+   "file": "assets/photos/armillaria-mellea-1.jpg",
+   "credit": "(c) MichellePrice_CJBG, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/139156344"
+  },
+  {
+   "file": "assets/photos/armillaria-mellea-2.jpg",
+   "credit": "(c) Anisha Kumra, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/66759793"
+  }
+ ],
+ "hygrocybe-conica": [
+  {
+   "file": "assets/photos/hygrocybe-conica-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/238551353"
+  },
+  {
+   "file": "assets/photos/hygrocybe-conica-2.jpg",
+   "credit": "(c) Akr, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/54491146"
+  }
+ ],
+ "apioperdon-pyriforme": [
+  {
+   "file": "assets/photos/apioperdon-pyriforme-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/31053355"
+  },
+  {
+   "file": "assets/photos/apioperdon-pyriforme-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/97332373"
+  }
+ ],
+ "laccaria-amethystina": [
+  {
+   "file": "assets/photos/laccaria-amethystina-1.jpg",
+   "credit": "(c) Robert M Hallock, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/178943056"
+  },
+  {
+   "file": "assets/photos/laccaria-amethystina-2.jpg",
+   "credit": "(c) Ellie B, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/137394309"
+  }
+ ],
+ "nectria-cinnabarina": [
+  {
+   "file": "assets/photos/nectria-cinnabarina-1.jpg",
+   "credit": "(c) sharoncooper, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/193735009"
+  },
+  {
+   "file": "assets/photos/nectria-cinnabarina-2.jpg",
+   "credit": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/20072955"
+  }
+ ],
+ "cerioporus-squamosus": [
+  {
+   "file": "assets/photos/cerioporus-squamosus-1.jpg",
+   "credit": "(c) T. Hammer, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/36900116"
+  },
+  {
+   "file": "assets/photos/cerioporus-squamosus-2.jpg",
+   "credit": "(c) Darren Obbard, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/281737458"
+  }
+ ],
+ "bjerkandera-adusta": [
+  {
+   "file": "assets/photos/bjerkandera-adusta-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4743238"
+  },
+  {
+   "file": "assets/photos/bjerkandera-adusta-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/108545859"
+  }
+ ],
+ "xerocomellus-chrysenteron": [
+  {
+   "file": "assets/photos/xerocomellus-chrysenteron-1.jpg",
+   "credit": "(c) Dani Holmes, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/55418749"
+  },
+  {
+   "file": "assets/photos/xerocomellus-chrysenteron-2.jpg",
+   "credit": "(c) Bryant Brumbill-Corral, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/93351142"
+  }
+ ],
+ "tremella-mesenterica": [
+  {
+   "file": "assets/photos/tremella-mesenterica-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/201477778"
+  },
+  {
+   "file": "assets/photos/tremella-mesenterica-2.jpg",
+   "credit": "(c) Jon Sullivan, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://naturewatch.org.nz/observations/338187"
+  }
+ ],
+ "mycena-galopus": [
+  {
+   "file": "assets/photos/mycena-galopus-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/37478668"
+  },
+  {
+   "file": "assets/photos/mycena-galopus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/189319140"
+  }
+ ],
+ "dacrymyces-stillatus": [
+  {
+   "file": "assets/photos/dacrymyces-stillatus-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4737666"
+  },
+  {
+   "file": "assets/photos/dacrymyces-stillatus-2.jpg",
+   "credit": "(c) Tina Ellegaard Poulsen, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/37753273"
+  }
+ ],
+ "calocera-viscosa": [
+  {
+   "file": "assets/photos/calocera-viscosa-1.jpg",
+   "credit": "(c) Jacek Pietruszewski, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/31072661"
+  },
+  {
+   "file": "assets/photos/calocera-viscosa-2.jpg",
+   "credit": "(c) Antoine Guiguet, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/135954661"
+  }
+ ],
+ "gymnopus-dryophilus": [
+  {
+   "file": "assets/photos/gymnopus-dryophilus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/144219222"
+  },
+  {
+   "file": "assets/photos/gymnopus-dryophilus-2.jpg",
+   "credit": "(c) Cypress Hansen, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/414813944"
+  }
+ ],
+ "leccinum-scabrum": [
+  {
+   "file": "assets/photos/leccinum-scabrum-1.jpg",
+   "credit": "(c) Judith, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/67901717"
+  },
+  {
+   "file": "assets/photos/leccinum-scabrum-2.jpg",
+   "credit": "(c) Paul Cook, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/319390666"
+  }
+ ],
+ "lepista-nuda": [
+  {
+   "file": "assets/photos/lepista-nuda-1.jpg",
+   "credit": "(c) Maru Masseroni, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/279070344"
+  },
+  {
+   "file": "assets/photos/lepista-nuda-2.jpg",
+   "credit": "(c) Lek Khauv, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/124039849"
+  }
+ ],
+ "hygrocybe-chlorophana": [
+  {
+   "file": "assets/photos/hygrocybe-chlorophana-1.jpg",
+   "credit": "(c) Patrick Bayan, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/245435175"
+  },
+  {
+   "file": "assets/photos/hygrocybe-chlorophana-2.jpg",
+   "credit": "(c) Beth, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/251599611"
+  }
+ ],
+ "hygrocybe-coccinea": [
+  {
+   "file": "assets/photos/hygrocybe-coccinea-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/20082798"
+  },
+  {
+   "file": "assets/photos/hygrocybe-coccinea-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/332783036"
+  }
+ ],
+ "boletus-edulis": [
+  {
+   "file": "assets/photos/boletus-edulis-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4751351"
+  },
+  {
+   "file": "assets/photos/boletus-edulis-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4619665"
+  }
+ ],
+ "mycena-pura": [
+  {
+   "file": "assets/photos/mycena-pura-1.jpg",
+   "credit": "(c) Devon Bradley, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/2655859"
+  },
+  {
+   "file": "assets/photos/mycena-pura-2.jpg",
+   "credit": "(c) Kostas Zontanos, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/8256744"
+  }
+ ],
+ "ganoderma-adspersum": [
+  {
+   "file": "assets/photos/ganoderma-adspersum-1.jpg",
+   "credit": "(c) Dr. Nasser Halaweh, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/320404591"
+  },
+  {
+   "file": "assets/photos/ganoderma-adspersum-2.jpg",
+   "credit": "(c) Jose Gutierrez Higa, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/403830728"
+  }
+ ],
+ "imleria-badia": [
+  {
+   "file": "assets/photos/imleria-badia-1.jpg",
+   "credit": "(c) A. Johann, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/101452089"
+  },
+  {
+   "file": "assets/photos/imleria-badia-2.jpg",
+   "credit": "(c) bogsuckers, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/102604864"
+  }
+ ],
+ "stereum-rugosum": [
+  {
+   "file": "assets/photos/stereum-rugosum-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/256617893"
+  },
+  {
+   "file": "assets/photos/stereum-rugosum-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/106376517"
+  }
+ ],
+ "amanita-citrina": [
+  {
+   "file": "assets/photos/amanita-citrina-1.jpg",
+   "credit": "(c) Yves Bas, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/247076134"
+  },
+  {
+   "file": "assets/photos/amanita-citrina-2.jpg",
+   "credit": "(c) Katrin Simon, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/405182907"
+  }
+ ],
+ "russula-adusta": [
+  {
+   "file": "assets/photos/russula-adusta-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/89830557"
+  },
+  {
+   "file": "assets/photos/russula-adusta-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/71351255"
+  }
+ ],
+ "lactarius-quietus": [
+  {
+   "file": "assets/photos/lactarius-quietus-1.jpg",
+   "credit": "(c) Jose Castro, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/320198803"
+  },
+  {
+   "file": "assets/photos/lactarius-quietus-2.jpg",
+   "credit": "(c) Matej Frančeškin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/242905418"
+  }
+ ],
+ "tubaria-furfuracea": [
+  {
+   "file": "assets/photos/tubaria-furfuracea-1.jpg",
+   "credit": "(c) Cara Ennis, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/337321843"
+  },
+  {
+   "file": "assets/photos/tubaria-furfuracea-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/283049040"
+  }
+ ],
+ "schizopora-paradoxa": [
+  {
+   "file": "assets/photos/schizopora-paradoxa-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/38067317"
+  },
+  {
+   "file": "assets/photos/schizopora-paradoxa-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/268493163"
+  }
+ ],
+ "russula-cyanoxantha": [
+  {
+   "file": "assets/photos/russula-cyanoxantha-1.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/101585089"
+  },
+  {
+   "file": "assets/photos/russula-cyanoxantha-2.jpg",
+   "credit": "(c) Carminda Santos, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/101994561"
+  }
+ ],
+ "collybiopsis-peronata": [
+  {
+   "file": "assets/photos/collybiopsis-peronata-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/138398898"
+  },
+  {
+   "file": "assets/photos/collybiopsis-peronata-2.jpg",
+   "credit": "(c) Jane Weeden, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/241269290"
+  }
+ ],
+ "amanita-fulva": [
+  {
+   "file": "assets/photos/amanita-fulva-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/184674211"
+  },
+  {
+   "file": "assets/photos/amanita-fulva-2.jpg",
+   "credit": "(c) Summit Metro Parks, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/3631909"
+  }
+ ],
+ "bolbitius-titubans": [
+  {
+   "file": "assets/photos/bolbitius-titubans-1.jpg",
+   "credit": "(c) Gavin Slater, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/110979537"
+  },
+  {
+   "file": "assets/photos/bolbitius-titubans-2.jpg",
+   "credit": "(c) Adam J. Searcy, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/10336083"
+  }
+ ],
+ "flammulina-velutipes": [
+  {
+   "file": "assets/photos/flammulina-velutipes-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/169114137"
+  },
+  {
+   "file": "assets/photos/flammulina-velutipes-2.jpg",
+   "credit": "(c) Gavin Slater, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/62616966"
+  }
+ ],
+ "paralepista-flaccida": [
+  {
+   "file": "assets/photos/paralepista-flaccida-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/193944365"
+  },
+  {
+   "file": "assets/photos/paralepista-flaccida-2.jpg",
+   "credit": "(c) Letizia Weichgrebe, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/34633509"
+  }
+ ],
+ "russula-atropurpurea": [
+  {
+   "file": "assets/photos/russula-atropurpurea-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/91825025"
+  },
+  {
+   "file": "assets/photos/russula-atropurpurea-2.jpg",
+   "credit": "(c) Davide Puddu, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/143042142"
+  }
+ ],
+ "fistulina-hepatica": [
+  {
+   "file": "assets/photos/fistulina-hepatica-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4678583"
+  },
+  {
+   "file": "assets/photos/fistulina-hepatica-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/187997958"
+  }
+ ],
+ "hypoxylon-fragiforme": [
+  {
+   "file": "assets/photos/hypoxylon-fragiforme-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/150123474"
+  },
+  {
+   "file": "assets/photos/hypoxylon-fragiforme-2.jpg",
+   "credit": "(c) Christophe, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/343176589"
+  }
+ ],
+ "pleurotus-ostreatus": [
+  {
+   "file": "assets/photos/pleurotus-ostreatus-1.jpg",
+   "credit": "(c) Katja Schulz, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/21968122"
+  },
+  {
+   "file": "assets/photos/pleurotus-ostreatus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/6044371"
+  }
+ ],
+ "oudemansiella-mucida": [
+  {
+   "file": "assets/photos/oudemansiella-mucida-1.jpg",
+   "credit": "(c) Sylvain Montagner, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/410756079"
+  },
+  {
+   "file": "assets/photos/oudemansiella-mucida-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/98417241"
+  }
+ ],
+ "gymnopilus-penetrans": [
+  {
+   "file": "assets/photos/gymnopilus-penetrans-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/239349232"
+  },
+  {
+   "file": "assets/photos/gymnopilus-penetrans-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/252312578"
+  }
+ ],
+ "hypoxylon-fuscum": [
+  {
+   "file": "assets/photos/hypoxylon-fuscum-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/245880421"
+  },
+  {
+   "file": "assets/photos/hypoxylon-fuscum-2.jpg",
+   "credit": "(c) Alex Press, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/262728274"
+  }
+ ],
+ "jackrogersella-multiformis": [
+  {
+   "file": "assets/photos/jackrogersella-multiformis-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/314007442"
+  },
+  {
+   "file": "assets/photos/jackrogersella-multiformis-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/105090817"
+  }
+ ],
+ "tricholomopsis-rutilans": [
+  {
+   "file": "assets/photos/tricholomopsis-rutilans-1.jpg",
+   "credit": "(c) Rodolfo Orlandi, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/137137050"
+  },
+  {
+   "file": "assets/photos/tricholomopsis-rutilans-2.jpg",
+   "credit": "(c) Letizia Weichgrebe, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/34633544"
+  }
+ ],
+ "rickenella-fibula": [
+  {
+   "file": "assets/photos/rickenella-fibula-1.jpg",
+   "credit": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/140265781"
+  },
+  {
+   "file": "assets/photos/rickenella-fibula-2.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/101306149"
+  }
+ ],
+ "meripilus-giganteus": [
+  {
+   "file": "assets/photos/meripilus-giganteus-1.jpg",
+   "credit": "(c) Katrin Simon, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/61384957"
+  },
+  {
+   "file": "assets/photos/meripilus-giganteus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/21728915"
+  }
+ ],
+ "lactarius-tabidus": [
+  {
+   "file": "assets/photos/lactarius-tabidus-1.jpg",
+   "credit": "(c) Eli Talhouk, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/399432237"
+  },
+  {
+   "file": "assets/photos/lactarius-tabidus-2.jpg",
+   "credit": "(c) Tittanoora Martikainen, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/180599191"
+  }
+ ],
+ "cystoderma-amianthinum": [
+  {
+   "file": "assets/photos/cystoderma-amianthinum-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/101098758"
+  },
+  {
+   "file": "assets/photos/cystoderma-amianthinum-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/140981558"
+  }
+ ],
+ "lactarius-turpis": [
+  {
+   "file": "assets/photos/lactarius-turpis-1.jpg",
+   "credit": "(c) Denis Otkydach, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/93723373"
+  },
+  {
+   "file": "assets/photos/lactarius-turpis-2.jpg",
+   "credit": "(c) Maxim Shashkov, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/98865639"
+  }
+ ],
+ "chondrostereum-purpureum": [
+  {
+   "file": "assets/photos/chondrostereum-purpureum-1.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/147853724"
+  },
+  {
+   "file": "assets/photos/chondrostereum-purpureum-2.jpg",
+   "credit": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/36994353"
+  }
+ ],
+ "clavulinopsis-helvola": [
+  {
+   "file": "assets/photos/clavulinopsis-helvola-1.jpg",
+   "credit": "(c) Michel Langeveld, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/187136478"
+  },
+  {
+   "file": "assets/photos/clavulinopsis-helvola-2.jpg",
+   "credit": "(c) Richard Jacob, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/101758018"
+  }
+ ],
+ "crepidotus-variabilis": [
+  {
+   "file": "assets/photos/crepidotus-variabilis-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/138367540"
+  },
+  {
+   "file": "assets/photos/crepidotus-variabilis-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/203739027"
+  }
+ ],
+ "trametes-gibbosa": [
+  {
+   "file": "assets/photos/trametes-gibbosa-1.jpg",
+   "credit": "(c) Roman A. Lagazyuk (Роман А. Лагазюк), some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/257778811"
+  },
+  {
+   "file": "assets/photos/trametes-gibbosa-2.jpg",
+   "credit": "(c) tlaloc27, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/17530413"
+  }
+ ],
+ "heterobasidion-annosum": [
+  {
+   "file": "assets/photos/heterobasidion-annosum-1.jpg",
+   "credit": "(c) Chris D Thomas, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/265312459"
+  },
+  {
+   "file": "assets/photos/heterobasidion-annosum-2.jpg",
+   "credit": "(c) Andrejus Gaidamavičius, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/385414466"
+  }
+ ],
+ "inocybe-geophylla": [
+  {
+   "file": "assets/photos/inocybe-geophylla-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/397051817"
+  },
+  {
+   "file": "assets/photos/inocybe-geophylla-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/309865658"
+  }
+ ],
+ "calocera-cornea": [
+  {
+   "file": "assets/photos/calocera-cornea-1.jpg",
+   "credit": "(c) John Hibbard, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4475614"
+  },
+  {
+   "file": "assets/photos/calocera-cornea-2.jpg",
+   "credit": "(c) Michael J. Papay, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/142953753"
+  }
+ ],
+ "hygrocybe-ceracea": [
+  {
+   "file": "assets/photos/hygrocybe-ceracea-1.jpg",
+   "credit": "(c) relew, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/237884305"
+  },
+  {
+   "file": "assets/photos/hygrocybe-ceracea-2.jpg",
+   "credit": "(c) relew, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/237074903"
+  }
+ ],
+ "coprinopsis-atramentaria": [
+  {
+   "file": "assets/photos/coprinopsis-atramentaria-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/383175166"
+  },
+  {
+   "file": "assets/photos/coprinopsis-atramentaria-2.jpg",
+   "credit": "(c) Vincent B., some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/408688207"
+  }
+ ],
+ "hymenopellis-radicata": [
+  {
+   "file": "assets/photos/hymenopellis-radicata-1.jpg",
+   "credit": "(c) Полина Полежанкина, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/366755464"
+  },
+  {
+   "file": "assets/photos/hymenopellis-radicata-2.jpg",
+   "credit": "(c) MARIANO ORTUÑO, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/15170164"
+  }
+ ],
+ "mycena-vitilis": [
+  {
+   "file": "assets/photos/mycena-vitilis-1.jpg",
+   "credit": "(c) reagan peschke, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/255477797"
+  },
+  {
+   "file": "assets/photos/mycena-vitilis-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/187849364"
+  }
+ ],
+ "diatrype-stigma": [
+  {
+   "file": "assets/photos/diatrype-stigma-1.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/202918557"
+  },
+  {
+   "file": "assets/photos/diatrype-stigma-2.jpg",
+   "credit": "(c) Andrew Conboy, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/202275209"
+  }
+ ],
+ "chlorophyllum-rhacodes": [
+  {
+   "file": "assets/photos/chlorophyllum-rhacodes-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/8633348"
+  },
+  {
+   "file": "assets/photos/chlorophyllum-rhacodes-2.jpg",
+   "credit": "(c) Paul Wheeler, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/2363373"
+  }
+ ],
+ "candolleomyces-candolleanus": [
+  {
+   "file": "assets/photos/candolleomyces-candolleanus-1.jpg",
+   "credit": "(c) Thea Chesney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/186299420"
+  },
+  {
+   "file": "assets/photos/candolleomyces-candolleanus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/379486060"
+  }
+ ],
+ "coprinellus-disseminatus": [
+  {
+   "file": "assets/photos/coprinellus-disseminatus-1.jpg",
+   "credit": "(c) Malaika Mathew Chawla, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/138593572"
+  },
+  {
+   "file": "assets/photos/coprinellus-disseminatus-2.jpg",
+   "credit": "(c) Kazimieras Martinaitis, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/64098493"
+  }
+ ],
+ "macrolepiota-procera": [
+  {
+   "file": "assets/photos/macrolepiota-procera-1.jpg",
+   "credit": "(c) Kostas Zontanos, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/8388707"
+  },
+  {
+   "file": "assets/photos/macrolepiota-procera-2.jpg",
+   "credit": "(c) Evgenii Iaitskii, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/182685691"
+  }
+ ],
+ "exidia-glandulosa": [
+  {
+   "file": "assets/photos/exidia-glandulosa-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/69321535"
+  },
+  {
+   "file": "assets/photos/exidia-glandulosa-2.jpg",
+   "credit": "(c) kitbeard, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/67570648"
+  }
+ ],
+ "ascocoryne-sarcoides": [
+  {
+   "file": "assets/photos/ascocoryne-sarcoides-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/196077639"
+  },
+  {
+   "file": "assets/photos/ascocoryne-sarcoides-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/63032499"
+  }
+ ],
+ "protostropharia-semiglobata": [
+  {
+   "file": "assets/photos/protostropharia-semiglobata-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4748051"
+  },
+  {
+   "file": "assets/photos/protostropharia-semiglobata-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/190771591"
+  }
+ ],
+ "parasola-plicatilis": [
+  {
+   "file": "assets/photos/parasola-plicatilis-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/183457693"
+  },
+  {
+   "file": "assets/photos/parasola-plicatilis-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/231216420"
+  }
+ ],
+ "xylaria-polymorpha": [
+  {
+   "file": "assets/photos/xylaria-polymorpha-1.jpg",
+   "credit": "(c) aarongunnar, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/28599457"
+  },
+  {
+   "file": "assets/photos/xylaria-polymorpha-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/217134047"
+  }
+ ],
+ "gymnopus-confluens": [
+  {
+   "file": "assets/photos/gymnopus-confluens-1.jpg",
+   "credit": "(c) Jerry Cooper, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/19575282"
+  },
+  {
+   "file": "assets/photos/gymnopus-confluens-2.jpg",
+   "credit": "(c) Tatiana Strus, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/57912323"
+  }
+ ],
+ "chlorociboria-aeruginascens": [
+  {
+   "file": "assets/photos/chlorociboria-aeruginascens-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/137807557"
+  },
+  {
+   "file": "assets/photos/chlorociboria-aeruginascens-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/57227954"
+  }
+ ],
+ "fomes-fomentarius": [
+  {
+   "file": "assets/photos/fomes-fomentarius-1.jpg",
+   "credit": "(c) richyfourtytwo, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/82856223"
+  },
+  {
+   "file": "assets/photos/fomes-fomentarius-2.jpg",
+   "credit": "(c) Jakub Šidlík, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/146684346"
+  }
+ ],
+ "byssomerulius-corium": [
+  {
+   "file": "assets/photos/byssomerulius-corium-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/103297148"
+  },
+  {
+   "file": "assets/photos/byssomerulius-corium-2.jpg",
+   "credit": "(c) W Rao, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/223258263"
+  }
+ ],
+ "russula-nobilis": [
+  {
+   "file": "assets/photos/russula-nobilis-1.jpg",
+   "credit": "(c) Gergely Nigg, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/250426474"
+  },
+  {
+   "file": "assets/photos/russula-nobilis-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/34204583"
+  }
+ ],
+ "clitocybe-fragrans": [
+  {
+   "file": "assets/photos/clitocybe-fragrans-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/146805251"
+  },
+  {
+   "file": "assets/photos/clitocybe-fragrans-2.jpg",
+   "credit": "(c) P Holroyd, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/104741392"
+  }
+ ],
+ "hebeloma-crustuliniforme": [
+  {
+   "file": "assets/photos/hebeloma-crustuliniforme-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/19058348"
+  },
+  {
+   "file": "assets/photos/hebeloma-crustuliniforme-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/64679011"
+  }
+ ],
+ "entoloma-conferendum": [
+  {
+   "file": "assets/photos/entoloma-conferendum-1.jpg",
+   "credit": "(c) Kevin Faccenda, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/190325975"
+  },
+  {
+   "file": "assets/photos/entoloma-conferendum-2.jpg",
+   "credit": "(c) Matthew Rozanoff, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/243196733"
+  }
+ ],
+ "lepiota-cristata": [
+  {
+   "file": "assets/photos/lepiota-cristata-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/140638269"
+  },
+  {
+   "file": "assets/photos/lepiota-cristata-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/315497000"
+  }
+ ],
+ "lactarius-blennius": [
+  {
+   "file": "assets/photos/lactarius-blennius-1.jpg",
+   "credit": "(c) Przepiór, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/317732007"
+  },
+  {
+   "file": "assets/photos/lactarius-blennius-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/250224256"
+  }
+ ],
+ "suillus-grevillei": [
+  {
+   "file": "assets/photos/suillus-grevillei-1.jpg",
+   "credit": "(c) Petr Harant, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/102527143"
+  },
+  {
+   "file": "assets/photos/suillus-grevillei-2.jpg",
+   "credit": "(c) Petr Harant, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/103145104"
+  }
+ ],
+ "marasmius-rotula": [
+  {
+   "file": "assets/photos/marasmius-rotula-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/128734233"
+  },
+  {
+   "file": "assets/photos/marasmius-rotula-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/97241027"
+  }
+ ],
+ "rhodocollybia-maculata": [
+  {
+   "file": "assets/photos/rhodocollybia-maculata-1.jpg",
+   "credit": "(c) sylbobaggins, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/371488348"
+  },
+  {
+   "file": "assets/photos/rhodocollybia-maculata-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/179765578"
+  }
+ ],
+ "mycena-inclinata": [
+  {
+   "file": "assets/photos/mycena-inclinata-1.jpg",
+   "credit": "(c) Jason Grant, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/64231161"
+  },
+  {
+   "file": "assets/photos/mycena-inclinata-2.jpg",
+   "credit": "(c) Deana Tempest Thomas, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/413628676"
+  }
+ ],
+ "mycena-arcangeliana": [
+  {
+   "file": "assets/photos/mycena-arcangeliana-1.jpg",
+   "credit": "(c) Michel Langeveld, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/335061345"
+  },
+  {
+   "file": "assets/photos/mycena-arcangeliana-2.jpg",
+   "credit": "(c) Michel Langeveld, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/64817795"
+  }
+ ],
+ "hygrocybe-punicea": [
+  {
+   "file": "assets/photos/hygrocybe-punicea-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/336056263"
+  },
+  {
+   "file": "assets/photos/hygrocybe-punicea-2.jpg",
+   "credit": "(c) Mical, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/138272345"
+  }
+ ],
+ "clavulinopsis-corniculata": [
+  {
+   "file": "assets/photos/clavulinopsis-corniculata-1.jpg",
+   "credit": "(c) Eugene Popov, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/17102993"
+  },
+  {
+   "file": "assets/photos/clavulinopsis-corniculata-2.jpg",
+   "credit": "(c) Virn Stothers, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/247340025"
+  }
+ ],
+ "mycena-filopes": [
+  {
+   "file": "assets/photos/mycena-filopes-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/106191732"
+  },
+  {
+   "file": "assets/photos/mycena-filopes-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/101058884"
+  }
+ ],
+ "clitopilus-prunulus": [
+  {
+   "file": "assets/photos/clitopilus-prunulus-1.jpg",
+   "credit": "(c) Jose Castro, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/320199661"
+  },
+  {
+   "file": "assets/photos/clitopilus-prunulus-2.jpg",
+   "credit": "(c) Hill Craddock, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/179280523"
+  }
+ ],
+ "lacrymaria-lacrymabunda": [
+  {
+   "file": "assets/photos/lacrymaria-lacrymabunda-1.jpg",
+   "credit": "(c) Leila Dasher, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/206994048"
+  },
+  {
+   "file": "assets/photos/lacrymaria-lacrymabunda-2.jpg",
+   "credit": "(c) Annie Weissman, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/91037004"
+  }
+ ],
+ "lactarius-subdulcis": [
+  {
+   "file": "assets/photos/lactarius-subdulcis-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/97251218"
+  },
+  {
+   "file": "assets/photos/lactarius-subdulcis-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/325723528"
+  }
+ ],
+ "xylodon-sambuci": [
+  {
+   "file": "assets/photos/xylodon-sambuci-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/39713570"
+  },
+  {
+   "file": "assets/photos/xylodon-sambuci-2.jpg",
+   "credit": "(c) Susan Marley, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/64254804"
+  }
+ ],
+ "psathyrella-piluliformis": [
+  {
+   "file": "assets/photos/psathyrella-piluliformis-1.jpg",
+   "credit": "(c) Michael Warner, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/196707053"
+  },
+  {
+   "file": "assets/photos/psathyrella-piluliformis-2.jpg",
+   "credit": "(c) Óscar Sampedro, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/261436015"
+  }
+ ],
+ "polyporus-leptocephalus": [
+  {
+   "file": "assets/photos/polyporus-leptocephalus-1.jpg",
+   "credit": "(c) W Rao, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/223277752"
+  },
+  {
+   "file": "assets/photos/polyporus-leptocephalus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/52408183"
+  }
+ ],
+ "pholiota-squarrosa": [
+  {
+   "file": "assets/photos/pholiota-squarrosa-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/191362663"
+  },
+  {
+   "file": "assets/photos/pholiota-squarrosa-2.jpg",
+   "credit": "(c) Summit Metro Parks, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/7713492"
+  }
+ ],
+ "collybiopsis-ramealis": [
+  {
+   "file": "assets/photos/collybiopsis-ramealis-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/134411075"
+  },
+  {
+   "file": "assets/photos/collybiopsis-ramealis-2.jpg",
+   "credit": "(c) Markus Krieger, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/62380630"
+  }
+ ],
+ "clavulina-coralloides": [
+  {
+   "file": "assets/photos/clavulina-coralloides-1.jpg",
+   "credit": "(c) Katrin Simon, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/63401544"
+  },
+  {
+   "file": "assets/photos/clavulina-coralloides-2.jpg",
+   "credit": "(c) David Anderson, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/65224298"
+  }
+ ],
+ "hygrocybe-reidii": [
+  {
+   "file": "assets/photos/hygrocybe-reidii-1.jpg",
+   "credit": "(c) Melanie Stanton, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/325334891"
+  },
+  {
+   "file": "assets/photos/hygrocybe-reidii-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/313354443"
+  }
+ ],
+ "mycena-leptocephala": [
+  {
+   "file": "assets/photos/mycena-leptocephala-1.jpg",
+   "credit": "(c) Annie Weissman, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/62575677"
+  },
+  {
+   "file": "assets/photos/mycena-leptocephala-2.jpg",
+   "credit": "(c) Michael J. Papay, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/231432254"
+  }
+ ],
+ "hygrocybe-insipida": [
+  {
+   "file": "assets/photos/hygrocybe-insipida-1.jpg",
+   "credit": "(c) Patrick Bayan, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/251339065"
+  },
+  {
+   "file": "assets/photos/hygrocybe-insipida-2.jpg",
+   "credit": "(c) Daniel Seth Jackson, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/99523133"
+  }
+ ],
+ "hygrocybe-quieta": [
+  {
+   "file": "assets/photos/hygrocybe-quieta-1.jpg",
+   "credit": "(c) Daniel Ghyselinck, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/249906553"
+  },
+  {
+   "file": "assets/photos/hygrocybe-quieta-2.jpg",
+   "credit": "(c) betony13, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/405582734"
+  }
+ ],
+ "lycoperdon-nigrescens": [
+  {
+   "file": "assets/photos/lycoperdon-nigrescens-1.jpg",
+   "credit": "(c) reagan peschke, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/322565041"
+  },
+  {
+   "file": "assets/photos/lycoperdon-nigrescens-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/413129535"
+  }
+ ],
+ "ganoderma-applanatum": [
+  {
+   "file": "assets/photos/ganoderma-applanatum-1.jpg",
+   "credit": "(c) Aaron Liston, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/172338137"
+  },
+  {
+   "file": "assets/photos/ganoderma-applanatum-2.jpg",
+   "credit": "(c) Paul Lewis, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/99662513"
+  }
+ ],
+ "mycena-epipterygia": [
+  {
+   "file": "assets/photos/mycena-epipterygia-1.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/190372043"
+  },
+  {
+   "file": "assets/photos/mycena-epipterygia-2.jpg",
+   "credit": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4581443"
+  }
+ ],
+ "russula-fellea": [
+  {
+   "file": "assets/photos/russula-fellea-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/167700731"
+  },
+  {
+   "file": "assets/photos/russula-fellea-2.jpg",
+   "credit": "(c) Heiko Weber, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/409281252"
+  }
+ ],
+ "russula-betularum": [
+  {
+   "file": "assets/photos/russula-betularum-1.jpg",
+   "credit": "(c) Richard Jacob, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/136124806"
+  },
+  {
+   "file": "assets/photos/russula-betularum-2.jpg",
+   "credit": "(c) Petr Harant, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/188652113"
+  }
+ ],
+ "panaeolus-papilionaceus": [
+  {
+   "file": "assets/photos/panaeolus-papilionaceus-1.jpg",
+   "credit": "(c) Ryan Donnelly, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/25955852"
+  },
+  {
+   "file": "assets/photos/panaeolus-papilionaceus-2.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/149270519"
+  }
+ ],
+ "phlebia-radiata": [
+  {
+   "file": "assets/photos/phlebia-radiata-1.jpg",
+   "credit": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/35230301"
+  },
+  {
+   "file": "assets/photos/phlebia-radiata-2.jpg",
+   "credit": "(c) Павлик Лисицын, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/64615006"
+  }
+ ],
+ "crepidotus-mollis": [
+  {
+   "file": "assets/photos/crepidotus-mollis-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/36895262"
+  },
+  {
+   "file": "assets/photos/crepidotus-mollis-2.jpg",
+   "credit": "(c) tharkibo, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/19145856"
+  }
+ ],
+ "trichaptum-abietinum": [
+  {
+   "file": "assets/photos/trichaptum-abietinum-1.jpg",
+   "credit": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/4951912"
+  },
+  {
+   "file": "assets/photos/trichaptum-abietinum-2.jpg",
+   "credit": "(c) dschigel, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/36572395"
+  }
+ ],
+ "stereum-gausapatum": [
+  {
+   "file": "assets/photos/stereum-gausapatum-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/15616102"
+  },
+  {
+   "file": "assets/photos/stereum-gausapatum-2.jpg",
+   "credit": "(c) Arthur Rowan M., some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/334623919"
+  }
+ ],
+ "kretzschmaria-deusta": [
+  {
+   "file": "assets/photos/kretzschmaria-deusta-1.jpg",
+   "credit": "(c) Kalvin Chan, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/119928545"
+  },
+  {
+   "file": "assets/photos/kretzschmaria-deusta-2.jpg",
+   "credit": "(c) Virn Stothers, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/265044700"
+  }
+ ],
+ "mycena-haematopus": [
+  {
+   "file": "assets/photos/mycena-haematopus-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/146450312"
+  },
+  {
+   "file": "assets/photos/mycena-haematopus-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/179583468"
+  }
+ ],
+ "gliophorus-laetus": [
+  {
+   "file": "assets/photos/gliophorus-laetus-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/134803286"
+  },
+  {
+   "file": "assets/photos/gliophorus-laetus-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4737446"
+  }
+ ],
+ "gliophorus-irrigatus": [
+  {
+   "file": "assets/photos/gliophorus-irrigatus-1.jpg",
+   "credit": "(c) Nat Gorka, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/389164185"
+  },
+  {
+   "file": "assets/photos/gliophorus-irrigatus-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4749059"
+  }
+ ],
+ "hymenochaete-rubiginosa": [
+  {
+   "file": "assets/photos/hymenochaete-rubiginosa-1.jpg",
+   "credit": "(c) reagan peschke, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/326716332"
+  },
+  {
+   "file": "assets/photos/hymenochaete-rubiginosa-2.jpg",
+   "credit": "(c) Paul Roots, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/97581318"
+  }
+ ],
+ "hydnum-repandum": [
+  {
+   "file": "assets/photos/hydnum-repandum-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/190829667"
+  },
+  {
+   "file": "assets/photos/hydnum-repandum-2.jpg",
+   "credit": "(c) Carminda Santos, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/335230011"
+  }
+ ],
+ "phaeolus-schweinitzii": [
+  {
+   "file": "assets/photos/phaeolus-schweinitzii-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/188480015"
+  },
+  {
+   "file": "assets/photos/phaeolus-schweinitzii-2.jpg",
+   "credit": "(c) David Orlovich, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/71351482"
+  }
+ ],
+ "mycena-polygramma": [
+  {
+   "file": "assets/photos/mycena-polygramma-1.jpg",
+   "credit": "(c) Gergely Nigg, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/326170323"
+  },
+  {
+   "file": "assets/photos/mycena-polygramma-2.jpg",
+   "credit": "(c) Heiko Weber, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/321463436"
+  }
+ ],
+ "exidia-nucleata": [
+  {
+   "file": "assets/photos/exidia-nucleata-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/36946862"
+  },
+  {
+   "file": "assets/photos/exidia-nucleata-2.jpg",
+   "credit": "(c) Daniel Cahen, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/255204499"
+  }
+ ],
+ "calocybe-gambosa": [
+  {
+   "file": "assets/photos/calocybe-gambosa-1.jpg",
+   "credit": "(c) Susan Marley, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/153840815"
+  },
+  {
+   "file": "assets/photos/calocybe-gambosa-2.jpg",
+   "credit": "(c) Lee Miller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/160062642"
+  }
+ ],
+ "infundibulicybe-geotropa": [
+  {
+   "file": "assets/photos/infundibulicybe-geotropa-1.jpg",
+   "credit": "(c) captainclover, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/138839681"
+  },
+  {
+   "file": "assets/photos/infundibulicybe-geotropa-2.jpg",
+   "credit": "(c) bogsuckers, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/101403147"
+  }
+ ],
+ "lactarius-glyciosmus": [
+  {
+   "file": "assets/photos/lactarius-glyciosmus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/245833915"
+  },
+  {
+   "file": "assets/photos/lactarius-glyciosmus-2.jpg",
+   "credit": "(c) David Orlovich, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/77716978"
+  }
+ ],
+ "tricholoma-fulvum": [
+  {
+   "file": "assets/photos/tricholoma-fulvum-1.jpg",
+   "credit": "(c) Jose Castro, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/320195340"
+  },
+  {
+   "file": "assets/photos/tricholoma-fulvum-2.jpg",
+   "credit": "(c) Paco Bergson, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/98290566"
+  }
+ ],
+ "porpolomopsis-calyptriformis": [
+  {
+   "file": "assets/photos/porpolomopsis-calyptriformis-1.jpg",
+   "credit": "(c) reagan peschke, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/265914140"
+  },
+  {
+   "file": "assets/photos/porpolomopsis-calyptriformis-2.jpg",
+   "credit": "(c) Patrick Bayan, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/193889260"
+  }
+ ],
+ "russula-fragilis": [
+  {
+   "file": "assets/photos/russula-fragilis-1.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/99407726"
+  },
+  {
+   "file": "assets/photos/russula-fragilis-2.jpg",
+   "credit": "(c) Davide Puddu, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/19060626"
+  }
+ ],
+ "aleuria-aurantia": [
+  {
+   "file": "assets/photos/aleuria-aurantia-1.jpg",
+   "credit": "(c) Jerry Cooper, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/47453455"
+  },
+  {
+   "file": "assets/photos/aleuria-aurantia-2.jpg",
+   "credit": "(c) Jacqui Geux, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/85838917"
+  }
+ ],
+ "exidia-thuretiana": [
+  {
+   "file": "assets/photos/exidia-thuretiana-1.jpg",
+   "credit": "(c) Colin Legg, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/199193906"
+  },
+  {
+   "file": "assets/photos/exidia-thuretiana-2.jpg",
+   "credit": "(c) Drepanostoma, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/18121681"
+  }
+ ],
+ "lactarius-rufus": [
+  {
+   "file": "assets/photos/lactarius-rufus-1.jpg",
+   "credit": "(c) John Barkla, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://naturewatch.org.nz/observations/403052"
+  },
+  {
+   "file": "assets/photos/lactarius-rufus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/310388014"
+  }
+ ],
+ "xerocomus-subtomentosus": [
+  {
+   "file": "assets/photos/xerocomus-subtomentosus-1.jpg",
+   "credit": "(c) Tony, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/401744563"
+  },
+  {
+   "file": "assets/photos/xerocomus-subtomentosus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "http://www.inaturalist.org/observations/3762719"
+  }
+ ],
+ "suillus-luteus": [
+  {
+   "file": "assets/photos/suillus-luteus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/108416993"
+  },
+  {
+   "file": "assets/photos/suillus-luteus-2.jpg",
+   "credit": "(c) Jenny Kirkpatrick, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/36052477"
+  }
+ ],
+ "phloeomana-speirea": [
+  {
+   "file": "assets/photos/phloeomana-speirea-1.jpg",
+   "credit": "(c) Irina Mitine, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/332963244"
+  },
+  {
+   "file": "assets/photos/phloeomana-speirea-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/100003394"
+  }
+ ],
+ "geastrum-triplex": [
+  {
+   "file": "assets/photos/geastrum-triplex-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/16088911"
+  },
+  {
+   "file": "assets/photos/geastrum-triplex-2.jpg",
+   "credit": "(c) Cobi Calyx, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/84645347"
+  }
+ ],
+ "gymnopus-fusipes": [
+  {
+   "file": "assets/photos/gymnopus-fusipes-1.jpg",
+   "credit": "(c) Patrick Bayan, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/223080333"
+  },
+  {
+   "file": "assets/photos/gymnopus-fusipes-2.jpg",
+   "credit": "(c) Daniel Ghyselinck, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/302940057"
+  }
+ ],
+ "crepidotus-cesatii": [
+  {
+   "file": "assets/photos/crepidotus-cesatii-1.jpg",
+   "credit": "(c) Matej Frančeškin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/245775148"
+  },
+  {
+   "file": "assets/photos/crepidotus-cesatii-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/327114009"
+  }
+ ],
+ "chalciporus-piperatus": [
+  {
+   "file": "assets/photos/chalciporus-piperatus-1.jpg",
+   "credit": "(c) derek_onley, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/110031427"
+  },
+  {
+   "file": "assets/photos/chalciporus-piperatus-2.jpg",
+   "credit": "(c) John Barkla, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/79901094"
+  }
+ ],
+ "lycoperdon-excipuliforme": [
+  {
+   "file": "assets/photos/lycoperdon-excipuliforme-1.jpg",
+   "credit": "(c) Tatiana Strus, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/90868827"
+  },
+  {
+   "file": "assets/photos/lycoperdon-excipuliforme-2.jpg",
+   "credit": "(c) Andrew Simon, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/256431623"
+  }
+ ],
+ "infundibulicybe-gibba": [
+  {
+   "file": "assets/photos/infundibulicybe-gibba-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/188754129"
+  },
+  {
+   "file": "assets/photos/infundibulicybe-gibba-2.jpg",
+   "credit": "(c) bogsuckers, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/33858924"
+  }
+ ],
+ "megacollybia-platyphylla": [
+  {
+   "file": "assets/photos/megacollybia-platyphylla-1.jpg",
+   "credit": "(c) Myles McSweeney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/114405407"
+  },
+  {
+   "file": "assets/photos/megacollybia-platyphylla-2.jpg",
+   "credit": "(c) Ross Krisztina, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/191128704"
+  }
+ ],
+ "clavulina-rugosa": [
+  {
+   "file": "assets/photos/clavulina-rugosa-1.jpg",
+   "credit": "(c) Corvi Zeman, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/259105541"
+  },
+  {
+   "file": "assets/photos/clavulina-rugosa-2.jpg",
+   "credit": "(c) Jose Castro, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/37983049"
+  }
+ ],
+ "mycena-tenerrima": [
+  {
+   "file": "assets/photos/mycena-tenerrima-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/196819621"
+  },
+  {
+   "file": "assets/photos/mycena-tenerrima-2.jpg",
+   "credit": "(c) Virn Stothers, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/415956634"
+  }
+ ],
+ "coprinopsis-lagopus": [
+  {
+   "file": "assets/photos/coprinopsis-lagopus-1.jpg",
+   "credit": "(c) Mark Richman, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/24625442"
+  },
+  {
+   "file": "assets/photos/coprinopsis-lagopus-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/333636812"
+  }
+ ],
+ "auricularia-mesenterica": [
+  {
+   "file": "assets/photos/auricularia-mesenterica-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/35814562"
+  },
+  {
+   "file": "assets/photos/auricularia-mesenterica-2.jpg",
+   "credit": "(c) Atsushi Nakajima, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/145665280"
+  }
+ ],
+ "agaricus-sylvaticus": [
+  {
+   "file": "assets/photos/agaricus-sylvaticus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/186778345"
+  },
+  {
+   "file": "assets/photos/agaricus-sylvaticus-2.jpg",
+   "credit": "(c) Justin Paulin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/85874598"
+  }
+ ],
+ "russula-vesca": [
+  {
+   "file": "assets/photos/russula-vesca-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/90685262"
+  },
+  {
+   "file": "assets/photos/russula-vesca-2.jpg",
+   "credit": "(c) Richard Jacob, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/136124803"
+  }
+ ],
+ "panellus-stipticus": [
+  {
+   "file": "assets/photos/panellus-stipticus-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/106224223"
+  },
+  {
+   "file": "assets/photos/panellus-stipticus-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4741414"
+  }
+ ],
+ "clavulina-cinerea": [
+  {
+   "file": "assets/photos/clavulina-cinerea-1.jpg",
+   "credit": "(c) Max Campbell, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/283307935"
+  },
+  {
+   "file": "assets/photos/clavulina-cinerea-2.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/101679032"
+  }
+ ],
+ "lactarius-torminosus": [
+  {
+   "file": "assets/photos/lactarius-torminosus-1.jpg",
+   "credit": "(c) Thea Chesney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/40036226"
+  },
+  {
+   "file": "assets/photos/lactarius-torminosus-2.jpg",
+   "credit": "(c) Davide Puddu, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/19060576"
+  }
+ ],
+ "suillus-bovinus": [
+  {
+   "file": "assets/photos/suillus-bovinus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/92264211"
+  },
+  {
+   "file": "assets/photos/suillus-bovinus-2.jpg",
+   "credit": "(c) Vladimir Atachkin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/234979400"
+  }
+ ],
+ "lycoperdon-pratense": [
+  {
+   "file": "assets/photos/lycoperdon-pratense-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/193941051"
+  },
+  {
+   "file": "assets/photos/lycoperdon-pratense-2.jpg",
+   "credit": "(c) Dayna, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/164123874"
+  }
+ ],
+ "atheniella-flavoalba": [
+  {
+   "file": "assets/photos/atheniella-flavoalba-1.jpg",
+   "credit": "(c) Thea Chesney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/254345141"
+  },
+  {
+   "file": "assets/photos/atheniella-flavoalba-2.jpg",
+   "credit": "(c) Katherine King, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/100416330"
+  }
+ ],
+ "entoloma-rhodopolium": [
+  {
+   "file": "assets/photos/entoloma-rhodopolium-1.jpg",
+   "credit": "(c) Matthew Rozanoff, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/243197008"
+  },
+  {
+   "file": "assets/photos/entoloma-rhodopolium-2.jpg",
+   "credit": "(c) Sam Bucciarelli, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/310889166"
+  }
+ ],
+ "cyanosporus-caesius": [
+  {
+   "file": "assets/photos/cyanosporus-caesius-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4742592"
+  },
+  {
+   "file": "assets/photos/cyanosporus-caesius-2.jpg",
+   "credit": "(c) Tina Ellegaard Poulsen, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/35897808"
+  }
+ ],
+ "psathyrella-corrugis": [
+  {
+   "file": "assets/photos/psathyrella-corrugis-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/271609199"
+  },
+  {
+   "file": "assets/photos/psathyrella-corrugis-2.jpg",
+   "credit": "(c) Jeremiah Degenhardt, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/36674416"
+  }
+ ],
+ "gymnopus-androsaceus": [
+  {
+   "file": "assets/photos/gymnopus-androsaceus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/188519401"
+  },
+  {
+   "file": "assets/photos/gymnopus-androsaceus-2.jpg",
+   "credit": "(c) Vladimír Fuka, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/328664987"
+  }
+ ],
+ "pluteus-salicinus": [
+  {
+   "file": "assets/photos/pluteus-salicinus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/94565173"
+  },
+  {
+   "file": "assets/photos/pluteus-salicinus-2.jpg",
+   "credit": "(c) relew, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/390923758"
+  }
+ ],
+ "amanita-excelsa": [
+  {
+   "file": "assets/photos/amanita-excelsa-1.jpg",
+   "credit": "(c) ikelman, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/374236325"
+  },
+  {
+   "file": "assets/photos/amanita-excelsa-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/344636613"
+  }
+ ],
+ "leccinum-versipelle": [
+  {
+   "file": "assets/photos/leccinum-versipelle-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/121146559"
+  },
+  {
+   "file": "assets/photos/leccinum-versipelle-2.jpg",
+   "credit": "(c) Victoria M., some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/134023744"
+  }
+ ],
+ "scutellinia-scutellata": [
+  {
+   "file": "assets/photos/scutellinia-scutellata-1.jpg",
+   "credit": "(c) Katja Schulz, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4007149"
+  },
+  {
+   "file": "assets/photos/scutellinia-scutellata-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/320690157"
+  }
+ ],
+ "inonotus-hispidus": [
+  {
+   "file": "assets/photos/inonotus-hispidus-1.jpg",
+   "credit": "(c) Katja Schulz, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4404043"
+  },
+  {
+   "file": "assets/photos/inonotus-hispidus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/189974216"
+  }
+ ],
+ "amaropostia-stiptica": [
+  {
+   "file": "assets/photos/amaropostia-stiptica-1.jpg",
+   "credit": "(c) Drepanostoma, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/261820697"
+  },
+  {
+   "file": "assets/photos/amaropostia-stiptica-2.jpg",
+   "credit": "(c) victor laborde, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/410134792"
+  }
+ ],
+ "russula-sardonia": [
+  {
+   "file": "assets/photos/russula-sardonia-1.jpg",
+   "credit": "(c) Virn Stothers, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/264499487"
+  },
+  {
+   "file": "assets/photos/russula-sardonia-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/101609286"
+  }
+ ],
+ "picipes-badius": [
+  {
+   "file": "assets/photos/picipes-badius-1.jpg",
+   "credit": "(c) Gordon C. Snelling, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/18090750"
+  },
+  {
+   "file": "assets/photos/picipes-badius-2.jpg",
+   "credit": "(c) dschigel, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/8300259"
+  }
+ ],
+ "mycena-sanguinolenta": [
+  {
+   "file": "assets/photos/mycena-sanguinolenta-1.jpg",
+   "credit": "(c) Matthew Rozanoff, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/303139129"
+  },
+  {
+   "file": "assets/photos/mycena-sanguinolenta-2.jpg",
+   "credit": "(c) Virn Stothers, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/247123592"
+  }
+ ],
+ "inocybe-lilacina": [
+  {
+   "file": "assets/photos/inocybe-lilacina-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/397051817"
+  },
+  {
+   "file": "assets/photos/inocybe-lilacina-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/309865658"
+  }
+ ],
+ "russula-emetica": [
+  {
+   "file": "assets/photos/russula-emetica-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/323146151"
+  },
+  {
+   "file": "assets/photos/russula-emetica-2.jpg",
+   "credit": "(c) Scott Shanks, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/311966547"
+  }
+ ],
+ "cuphophyllus-russocoriaceus": [
+  {
+   "file": "assets/photos/cuphophyllus-russocoriaceus-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/104477745"
+  },
+  {
+   "file": "assets/photos/cuphophyllus-russocoriaceus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/245881486"
+  }
+ ],
+ "mensularia-radiata": [
+  {
+   "file": "assets/photos/mensularia-radiata-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/179363377"
+  },
+  {
+   "file": "assets/photos/mensularia-radiata-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/251437890"
+  }
+ ],
+ "armillaria-gallica": [
+  {
+   "file": "assets/photos/armillaria-gallica-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/323283087"
+  },
+  {
+   "file": "assets/photos/armillaria-gallica-2.jpg",
+   "credit": "(c) Tina Ellegaard Poulsen, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/34824872"
+  }
+ ],
+ "clitocybe-odora": [
+  {
+   "file": "assets/photos/clitocybe-odora-1.jpg",
+   "credit": "(c) jjfeiler, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/188441010"
+  },
+  {
+   "file": "assets/photos/clitocybe-odora-2.jpg",
+   "credit": "(c) Yves Bas, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/145118902"
+  }
+ ],
+ "pseudosperma-rimosum": [
+  {
+   "file": "assets/photos/pseudosperma-rimosum-1.jpg",
+   "credit": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/352293967"
+  },
+  {
+   "file": "assets/photos/pseudosperma-rimosum-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/408596032"
+  }
+ ],
+ "agaricus-arvensis": [
+  {
+   "file": "assets/photos/agaricus-arvensis-1.jpg",
+   "credit": "(c) Jerry Cooper, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://naturewatch.org.nz/observations/2843777"
+  },
+  {
+   "file": "assets/photos/agaricus-arvensis-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/177322413"
+  }
+ ],
+ "mutinus-caninus": [
+  {
+   "file": "assets/photos/mutinus-caninus-1.jpg",
+   "credit": "(c) Tina Ellegaard Poulsen, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/34824834"
+  },
+  {
+   "file": "assets/photos/mutinus-caninus-2.jpg",
+   "credit": "(c) Jacek Pietruszewski, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/53758945"
+  }
+ ],
+ "lactarius-pyrogalus": [
+  {
+   "file": "assets/photos/lactarius-pyrogalus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/320337879"
+  },
+  {
+   "file": "assets/photos/lactarius-pyrogalus-2.jpg",
+   "credit": "(c) Daniel Ghyselinck, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/402481796"
+  }
+ ],
+ "clavaria-fragilis": [
+  {
+   "file": "assets/photos/clavaria-fragilis-1.jpg",
+   "credit": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/146879386"
+  },
+  {
+   "file": "assets/photos/clavaria-fragilis-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/195702854"
+  }
+ ],
+ "coprinopsis-picacea": [
+  {
+   "file": "assets/photos/coprinopsis-picacea-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/245214818"
+  },
+  {
+   "file": "assets/photos/coprinopsis-picacea-2.jpg",
+   "credit": "(c) Evan M. Raskin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/1341811"
+  }
+ ],
+ "russula-claroflava": [
+  {
+   "file": "assets/photos/russula-claroflava-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/125483071"
+  },
+  {
+   "file": "assets/photos/russula-claroflava-2.jpg",
+   "credit": "(c) tdec, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/183655631"
+  }
+ ],
+ "daedalea-quercina": [
+  {
+   "file": "assets/photos/daedalea-quercina-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4750653"
+  },
+  {
+   "file": "assets/photos/daedalea-quercina-2.jpg",
+   "credit": "(c) Robert M Hallock, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/129742553"
+  }
+ ],
+ "clavulinopsis-fusiformis": [
+  {
+   "file": "assets/photos/clavulinopsis-fusiformis-1.jpg",
+   "credit": "(c) Tom Norton, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/15817692"
+  },
+  {
+   "file": "assets/photos/clavulinopsis-fusiformis-2.jpg",
+   "credit": "(c) Tom Norton, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/15755820"
+  }
+ ],
+ "agaricus-xanthodermus": [
+  {
+   "file": "assets/photos/agaricus-xanthodermus-1.jpg",
+   "credit": "(c) Anisha Kumra, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/87794170"
+  },
+  {
+   "file": "assets/photos/agaricus-xanthodermus-2.jpg",
+   "credit": "(c) Johan Adler, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/296534076"
+  }
+ ],
+ "calvatia-gigantea": [
+  {
+   "file": "assets/photos/calvatia-gigantea-1.jpg",
+   "credit": "(c) Jacqui Geux, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://naturewatch.org.nz/observations/2737290"
+  },
+  {
+   "file": "assets/photos/calvatia-gigantea-2.jpg",
+   "credit": "(c) Adam Wilson, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/41834267"
+  }
+ ],
+ "volvopluteus-gloiocephalus": [
+  {
+   "file": "assets/photos/volvopluteus-gloiocephalus-1.jpg",
+   "credit": "(c) Cristóbal Ponce Figueroa, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/303984104"
+  },
+  {
+   "file": "assets/photos/volvopluteus-gloiocephalus-2.jpg",
+   "credit": "(c) Cristóbal Ponce Figueroa, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/370723285"
+  }
+ ],
+ "stereum-sanguinolentum": [
+  {
+   "file": "assets/photos/stereum-sanguinolentum-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/21066003"
+  },
+  {
+   "file": "assets/photos/stereum-sanguinolentum-2.jpg",
+   "credit": "(c) Roman A. Lagazyuk (Роман А. Лагазюк), some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/246594851"
+  }
+ ],
+ "lyophyllum-decastes": [
+  {
+   "file": "assets/photos/lyophyllum-decastes-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/189058610"
+  },
+  {
+   "file": "assets/photos/lyophyllum-decastes-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/188519411"
+  }
+ ],
+ "stropharia-aeruginosa": [
+  {
+   "file": "assets/photos/stropharia-aeruginosa-1.jpg",
+   "credit": "(c) Todd Huang, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/197519231"
+  },
+  {
+   "file": "assets/photos/stropharia-aeruginosa-2.jpg",
+   "credit": "(c) Todd Huang, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/196973705"
+  }
+ ],
+ "rickenella-swartzii": [
+  {
+   "file": "assets/photos/rickenella-swartzii-1.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/104842383"
+  },
+  {
+   "file": "assets/photos/rickenella-swartzii-2.jpg",
+   "credit": "(c) Thomas Corrigan, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/348415212"
+  }
+ ],
+ "schizophyllum-commune": [
+  {
+   "file": "assets/photos/schizophyllum-commune-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/202142361"
+  },
+  {
+   "file": "assets/photos/schizophyllum-commune-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/146350590"
+  }
+ ],
+ "clavulinopsis-luteoalba": [
+  {
+   "file": "assets/photos/clavulinopsis-luteoalba-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/190418885"
+  },
+  {
+   "file": "assets/photos/clavulinopsis-luteoalba-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/249162683"
+  }
+ ],
+ "baeospora-myosura": [
+  {
+   "file": "assets/photos/baeospora-myosura-1.jpg",
+   "credit": "(c) Steven Lamonde, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/188667792"
+  },
+  {
+   "file": "assets/photos/baeospora-myosura-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/141666544"
+  }
+ ],
+ "lactarius-vietus": [
+  {
+   "file": "assets/photos/lactarius-vietus-1.jpg",
+   "credit": "(c) Nina Filippova, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/56647662"
+  },
+  {
+   "file": "assets/photos/lactarius-vietus-2.jpg",
+   "credit": "(c) Nina Filippova, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/94234752"
+  }
+ ],
+ "phaeotremella-foliacea": [
+  {
+   "file": "assets/photos/phaeotremella-foliacea-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/3467521"
+  },
+  {
+   "file": "assets/photos/phaeotremella-foliacea-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/34674424"
+  }
+ ],
+ "amanita-vaginata": [
+  {
+   "file": "assets/photos/amanita-vaginata-1.jpg",
+   "credit": "(c) Vasco Henrique Oliveira Fonseca, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/249182135"
+  },
+  {
+   "file": "assets/photos/amanita-vaginata-2.jpg",
+   "credit": "(c) Dominic McLean, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/145029482"
+  }
+ ],
+ "tricholoma-sulphureum": [
+  {
+   "file": "assets/photos/tricholoma-sulphureum-1.jpg",
+   "credit": "(c) Paco Bergson, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/188000220"
+  },
+  {
+   "file": "assets/photos/tricholoma-sulphureum-2.jpg",
+   "credit": "(c) relew, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/309456180"
+  }
+ ],
+ "lactarius-deliciosus": [
+  {
+   "file": "assets/photos/lactarius-deliciosus-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/253233776"
+  },
+  {
+   "file": "assets/photos/lactarius-deliciosus-2.jpg",
+   "credit": "(c) Oleg Kosterin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/63571166"
+  }
+ ],
+ "mycena-acicula": [
+  {
+   "file": "assets/photos/mycena-acicula-1.jpg",
+   "credit": "(c) Dmitriy Bochkov, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/21822850"
+  },
+  {
+   "file": "assets/photos/mycena-acicula-2.jpg",
+   "credit": "(c) Michael J. Papay, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/231916935"
+  }
+ ],
+ "laccaria-proxima": [
+  {
+   "file": "assets/photos/laccaria-proxima-1.jpg",
+   "credit": "(c) Tatiana Strus, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/94832734"
+  },
+  {
+   "file": "assets/photos/laccaria-proxima-2.jpg",
+   "credit": "(c) Michel Langeveld, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/246910827"
+  }
+ ],
+ "tricholoma-terreum": [
+  {
+   "file": "assets/photos/tricholoma-terreum-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/103057343"
+  },
+  {
+   "file": "assets/photos/tricholoma-terreum-2.jpg",
+   "credit": "(c) Gianni Del Bufalo bygdb, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/333303871"
+  }
+ ],
+ "mycena-aetites": [
+  {
+   "file": "assets/photos/mycena-aetites-1.jpg",
+   "credit": "(c) Dorte Stokholm, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/32590386"
+  },
+  {
+   "file": "assets/photos/mycena-aetites-2.jpg",
+   "credit": "(c) Bohan Jia, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/250290039"
+  }
+ ],
+ "craterellus-tubaeformis": [
+  {
+   "file": "assets/photos/craterellus-tubaeformis-1.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/103161819"
+  },
+  {
+   "file": "assets/photos/craterellus-tubaeformis-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/207505336"
+  }
+ ],
+ "hebeloma-mesophaeum": [
+  {
+   "file": "assets/photos/hebeloma-mesophaeum-1.jpg",
+   "credit": "(c) Michel Langeveld, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/254134043"
+  },
+  {
+   "file": "assets/photos/hebeloma-mesophaeum-2.jpg",
+   "credit": "(c) Jerry Cooper, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://naturewatch.org.nz/observations/1061915"
+  }
+ ],
+ "plicatura-crispa": [
+  {
+   "file": "assets/photos/plicatura-crispa-1.jpg",
+   "credit": "(c) Ксения Волянская, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/386479912"
+  },
+  {
+   "file": "assets/photos/plicatura-crispa-2.jpg",
+   "credit": "(c) relew, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/412783947"
+  }
+ ],
+ "lentinus-brumalis": [
+  {
+   "file": "assets/photos/lentinus-brumalis-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/143439178"
+  },
+  {
+   "file": "assets/photos/lentinus-brumalis-2.jpg",
+   "credit": "(c) Matthew Wehman, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/249410459"
+  }
+ ],
+ "lactarius-camphoratus": [
+  {
+   "file": "assets/photos/lactarius-camphoratus-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/176822014"
+  },
+  {
+   "file": "assets/photos/lactarius-camphoratus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/229131321"
+  }
+ ],
+ "bovista-plumbea": [
+  {
+   "file": "assets/photos/bovista-plumbea-1.jpg",
+   "credit": "(c) Zac T., some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/338170324"
+  },
+  {
+   "file": "assets/photos/bovista-plumbea-2.jpg",
+   "credit": "(c) Jose Castro, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/125579741"
+  }
+ ],
+ "hygrocybe-glutinipes": [
+  {
+   "file": "assets/photos/hygrocybe-glutinipes-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/221678113"
+  },
+  {
+   "file": "assets/photos/hygrocybe-glutinipes-2.jpg",
+   "credit": "(c) Bohan Jia, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/247077069"
+  }
+ ],
+ "scleroderma-areolatum": [
+  {
+   "file": "assets/photos/scleroderma-areolatum-1.jpg",
+   "credit": "(c) desertnaturalist, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/134759178"
+  },
+  {
+   "file": "assets/photos/scleroderma-areolatum-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/178748359"
+  }
+ ],
+ "sparassis-crispa": [
+  {
+   "file": "assets/photos/sparassis-crispa-1.jpg",
+   "credit": "(c) Alex Press, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/411445823"
+  },
+  {
+   "file": "assets/photos/sparassis-crispa-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/31628430"
+  }
+ ],
+ "lactarius-pubescens": [
+  {
+   "file": "assets/photos/lactarius-pubescens-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "http://naturewatch.org.nz/observations/5450799"
+  },
+  {
+   "file": "assets/photos/lactarius-pubescens-2.jpg",
+   "credit": "(c) Lesley Marrion-Cole, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/139249481"
+  }
+ ],
+ "grifola-frondosa": [
+  {
+   "file": "assets/photos/grifola-frondosa-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/96926770"
+  },
+  {
+   "file": "assets/photos/grifola-frondosa-2.jpg",
+   "credit": "(c) Mark Apgar, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/33028382"
+  }
+ ],
+ "clitocybe-vibecina": [
+  {
+   "file": "assets/photos/clitocybe-vibecina-1.jpg",
+   "credit": "(c) Jason Grant, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/66047277"
+  },
+  {
+   "file": "assets/photos/clitocybe-vibecina-2.jpg",
+   "credit": "(c) victor laborde, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/254085684"
+  }
+ ],
+ "lactarius-deterrimus": [
+  {
+   "file": "assets/photos/lactarius-deterrimus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/101708519"
+  },
+  {
+   "file": "assets/photos/lactarius-deterrimus-2.jpg",
+   "credit": "(c) Marilyne Busque-Dubois, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/96854604"
+  }
+ ],
+ "stereum-subtomentosum": [
+  {
+   "file": "assets/photos/stereum-subtomentosum-1.jpg",
+   "credit": "(c) Heiko Weber, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/416329483"
+  },
+  {
+   "file": "assets/photos/stereum-subtomentosum-2.jpg",
+   "credit": "(c) Christine Young, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/66805023"
+  }
+ ],
+ "pholiota-gummosa": [
+  {
+   "file": "assets/photos/pholiota-gummosa-1.jpg",
+   "credit": "(c) Patrick Bayan, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/301466874"
+  },
+  {
+   "file": "assets/photos/pholiota-gummosa-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/320865323"
+  }
+ ],
+ "russula-xerampelina": [
+  {
+   "file": "assets/photos/russula-xerampelina-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/65869848"
+  },
+  {
+   "file": "assets/photos/russula-xerampelina-2.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/143077763"
+  }
+ ],
+ "coniophora-puteana": [
+  {
+   "file": "assets/photos/coniophora-puteana-1.jpg",
+   "credit": "(c) Paul Cook, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4641999"
+  },
+  {
+   "file": "assets/photos/coniophora-puteana-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/200577021"
+  }
+ ],
+ "hydnellum-peckii": [
+  {
+   "file": "assets/photos/hydnellum-peckii-1.jpg",
+   "credit": "(c) Morten Ross, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/68330164"
+  },
+  {
+   "file": "assets/photos/hydnellum-peckii-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/106192167"
+  }
+ ],
+ "thelephora-terrestris": [
+  {
+   "file": "assets/photos/thelephora-terrestris-1.jpg",
+   "credit": "(c) W Rao, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/247720367"
+  },
+  {
+   "file": "assets/photos/thelephora-terrestris-2.jpg",
+   "credit": "(c) WF_MI, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/241377789"
+  }
+ ],
+ "hygrocybe-miniata": [
+  {
+   "file": "assets/photos/hygrocybe-miniata-1.jpg",
+   "credit": "(c) Richard Jacob, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/16738952"
+  },
+  {
+   "file": "assets/photos/hygrocybe-miniata-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/135350020"
+  }
+ ],
+ "entoloma-sericellum": [
+  {
+   "file": "assets/photos/entoloma-sericellum-1.jpg",
+   "credit": "(c) Jerry Cooper, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/131141015"
+  },
+  {
+   "file": "assets/photos/entoloma-sericellum-2.jpg",
+   "credit": "(c) Daniel Ghyselinck, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/317781907"
+  }
+ ],
+ "pleurotus-cornucopiae": [
+  {
+   "file": "assets/photos/pleurotus-cornucopiae-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/81795972"
+  },
+  {
+   "file": "assets/photos/pleurotus-cornucopiae-2.jpg",
+   "credit": "(c) aarongunnar, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/9889132"
+  }
+ ],
+ "lactifluus-vellereus": [
+  {
+   "file": "assets/photos/lactifluus-vellereus-1.jpg",
+   "credit": "(c) Paco Bergson, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/59948684"
+  },
+  {
+   "file": "assets/photos/lactifluus-vellereus-2.jpg",
+   "credit": "(c) antrum, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/61674559"
+  }
+ ],
+ "xerocomellus-pruinatus": [
+  {
+   "file": "assets/photos/xerocomellus-pruinatus-1.jpg",
+   "credit": "(c) Kieran Roy Powell, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/186462644"
+  },
+  {
+   "file": "assets/photos/xerocomellus-pruinatus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/137564369"
+  }
+ ],
+ "cortinarius-hemitrichus": [
+  {
+   "file": "assets/photos/cortinarius-hemitrichus-1.jpg",
+   "credit": "(c) Jan Sheppard, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/98189946"
+  },
+  {
+   "file": "assets/photos/cortinarius-hemitrichus-2.jpg",
+   "credit": "(c) Matthew Rozanoff, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/239047784"
+  }
+ ],
+ "rhodotus-palmatus": [
+  {
+   "file": "assets/photos/rhodotus-palmatus-1.jpg",
+   "credit": "(c) Viktor, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/186459563"
+  },
+  {
+   "file": "assets/photos/rhodotus-palmatus-2.jpg",
+   "credit": "(c) Matthew Rose, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/98215665"
+  }
+ ],
+ "suillus-variegatus": [
+  {
+   "file": "assets/photos/suillus-variegatus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/238596424"
+  },
+  {
+   "file": "assets/photos/suillus-variegatus-2.jpg",
+   "credit": "(c) Andrew Melton, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/138894091"
+  }
+ ],
+ "sarcomyxa-serotina": [
+  {
+   "file": "assets/photos/sarcomyxa-serotina-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/190291370"
+  },
+  {
+   "file": "assets/photos/sarcomyxa-serotina-2.jpg",
+   "credit": "(c) Clay Gibbons, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/251244000"
+  }
+ ],
+ "pseudoclitocybe-cyathiformis": [
+  {
+   "file": "assets/photos/pseudoclitocybe-cyathiformis-1.jpg",
+   "credit": "(c) Alexandr Stanislavschi, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/190494120"
+  },
+  {
+   "file": "assets/photos/pseudoclitocybe-cyathiformis-2.jpg",
+   "credit": "(c) André CV, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/414885474"
+  }
+ ],
+ "rugosomyces-carneus": [
+  {
+   "file": "assets/photos/rugosomyces-carneus-1.jpg",
+   "credit": "(c) Grey Smith, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/75586719"
+  },
+  {
+   "file": "assets/photos/rugosomyces-carneus-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4676803"
+  }
+ ],
+ "agaricus-sylvicola": [
+  {
+   "file": "assets/photos/agaricus-sylvicola-1.jpg",
+   "credit": "(c) Vladimir Romanov, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/237121893"
+  },
+  {
+   "file": "assets/photos/agaricus-sylvicola-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "http://www.inaturalist.org/observations/4098338"
+  }
+ ],
+ "cortinarius-anomalus": [
+  {
+   "file": "assets/photos/cortinarius-anomalus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/33205611"
+  },
+  {
+   "file": "assets/photos/cortinarius-anomalus-2.jpg",
+   "credit": "(c) Sam Bucciarelli, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/400375358"
+  }
+ ],
+ "stropharia-caerulea": [
+  {
+   "file": "assets/photos/stropharia-caerulea-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/188728693"
+  },
+  {
+   "file": "assets/photos/stropharia-caerulea-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/410438378"
+  }
+ ],
+ "entoloma-sericeum": [
+  {
+   "file": "assets/photos/entoloma-sericeum-1.jpg",
+   "credit": "(c) Karim Haddad, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/18514469"
+  },
+  {
+   "file": "assets/photos/entoloma-sericeum-2.jpg",
+   "credit": "(c) Jerry Cooper, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/18506307"
+  }
+ ],
+ "tricholoma-ustale": [
+  {
+   "file": "assets/photos/tricholoma-ustale-1.jpg",
+   "credit": "(c) Michel Langeveld, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/407255477"
+  },
+  {
+   "file": "assets/photos/tricholoma-ustale-2.jpg",
+   "credit": "(c) Michel Langeveld, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/321056995"
+  }
+ ],
+ "russula-delica": [
+  {
+   "file": "assets/photos/russula-delica-1.jpg",
+   "credit": "(c) open_a_ir, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/316453298"
+  },
+  {
+   "file": "assets/photos/russula-delica-2.jpg",
+   "credit": "(c) Виктория Билоус, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/56718889"
+  }
+ ],
+ "macrolepiota-mastoidea": [
+  {
+   "file": "assets/photos/macrolepiota-mastoidea-1.jpg",
+   "credit": "(c) ahabo, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/410089341"
+  },
+  {
+   "file": "assets/photos/macrolepiota-mastoidea-2.jpg",
+   "credit": "(c) Dávid Horváth, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/326983642"
+  }
+ ],
+ "abortiporus-biennis": [
+  {
+   "file": "assets/photos/abortiporus-biennis-1.jpg",
+   "credit": "(c) Celeste Ray, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/33282282"
+  },
+  {
+   "file": "assets/photos/abortiporus-biennis-2.jpg",
+   "credit": "(c) Botany Beck, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/320349714"
+  }
+ ],
+ "agrocybe-praecox": [
+  {
+   "file": "assets/photos/agrocybe-praecox-1.jpg",
+   "credit": "(c) sylbobaggins, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/365624168"
+  },
+  {
+   "file": "assets/photos/agrocybe-praecox-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/160867255"
+  }
+ ],
+ "ramaria-stricta": [
+  {
+   "file": "assets/photos/ramaria-stricta-1.jpg",
+   "credit": "(c) Richard Jacob, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/136496609"
+  },
+  {
+   "file": "assets/photos/ramaria-stricta-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4750446"
+  }
+ ],
+ "psathyrella-spadiceogrisea": [
+  {
+   "file": "assets/photos/psathyrella-spadiceogrisea-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/418431481"
+  },
+  {
+   "file": "assets/photos/psathyrella-spadiceogrisea-2.jpg",
+   "credit": "(c) Nicola Crockford, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/204153930"
+  }
+ ],
+ "trametes-hirsuta": [
+  {
+   "file": "assets/photos/trametes-hirsuta-1.jpg",
+   "credit": "(c) Deana Tempest Thomas, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/38214992"
+  },
+  {
+   "file": "assets/photos/trametes-hirsuta-2.jpg",
+   "credit": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/39041668"
+  }
+ ],
+ "polyporus-tuberaster": [
+  {
+   "file": "assets/photos/polyporus-tuberaster-1.jpg",
+   "credit": "(c) Enrico Tomschke, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/49645427"
+  },
+  {
+   "file": "assets/photos/polyporus-tuberaster-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4736961"
+  }
+ ],
+ "gloeophyllum-sepiarium": [
+  {
+   "file": "assets/photos/gloeophyllum-sepiarium-1.jpg",
+   "credit": "(c) Valentin Kosterin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/56414528"
+  },
+  {
+   "file": "assets/photos/gloeophyllum-sepiarium-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/390297340"
+  }
+ ],
+ "russula-foetens": [
+  {
+   "file": "assets/photos/russula-foetens-1.jpg",
+   "credit": "(c) Анна Кириченко, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/94315639"
+  },
+  {
+   "file": "assets/photos/russula-foetens-2.jpg",
+   "credit": "(c) Полина Полежанкина, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/311187153"
+  }
+ ],
+ "panaeolus-semiovatus": [
+  {
+   "file": "assets/photos/panaeolus-semiovatus-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/101529104"
+  },
+  {
+   "file": "assets/photos/panaeolus-semiovatus-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4738466"
+  }
+ ],
+ "hypholoma-lateritium": [
+  {
+   "file": "assets/photos/hypholoma-lateritium-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/138557463"
+  },
+  {
+   "file": "assets/photos/hypholoma-lateritium-2.jpg",
+   "credit": "(c) nebrooks, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/253198422"
+  }
+ ],
+ "echinoderma-asperum": [
+  {
+   "file": "assets/photos/echinoderma-asperum-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/188283848"
+  },
+  {
+   "file": "assets/photos/echinoderma-asperum-2.jpg",
+   "credit": "(c) ewasiukb, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/240706714"
+  }
+ ],
+ "peziza-badia": [
+  {
+   "file": "assets/photos/peziza-badia-1.jpg",
+   "credit": "(c) Сергей Крыленко, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/31237690"
+  },
+  {
+   "file": "assets/photos/peziza-badia-2.jpg",
+   "credit": "(c) Richard Jacob, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/181153098"
+  }
+ ],
+ "marasmius-epiphyllus": [
+  {
+   "file": "assets/photos/marasmius-epiphyllus-1.jpg",
+   "credit": "(c) Dmitry Galitsyn, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/239573681"
+  },
+  {
+   "file": "assets/photos/marasmius-epiphyllus-2.jpg",
+   "credit": "(c) Tatiana Strus, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/62289272"
+  }
+ ],
+ "clavaria-fumosa": [
+  {
+   "file": "assets/photos/clavaria-fumosa-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/5003056"
+  },
+  {
+   "file": "assets/photos/clavaria-fumosa-2.jpg",
+   "credit": "(c) Adam J. Searcy, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/4995671"
+  }
+ ],
+ "agaricus-augustus": [
+  {
+   "file": "assets/photos/agaricus-augustus-1.jpg",
+   "credit": "(c) Garth Harwood, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/29295791"
+  },
+  {
+   "file": "assets/photos/agaricus-augustus-2.jpg",
+   "credit": "(c) Lauren Ware, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/174493079"
+  }
+ ],
+ "chroogomphus-rutilus": [
+  {
+   "file": "assets/photos/chroogomphus-rutilus-1.jpg",
+   "credit": "(c) Julien Tchilinguirian, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/56024084"
+  },
+  {
+   "file": "assets/photos/chroogomphus-rutilus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/92886090"
+  }
+ ],
+ "pseudoinonotus-dryadeus": [
+  {
+   "file": "assets/photos/pseudoinonotus-dryadeus-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/16820073"
+  },
+  {
+   "file": "assets/photos/pseudoinonotus-dryadeus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/235641422"
+  }
+ ],
+ "mycena-pelianthina": [
+  {
+   "file": "assets/photos/mycena-pelianthina-1.jpg",
+   "credit": "(c) Virn Stothers, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/404001255"
+  },
+  {
+   "file": "assets/photos/mycena-pelianthina-2.jpg",
+   "credit": "(c) Jose Castro, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/399887092"
+  }
+ ],
+ "inocybe-asterospora": [
+  {
+   "file": "assets/photos/inocybe-asterospora-1.jpg",
+   "credit": "(c) Daniel Ghyselinck, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/245614959"
+  },
+  {
+   "file": "assets/photos/inocybe-asterospora-2.jpg",
+   "credit": "(c) victor laborde, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/243043440"
+  }
+ ],
+ "lepista-personata": [
+  {
+   "file": "assets/photos/lepista-personata-1.jpg",
+   "credit": "(c) Михаил Орлов, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/192693606"
+  },
+  {
+   "file": "assets/photos/lepista-personata-2.jpg",
+   "credit": "(c) Виктория Билоус, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/62091789"
+  }
+ ],
+ "bovista-nigrescens": [
+  {
+   "file": "assets/photos/bovista-nigrescens-1.jpg",
+   "credit": "(c) Daniel Ghyselinck, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/409739883"
+  },
+  {
+   "file": "assets/photos/bovista-nigrescens-2.jpg",
+   "credit": "(c) Jon Mortin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/189039724"
+  }
+ ],
+ "suillellus-luridus": [
+  {
+   "file": "assets/photos/suillellus-luridus-1.jpg",
+   "credit": "(c) Michelle W. （鍾偉瑋）, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/87938779"
+  },
+  {
+   "file": "assets/photos/suillellus-luridus-2.jpg",
+   "credit": "(c) Dr. Nasser Halaweh, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/58585940"
+  }
+ ],
+ "armillaria-ostoyae": [
+  {
+   "file": "assets/photos/armillaria-ostoyae-1.jpg",
+   "credit": "(c) harrii, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/323364301"
+  },
+  {
+   "file": "assets/photos/armillaria-ostoyae-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/313929703"
+  }
+ ],
+ "tricholoma-scalpturatum": [
+  {
+   "file": "assets/photos/tricholoma-scalpturatum-1.jpg",
+   "credit": "(c) Gianni Del Bufalo bygdb, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/333303871"
+  },
+  {
+   "file": "assets/photos/tricholoma-scalpturatum-2.jpg",
+   "credit": "(c) Jose Castro, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/39651035"
+  }
+ ],
+ "conocybe-tenera": [
+  {
+   "file": "assets/photos/conocybe-tenera-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/21066932"
+  },
+  {
+   "file": "assets/photos/conocybe-tenera-2.jpg",
+   "credit": "(c) Matej Frančeškin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/218371495"
+  }
+ ],
+ "russula-caerulea": [
+  {
+   "file": "assets/photos/russula-caerulea-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/91235966"
+  },
+  {
+   "file": "assets/photos/russula-caerulea-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/92340310"
+  }
+ ],
+ "hygrophorus-hypothejus": [
+  {
+   "file": "assets/photos/hygrophorus-hypothejus-1.jpg",
+   "credit": "(c) Matthew Wehman, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/406634342"
+  },
+  {
+   "file": "assets/photos/hygrophorus-hypothejus-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4676038"
+  }
+ ],
+ "tapinella-atrotomentosa": [
+  {
+   "file": "assets/photos/tapinella-atrotomentosa-1.jpg",
+   "credit": "(c) Elizabeth Axley, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/234964854"
+  },
+  {
+   "file": "assets/photos/tapinella-atrotomentosa-2.jpg",
+   "credit": "(c) George Pushkal, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/52422142"
+  }
+ ],
+ "bovistella-utriformis": [
+  {
+   "file": "assets/photos/bovistella-utriformis-1.jpg",
+   "credit": "(c) Thierry Helminger, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/275478035"
+  },
+  {
+   "file": "assets/photos/bovistella-utriformis-2.jpg",
+   "credit": "(c) Josh Hedley, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/150907630"
+  }
+ ],
+ "tubaria-conspersa": [
+  {
+   "file": "assets/photos/tubaria-conspersa-1.jpg",
+   "credit": "(c) Justin Paulin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/325420343"
+  },
+  {
+   "file": "assets/photos/tubaria-conspersa-2.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/328431315"
+  }
+ ],
+ "gymnopus-erythropus": [
+  {
+   "file": "assets/photos/gymnopus-erythropus-1.jpg",
+   "credit": "(c) Patrick Bayan, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/317208580"
+  },
+  {
+   "file": "assets/photos/gymnopus-erythropus-2.jpg",
+   "credit": "(c) Anatoliy Ananin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/94812142"
+  }
+ ],
+ "auriscalpium-vulgare": [
+  {
+   "file": "assets/photos/auriscalpium-vulgare-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/106193664"
+  },
+  {
+   "file": "assets/photos/auriscalpium-vulgare-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/193267539"
+  }
+ ],
+ "xerocomellus-porosporus": [
+  {
+   "file": "assets/photos/xerocomellus-porosporus-1.jpg",
+   "credit": "(c) Davide Puddu, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/19068215"
+  },
+  {
+   "file": "assets/photos/xerocomellus-porosporus-2.jpg",
+   "credit": "(c) Patrick Bayan, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/314180393"
+  }
+ ],
+ "phellinus-pomaceus": [
+  {
+   "file": "assets/photos/phellinus-pomaceus-1.jpg",
+   "credit": "(c) zebedeugalinha, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/316186386"
+  },
+  {
+   "file": "assets/photos/phellinus-pomaceus-2.jpg",
+   "credit": "(c) relew, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/282892171"
+  }
+ ],
+ "pleurotus-dryinus": [
+  {
+   "file": "assets/photos/pleurotus-dryinus-1.jpg",
+   "credit": "(c) relew, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/237237651"
+  },
+  {
+   "file": "assets/photos/pleurotus-dryinus-2.jpg",
+   "credit": "(c) LJ Moore-McClelland, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/36978939"
+  }
+ ],
+ "terana-coerulea": [
+  {
+   "file": "assets/photos/terana-coerulea-1.jpg",
+   "credit": "(c) Alex Abair, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/418817246"
+  },
+  {
+   "file": "assets/photos/terana-coerulea-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/137413127"
+  }
+ ],
+ "russula-nitida": [
+  {
+   "file": "assets/photos/russula-nitida-1.jpg",
+   "credit": "(c) Ray Jackson, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/153154260"
+  },
+  {
+   "file": "assets/photos/russula-nitida-2.jpg",
+   "credit": "(c) Matthew Rozanoff, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/303205572"
+  }
+ ],
+ "cyathus-striatus": [
+  {
+   "file": "assets/photos/cyathus-striatus-1.jpg",
+   "credit": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/137754193"
+  },
+  {
+   "file": "assets/photos/cyathus-striatus-2.jpg",
+   "credit": "(c) Michael J. Papay, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/144102383"
+  }
+ ],
+ "hygrocybe-acutoconica": [
+  {
+   "file": "assets/photos/hygrocybe-acutoconica-1.jpg",
+   "credit": "(c) James Cunningham, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/398062349"
+  },
+  {
+   "file": "assets/photos/hygrocybe-acutoconica-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/314278864"
+  }
+ ],
+ "exidia-recisa": [
+  {
+   "file": "assets/photos/exidia-recisa-1.jpg",
+   "credit": "(c) Eugene Popov, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/33371372"
+  },
+  {
+   "file": "assets/photos/exidia-recisa-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/256917948"
+  }
+ ],
+ "leratiomyces-ceres": [
+  {
+   "file": "assets/photos/leratiomyces-ceres-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/100065495"
+  },
+  {
+   "file": "assets/photos/leratiomyces-ceres-2.jpg",
+   "credit": "(c) Annie Weissman, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/63986219"
+  }
+ ],
+ "macrocystidia-cucumis": [
+  {
+   "file": "assets/photos/macrocystidia-cucumis-1.jpg",
+   "credit": "(c) Adi Peter, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/324300905"
+  },
+  {
+   "file": "assets/photos/macrocystidia-cucumis-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/325404708"
+  }
+ ],
+ "lactarius-chrysorrheus": [
+  {
+   "file": "assets/photos/lactarius-chrysorrheus-1.jpg",
+   "credit": "(c) Bryce Thorson, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/306165161"
+  },
+  {
+   "file": "assets/photos/lactarius-chrysorrheus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/27963134"
+  }
+ ],
+ "lactarius-aurantiacus": [
+  {
+   "file": "assets/photos/lactarius-aurantiacus-1.jpg",
+   "credit": "(c) Jose Castro, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/84976736"
+  },
+  {
+   "file": "assets/photos/lactarius-aurantiacus-2.jpg",
+   "credit": "(c) Dmitriy Bochkov, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/35534043"
+  }
+ ],
+ "hygrocybe-intermedia": [
+  {
+   "file": "assets/photos/hygrocybe-intermedia-1.jpg",
+   "credit": "(c) Claire Webster, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/95509787"
+  },
+  {
+   "file": "assets/photos/hygrocybe-intermedia-2.jpg",
+   "credit": "(c) james_ferns_etc, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/231018750"
+  }
+ ],
+ "mycena-crocata": [
+  {
+   "file": "assets/photos/mycena-crocata-1.jpg",
+   "credit": "(c) Heiko Weber, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/244751984"
+  },
+  {
+   "file": "assets/photos/mycena-crocata-2.jpg",
+   "credit": "(c) Stephan Mende, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/250107773"
+  }
+ ],
+ "suillus-granulatus": [
+  {
+   "file": "assets/photos/suillus-granulatus-1.jpg",
+   "credit": "(c) prosperosity, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/278336189"
+  },
+  {
+   "file": "assets/photos/suillus-granulatus-2.jpg",
+   "credit": "(c) Jacqui Geux, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/75480007"
+  }
+ ],
+ "agrocybe-pediades": [
+  {
+   "file": "assets/photos/agrocybe-pediades-1.jpg",
+   "credit": "(c) Gabbie Byers, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/9077661"
+  },
+  {
+   "file": "assets/photos/agrocybe-pediades-2.jpg",
+   "credit": "(c) Mike Dechter, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/330301445"
+  }
+ ],
+ "mycena-capillaris": [
+  {
+   "file": "assets/photos/mycena-capillaris-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/330899696"
+  },
+  {
+   "file": "assets/photos/mycena-capillaris-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/330899702"
+  }
+ ],
+ "russula-heterophylla": [
+  {
+   "file": "assets/photos/russula-heterophylla-1.jpg",
+   "credit": "(c) Lazar Popović, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/71502951"
+  },
+  {
+   "file": "assets/photos/russula-heterophylla-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/30307746"
+  }
+ ],
+ "lactarius-hepaticus": [
+  {
+   "file": "assets/photos/lactarius-hepaticus-1.jpg",
+   "credit": "(c) Denis Zabin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/168285579"
+  },
+  {
+   "file": "assets/photos/lactarius-hepaticus-2.jpg",
+   "credit": "(c) YvettevWijk, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/42654537"
+  }
+ ],
+ "clavulinopsis-laeticolor": [
+  {
+   "file": "assets/photos/clavulinopsis-laeticolor-1.jpg",
+   "credit": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4306"
+  },
+  {
+   "file": "assets/photos/clavulinopsis-laeticolor-2.jpg",
+   "credit": "(c) reagan peschke, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/255563897"
+  }
+ ],
+ "phellinus-igniarius": [
+  {
+   "file": "assets/photos/phellinus-igniarius-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/347570398"
+  },
+  {
+   "file": "assets/photos/phellinus-igniarius-2.jpg",
+   "credit": "(c) snaily_naily, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/167910354"
+  }
+ ],
+ "hypholoma-capnoides": [
+  {
+   "file": "assets/photos/hypholoma-capnoides-1.jpg",
+   "credit": "(c) Heiko Weber, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/416406131"
+  },
+  {
+   "file": "assets/photos/hypholoma-capnoides-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/101157845"
+  }
+ ],
+ "russula-densifolia": [
+  {
+   "file": "assets/photos/russula-densifolia-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/99828593"
+  },
+  {
+   "file": "assets/photos/russula-densifolia-2.jpg",
+   "credit": "(c) Katrin Simon, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/405184422"
+  }
+ ],
+ "mycena-stylobates": [
+  {
+   "file": "assets/photos/mycena-stylobates-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/91368955"
+  },
+  {
+   "file": "assets/photos/mycena-stylobates-2.jpg",
+   "credit": "(c) reagan peschke, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/318316930"
+  }
+ ],
+ "trametes-ochracea": [
+  {
+   "file": "assets/photos/trametes-ochracea-1.jpg",
+   "credit": "(c) Christine Young, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/64862607"
+  },
+  {
+   "file": "assets/photos/trametes-ochracea-2.jpg",
+   "credit": "(c) Nina Filippova, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/75859199"
+  }
+ ],
+ "caloboletus-radicans": [
+  {
+   "file": "assets/photos/caloboletus-radicans-1.jpg",
+   "credit": "(c) Daniel Ghyselinck, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/230810640"
+  },
+  {
+   "file": "assets/photos/caloboletus-radicans-2.jpg",
+   "credit": "(c) Botany Beck, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/241123712"
+  }
+ ],
+ "lepiota-castanea": [
+  {
+   "file": "assets/photos/lepiota-castanea-1.jpg",
+   "credit": "(c) Robert Simcox, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/295588469"
+  },
+  {
+   "file": "assets/photos/lepiota-castanea-2.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/332805711"
+  }
+ ],
+ "rhizomarasmius-setosus": [
+  {
+   "file": "assets/photos/rhizomarasmius-setosus-1.jpg",
+   "credit": "(c) Virn Stothers, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/248786841"
+  },
+  {
+   "file": "assets/photos/rhizomarasmius-setosus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/411924943"
+  }
+ ],
+ "lycoperdon-lividum": [
+  {
+   "file": "assets/photos/lycoperdon-lividum-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/192362955"
+  },
+  {
+   "file": "assets/photos/lycoperdon-lividum-2.jpg",
+   "credit": "(c) Michel Langeveld, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/323865528"
+  }
+ ],
+ "pseudoboletus-parasiticus": [
+  {
+   "file": "assets/photos/pseudoboletus-parasiticus-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/91615355"
+  },
+  {
+   "file": "assets/photos/pseudoboletus-parasiticus-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/132799732"
+  }
+ ],
+ "coprinellus-domesticus": [
+  {
+   "file": "assets/photos/coprinellus-domesticus-1.jpg",
+   "credit": "(c) Elena A. Kizilova (Елена А. Кизилова), some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/64180557"
+  },
+  {
+   "file": "assets/photos/coprinellus-domesticus-2.jpg",
+   "credit": "(c) Atsushi Nakajima, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/243674807"
+  }
+ ],
+ "lepista-sordida": [
+  {
+   "file": "assets/photos/lepista-sordida-1.jpg",
+   "credit": "(c) Ross Krisztina, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/191402850"
+  },
+  {
+   "file": "assets/photos/lepista-sordida-2.jpg",
+   "credit": "(c) Mario Barroso, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/69672426"
+  }
+ ],
+ "russula-velenovskyi": [
+  {
+   "file": "assets/photos/russula-velenovskyi-1.jpg",
+   "credit": "(c) Michel Langeveld, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/60050533"
+  },
+  {
+   "file": "assets/photos/russula-velenovskyi-2.jpg",
+   "credit": "(c) Michel Langeveld, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/59945380"
+  }
+ ],
+ "hygrocybe-splendidissima": [
+  {
+   "file": "assets/photos/hygrocybe-splendidissima-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/147406423"
+  },
+  {
+   "file": "assets/photos/hygrocybe-splendidissima-2.jpg",
+   "credit": "(c) Matthew Flood, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/411040663"
+  }
+ ],
+ "hydnum-rufescens": [
+  {
+   "file": "assets/photos/hydnum-rufescens-1.jpg",
+   "credit": "(c) Наталья Коротких, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/31656725"
+  },
+  {
+   "file": "assets/photos/hydnum-rufescens-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/148998218"
+  }
+ ],
+ "resupinatus-applicatus": [
+  {
+   "file": "assets/photos/resupinatus-applicatus-1.jpg",
+   "credit": "(c) Serenella Linares, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/16770865"
+  },
+  {
+   "file": "assets/photos/resupinatus-applicatus-2.jpg",
+   "credit": "(c) Jeff, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/195366974"
+  }
+ ],
+ "craterellus-cornucopioides": [
+  {
+   "file": "assets/photos/craterellus-cornucopioides-1.jpg",
+   "credit": "(c) Sofia Zvolanek, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/159830787"
+  },
+  {
+   "file": "assets/photos/craterellus-cornucopioides-2.jpg",
+   "credit": "(c) Cara Ennis, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/319831841"
+  }
+ ],
+ "tricholoma-saponaceum": [
+  {
+   "file": "assets/photos/tricholoma-saponaceum-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4737303"
+  },
+  {
+   "file": "assets/photos/tricholoma-saponaceum-2.jpg",
+   "credit": "(c) Matthew Rozanoff, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/239074179"
+  }
+ ],
+ "roridomyces-roridus": [
+  {
+   "file": "assets/photos/roridomyces-roridus-1.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/189058954"
+  },
+  {
+   "file": "assets/photos/roridomyces-roridus-2.jpg",
+   "credit": "(c) Sam, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/139742511"
+  }
+ ],
+ "coprinopsis-nivea": [
+  {
+   "file": "assets/photos/coprinopsis-nivea-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/257317373"
+  },
+  {
+   "file": "assets/photos/coprinopsis-nivea-2.jpg",
+   "credit": "(c) Daniel Patterson, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/354032682"
+  }
+ ],
+ "crucibulum-laeve": [
+  {
+   "file": "assets/photos/crucibulum-laeve-1.jpg",
+   "credit": "(c) Shirley Zundell, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/34994850"
+  },
+  {
+   "file": "assets/photos/crucibulum-laeve-2.jpg",
+   "credit": "(c) Bernadette Kavanaugh, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/205220232"
+  }
+ ],
+ "geastrum-fimbriatum": [
+  {
+   "file": "assets/photos/geastrum-fimbriatum-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/389757661"
+  },
+  {
+   "file": "assets/photos/geastrum-fimbriatum-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/132248007"
+  }
+ ],
+ "morchella-esculenta": [
+  {
+   "file": "assets/photos/morchella-esculenta-1.jpg",
+   "credit": "(c) Сергей Неклюдов, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/101750576"
+  },
+  {
+   "file": "assets/photos/morchella-esculenta-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/249501694"
+  }
+ ],
+ "clathrus-archeri": [
+  {
+   "file": "assets/photos/clathrus-archeri-1.jpg",
+   "credit": "(c) Jerry Cooper, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://naturewatch.org.nz/observations/4179951"
+  },
+  {
+   "file": "assets/photos/clathrus-archeri-2.jpg",
+   "credit": "(c) Shane Austin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/331727538"
+  }
+ ],
+ "amanita-virosa": [
+  {
+   "file": "assets/photos/amanita-virosa-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/192714228"
+  },
+  {
+   "file": "assets/photos/amanita-virosa-2.jpg",
+   "credit": "(c) Anita Engler, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/401084131"
+  }
+ ],
+ "psilocybe-cyanescens": [
+  {
+   "file": "assets/photos/psilocybe-cyanescens-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4742752"
+  },
+  {
+   "file": "assets/photos/psilocybe-cyanescens-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/35337445"
+  }
+ ],
+ "cortinarius-rubellus": [
+  {
+   "file": "assets/photos/cortinarius-rubellus-1.jpg",
+   "credit": "(c) Albert Cardona, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/58488538"
+  },
+  {
+   "file": "assets/photos/cortinarius-rubellus-2.jpg",
+   "credit": "(c) Justin Paulin, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/171596501"
+  }
+ ],
+ "hericium-erinaceus": [
+  {
+   "file": "assets/photos/hericium-erinaceus-1.jpg",
+   "credit": "(c) Katja Schulz, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/4846446"
+  },
+  {
+   "file": "assets/photos/hericium-erinaceus-2.jpg",
+   "credit": "(c) Katya, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "http://www.inaturalist.org/observations/4516268"
+  }
+ ],
+ "pholiotina-rugosa": [
+  {
+   "file": "assets/photos/pholiotina-rugosa-1.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/341150659"
+  },
+  {
+   "file": "assets/photos/pholiotina-rugosa-2.jpg",
+   "credit": "(c) Joey Santore, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/104682192"
+  }
+ ],
+ "cortinarius-orellanus": [
+  {
+   "file": "assets/photos/cortinarius-orellanus-1.jpg",
+   "credit": "(c) Jose Castro, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/84954351"
+  }
+ ],
+ "bisporella-citrina": [
+  {
+   "file": "assets/photos/bisporella-citrina-1.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/138557229"
+  },
+  {
+   "file": "assets/photos/bisporella-citrina-2.jpg",
+   "credit": "(c) Valerii Darmostuk, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/68972001"
+  }
+ ],
+ "bulgaria-inquinans": [
+  {
+   "file": "assets/photos/bulgaria-inquinans-1.jpg",
+   "credit": "(c) Zoe O., some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/51108862"
+  },
+  {
+   "file": "assets/photos/bulgaria-inquinans-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/174654729"
+  }
+ ],
+ "cordyceps-militaris": [
+  {
+   "file": "assets/photos/cordyceps-militaris-1.jpg",
+   "credit": "(c) Enrico Tomschke, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/35697710"
+  },
+  {
+   "file": "assets/photos/cordyceps-militaris-2.jpg",
+   "credit": "(c) Mandy Hackney, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/65378639"
+  }
+ ],
+ "entoloma-sinuatum": [
+  {
+   "file": "assets/photos/entoloma-sinuatum-1.jpg",
+   "credit": "(c) Lazar Popović, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/138431069"
+  },
+  {
+   "file": "assets/photos/entoloma-sinuatum-2.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/247091652"
+  }
+ ],
+ "helvella-crispa": [
+  {
+   "file": "assets/photos/helvella-crispa-1.jpg",
+   "credit": "(c) Eugene Popov, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/130262163"
+  },
+  {
+   "file": "assets/photos/helvella-crispa-2.jpg",
+   "credit": "(c) Eugene Popov, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/34001404"
+  }
+ ],
+ "inocybe-erubescens": [
+  {
+   "file": "assets/photos/inocybe-erubescens-1.jpg",
+   "credit": "(c) aga_l_, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/122179120"
+  },
+  {
+   "file": "assets/photos/inocybe-erubescens-2.jpg",
+   "credit": "(c) Enrico Tomschke, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/49429443"
+  }
+ ],
+ "leotia-lubrica": [
+  {
+   "file": "assets/photos/leotia-lubrica-1.jpg",
+   "credit": "(c) Kryštof Boura, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/92769208"
+  },
+  {
+   "file": "assets/photos/leotia-lubrica-2.jpg",
+   "credit": "(c) Erick Vélez Sánchez, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/94841067"
+  }
+ ],
+ "sarcoscypha-austriaca": [
+  {
+   "file": "assets/photos/sarcoscypha-austriaca-1.jpg",
+   "credit": "(c) Lena Perova, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/110853424"
+  },
+  {
+   "file": "assets/photos/sarcoscypha-austriaca-2.jpg",
+   "credit": "(c) Jerry Lanfear, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/343498468"
+  }
+ ],
+ "tricholoma-pardinum": [
+  {
+   "file": "assets/photos/tricholoma-pardinum-1.jpg",
+   "credit": "no rights reserved",
+   "licence": "CC0",
+   "source": "https://www.inaturalist.org/observations/403908055"
+  },
+  {
+   "file": "assets/photos/tricholoma-pardinum-2.jpg",
+   "credit": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "licence": "CC BY",
+   "source": "https://www.inaturalist.org/observations/63750191"
+  }
+ ],
+ "clitocybe-dealbata": [
+  {
+   "file": "assets/photos/clitocybe-dealbata-1.jpg",
+   "credit": "(c) oomninja, some rights reserved (CC BY-NC)",
+   "licence": "CC BY NC",
+   "source": "https://www.inaturalist.org/observations/67784892"
+  },
+  {
+   "file": "assets/photos/clitocybe-dealbata-2.jpg",
+   "credit": "(c) Francesca Palazzi, some rights reserved (CC BY-NC)",
+   "licence": "CC BY NC",
+   "source": "https://www.inaturalist.org/observations/140261936"
+  }
+ ]
+}

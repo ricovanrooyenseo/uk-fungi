@@ -1,0 +1,72 @@
+"""Build assets/species.json from the curated shortlist and pilot entries.
+
+Run from the project root:  python3 tool/build_seed.py
+Inputs (tool/data): uk_fungi_shortlist.csv, pilot_entries.txt
+Output: assets/species.json
+"""
+import csv, json, re, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "tool" / "data"
+MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+
+def slug(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def months(text: str):
+    out = []
+    for part in text.split(","):
+        part = part.strip()
+        if not part:
+            continue
+        if part not in MONTHS:
+            sys.exit(f"Unknown month '{part}' in '{text}'")
+        out.append(MONTHS.index(part) + 1)
+    return sorted(set(out))
+
+
+pilot = {}
+for n, line in enumerate((DATA / "pilot_entries.txt").read_text(encoding="utf-8").splitlines(), 1):
+    if not line.strip():
+        continue
+    f = line.split("|")
+    if len(f) != 12:
+        sys.exit(f"pilot_entries.txt line {n}: expected 12 fields, got {len(f)}")
+    common, sci, ben, haz, feat, look, mon, peak, hab, trees, freq, grp = f
+    pilot[sci] = dict(features=feat, lookalikes=look, months=months(mon), peak=months(peak),
+                      habitat=hab, trees=trees, frequency=freq)
+
+credits_path = ROOT / "assets" / "photos" / "credits.json"
+credits = json.loads(credits_path.read_text(encoding="utf-8")) if credits_path.exists() else {}
+
+species, seen = [], set()
+with open(DATA / "uk_fungi_shortlist.csv", newline="", encoding="utf-8") as fh:
+    for row in csv.DictReader(fh):
+        sci = row["Scientific name"]
+        sid = slug(sci)
+        if sid in seen:
+            sys.exit(f"Duplicate id {sid}")
+        seen.add(sid)
+        entry = dict(
+            id=sid, scientific=sci, common=row["Common name"], group=row["Group"],
+            records=int(row["UK records (GBIF)"]) if row["UK records (GBIF)"] else 0,
+            beginner=row["Beginner pick"] == "TRUE", hazard=row["Hazard (draft)"], note=row["Note"],
+            status=row["Status"], features="", lookalikes="", months=[], peak=[], habitat="", trees="",
+            frequency="", photos=credits.get(sid, []),
+            habitats=[h.strip() for h in row.get("Habitats (draft)", "").split(";") if h.strip()],
+        )
+        if sci in pilot:
+            entry.update(pilot.pop(sci))
+        species.append(entry)
+
+if pilot:
+    sys.exit(f"Pilot species missing from shortlist: {sorted(pilot)}")
+
+out = ROOT / "assets" / "species.json"
+out.parent.mkdir(exist_ok=True)
+out.write_text(json.dumps(species, ensure_ascii=False, indent=1), encoding="utf-8")
+print(f"Wrote {len(species)} species ({sum(1 for s in species if s['months'])} with detail, "
+      f"{sum(1 for s in species if s['photos'])} with photos) to {out}")

@@ -1,0 +1,364 @@
+Rank,Scientific name,Common name,Group,UK records (GBIF),Beginner pick,Hazard (draft),Note,Status,Habitats (draft)
+1,Trametes versicolor,Turkeytail,Brackets and crusts,40141,TRUE,,,Draft,Broadleaf woodland
+2,Hypholoma fasciculare,Sulphur tuft,Cap and stem,36857,TRUE,Poisonous,Grows in dense clumps on dead wood,Draft,Broadleaf woodland; Conifer woodland; Garden or park
+3,Xylaria hypoxylon,Candlesnuff fungus,"Other (crusts, spot and cinder fungi)",36575,TRUE,,,Draft,Broadleaf woodland
+4,Stereum hirsutum,Hairy curtain crust,"Other (crusts, spot and cinder fungi)",33874,FALSE,,Often mistaken for turkeytail,Draft,Broadleaf woodland
+5,Auricularia auricula-judae,Jelly ear,Jelly fungi,33284,TRUE,,,Draft,Hedgerow or verge; Broadleaf woodland
+6,Fomitopsis betulina,Birch polypore,Brackets and crusts,31303,TRUE,,,Draft,Broadleaf woodland
+7,Amanita muscaria,Fly agaric,Cap and stem,28693,TRUE,Poisonous,Poisonous. Do not eat,Draft,Broadleaf woodland; Conifer woodland
+8,Laccaria laccata,The deceiver,Cap and stem,27806,FALSE,,Very variable,Draft,Broadleaf woodland; Conifer woodland; Heath and moor
+9,Rhytisma acerinum,Sycamore tar spot,"Other (crusts, spot and cinder fungi)",22679,TRUE,,"A leaf disease, easy to spot on sycamore leaves",Draft,Broadleaf woodland
+10,Amanita rubescens,The blusher,Cap and stem,22628,FALSE,Caution,Look-alike: panther cap (poisonous). Flesh reddens when cut. Toxic when raw. Easily confused with the panther cap,Draft,Broadleaf woodland; Conifer woodland
+11,Russula ochroleuca,Ochre brittlegill,Cap and stem,20899,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+12,Daedaleopsis confragosa,Blushing bracket,Brackets and crusts,20654,TRUE,,,Draft,Broadleaf woodland
+13,Daldinia concentrica,King Alfred's cakes,"Other (crusts, spot and cinder fungi)",20301,TRUE,,,Draft,Broadleaf woodland
+14,Cuphophyllus virgineus,Snowy waxcap,Cap and stem,19682,FALSE,,,Draft,Grassland; Coast and dunes
+15,Paxillus involutus,Brown rollrim,Cap and stem,19116,FALSE,Poisonous,Poisonous. Do not eat,Draft,Broadleaf woodland; Conifer woodland
+16,Mycena galericulata,Common bonnet,Cap and stem,18198,FALSE,,,Draft,Broadleaf woodland
+17,Coprinellus micaceus,Glistening inkcap,Cap and stem,17744,FALSE,,,Draft,Broadleaf woodland; Garden or park
+18,Scleroderma citrinum,Common earthball,"Puffballs, stinkhorns and earthstars",17078,TRUE,Poisonous,Not a puffball: dark purple-black inside when cut,Draft,Broadleaf woodland; Heath and moor
+19,Coprinus comatus,Shaggy inkcap,Cap and stem,16927,TRUE,,,Draft,Grassland; Hedgerow or verge
+20,Clitocybe nebularis,Clouded funnel,Cap and stem,16596,FALSE,Caution,Upsets the stomach of many people,Draft,Broadleaf woodland; Conifer woodland
+21,Lycoperdon perlatum,Common puffball,"Puffballs, stinkhorns and earthstars",16395,TRUE,,Cut open: solid white inside. Young Amanita eggs look similar,Draft,Broadleaf woodland; Grassland
+22,Gliophorus psittacinus,Parrot waxcap,Cap and stem,16011,TRUE,,,Draft,Grassland
+23,Rhodocollybia butyracea,Butter cap,Cap and stem,15952,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+24,Cuphophyllus pratensis,Meadow waxcap,Cap and stem,15929,FALSE,,,Draft,Grassland
+25,Pluteus cervinus,Deer shield,Cap and stem,15862,FALSE,,,Draft,Broadleaf woodland
+26,Armillaria mellea,Honey fungus,Cap and stem,15692,TRUE,Caution,Tree parasite; grows in clusters. Upsets the stomach if undercooked. Easily confused with the funeral bell,Draft,Broadleaf woodland; Conifer woodland; Garden or park
+27,Hygrocybe conica,Blackening waxcap,Cap and stem,14982,FALSE,,,Draft,Grassland; Coast and dunes
+28,Apioperdon pyriforme,Stump puffball,"Puffballs, stinkhorns and earthstars",14826,TRUE,,,Draft,Broadleaf woodland
+29,Phallus impudicus,Stinkhorn,"Puffballs, stinkhorns and earthstars",13976,TRUE,,,Draft,Broadleaf woodland; Garden or park
+30,Laccaria amethystina,Amethyst deceiver,Cap and stem,13939,TRUE,,,Draft,Broadleaf woodland; Conifer woodland
+31,Nectria cinnabarina,Coral spot,"Other (crusts, spot and cinder fungi)",13741,TRUE,,,Draft,Broadleaf woodland; Garden or park
+32,Cerioporus squamosus,Dryad's saddle,Brackets and crusts,13573,TRUE,,,Draft,Broadleaf woodland
+33,Bjerkandera adusta,Smoky bracket,Brackets and crusts,13480,FALSE,,,Draft,Broadleaf woodland
+34,Xerocomellus chrysenteron,Red cracking bolete,Cap and stem,13224,FALSE,,,Draft,Broadleaf woodland
+35,Tremella mesenterica,Yellow brain fungus,Jelly fungi,13192,TRUE,,,Draft,Broadleaf woodland
+36,Laetiporus sulphureus,Chicken of the woods,Brackets and crusts,13003,TRUE,,,Draft,Broadleaf woodland; Garden or park
+37,Mycena galopus,Milking bonnet,Cap and stem,12939,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+38,Dacrymyces stillatus,Common jellyspot,Jelly fungi,12848,TRUE,,,Draft,Conifer woodland
+39,Calocera viscosa,Yellow stagshorn,"Clubs, corals and tooth fungi",12785,TRUE,,,Draft,Conifer woodland
+40,Gymnopus dryophilus,Russet toughshank,Cap and stem,12357,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+41,Leccinum scabrum,Brown birch bolete,Cap and stem,12299,FALSE,,,Draft,Broadleaf woodland; Heath and moor
+42,Lepista nuda,Wood blewit,Cap and stem,11266,FALSE,Caution,"Look-alike: some webcaps (Cortinarius), which can be deadly. Toxic when raw. Easily confused with webcaps",Draft,Broadleaf woodland; Conifer woodland; Garden or park
+43,Hygrophoropsis aurantiaca,False chanterelle,Cap and stem,11256,FALSE,Caution,Often confused with chanterelle. Can upset the stomach. Easily confused with chanterelles,Draft,Conifer woodland; Heath and moor
+44,Hygrocybe chlorophana,Golden waxcap,Cap and stem,11161,FALSE,,,Draft,Grassland
+45,Hygrocybe coccinea,Scarlet waxcap,Cap and stem,11120,TRUE,,,Draft,Grassland
+46,Boletus edulis,Penny bun,Cap and stem,11059,TRUE,,Look-alikes include bitter and other boletes,Draft,Broadleaf woodland; Conifer woodland
+47,Mycena pura,Lilac bonnet,Cap and stem,11047,FALSE,Poisonous,Contains muscarine. Smells of radish,Draft,Broadleaf woodland; Conifer woodland
+48,Ganoderma adspersum,Southern bracket,Brackets and crusts,10582,FALSE,,,Draft,Broadleaf woodland; Garden or park
+49,Imleria badia,Bay bolete,Cap and stem,10530,TRUE,,,Draft,Broadleaf woodland; Conifer woodland
+50,Stereum rugosum,Bleeding broadleaf crust,"Other (crusts, spot and cinder fungi)",10425,FALSE,,,Draft,Broadleaf woodland
+51,Amanita citrina,False death cap,Cap and stem,10412,FALSE,Poisonous,"Not a death cap, but easily confused with it",Draft,Broadleaf woodland; Conifer woodland
+52,Russula adusta,Winecork brittlegill,Cap and stem,10064,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+53,Lactarius quietus,Oakbug milkcap,Cap and stem,9943,FALSE,,,Draft,Broadleaf woodland
+54,Tubaria furfuracea,Scurfy twiglet,Cap and stem,9875,FALSE,,,Draft,Broadleaf woodland; Hedgerow or verge
+55,Schizopora paradoxa,Split porecrust,"Other (crusts, spot and cinder fungi)",9777,FALSE,,,Draft,Broadleaf woodland
+56,Russula cyanoxantha,Charcoal burner,Cap and stem,9517,FALSE,,,Draft,Broadleaf woodland
+57,Collybiopsis peronata,Wood woolly-foot,Cap and stem,9330,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+58,Cantharellus cibarius,Chanterelle,Cap and stem,9195,FALSE,Caution,Look-alikes: false chanterelle and deadly webcap. Easily confused with the false chanterelle,Draft,Broadleaf woodland; Conifer woodland
+59,Amanita fulva,Tawny grisette,Cap and stem,9192,FALSE,Caution,Easily confused with deadly amanitas,Draft,Broadleaf woodland
+60,Bolbitius titubans,Yellow fieldcap,Cap and stem,9054,FALSE,,,Draft,Grassland; Garden or park
+61,Flammulina velutipes,Velvet shank,Cap and stem,8901,FALSE,,Fruits in winter. Look-alike: funeral bell (deadly),Draft,Broadleaf woodland; Hedgerow or verge
+62,Paralepista flaccida,Tawny funnel,Cap and stem,8844,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+63,Russula atropurpurea,Blackish-purple russula,Cap and stem,8750,FALSE,,,Draft,Broadleaf woodland
+64,Fistulina hepatica,Beefsteak fungus,Brackets and crusts,8641,TRUE,,,Draft,Broadleaf woodland
+65,Hypoxylon fragiforme,Beech woodwart,"Other (crusts, spot and cinder fungi)",8641,FALSE,,,Draft,Broadleaf woodland
+66,Pleurotus ostreatus,Oyster mushroom,Cap and stem,8569,FALSE,,,Draft,Broadleaf woodland
+67,Oudemansiella mucida,Porcelain fungus,Cap and stem,8461,TRUE,,,Draft,Broadleaf woodland
+68,Gymnopilus penetrans,Common rustgill,Cap and stem,8393,FALSE,Caution,Bitter and possibly toxic,Draft,Conifer woodland
+69,Hypoxylon fuscum,Hazel woodwart,"Other (crusts, spot and cinder fungi)",8391,FALSE,,,Draft,Broadleaf woodland
+70,Jackrogersella multiformis,Birch woodwart,"Other (crusts, spot and cinder fungi)",8361,FALSE,,,Draft,Broadleaf woodland
+71,Tricholomopsis rutilans,Plums and custard,Cap and stem,8199,TRUE,,,Draft,Conifer woodland
+72,Rickenella fibula,Orange mosscap,Cap and stem,8194,FALSE,,,Draft,Grassland; Heath and moor
+73,Meripilus giganteus,Giant polypore,Brackets and crusts,8147,TRUE,,,Draft,Broadleaf woodland
+74,Lactarius tabidus,Birch milkcap,Cap and stem,8142,FALSE,,,Draft,Broadleaf woodland
+75,Cystoderma amianthinum,Saffron parasol,Cap and stem,8046,FALSE,,,Draft,Conifer woodland; Heath and moor
+76,Lactarius turpis,Ugly milkcap,Cap and stem,7976,FALSE,Poisonous,Stomach irritant when eaten,Draft,Broadleaf woodland
+77,Chondrostereum purpureum,Silverleaf fungus,"Other (crusts, spot and cinder fungi)",7869,FALSE,,,Draft,Broadleaf woodland
+78,Clavulinopsis helvola,Yellow club,"Clubs, corals and tooth fungi",7855,TRUE,,,Draft,Grassland
+79,Crepidotus variabilis,Variable oysterling,Cap and stem,7725,FALSE,,,Draft,Broadleaf woodland
+80,Trametes gibbosa,Lumpy bracket,Brackets and crusts,7676,FALSE,,,Draft,Broadleaf woodland
+81,Heterobasidion annosum,Root rot,Brackets and crusts,7591,FALSE,,,Draft,Conifer woodland
+82,Inocybe geophylla,White fibrecap,Cap and stem,7587,FALSE,Poisonous,Poisonous. Do not eat,Draft,Broadleaf woodland; Grassland; Garden or park
+83,Calocera cornea,Small stagshorn,"Clubs, corals and tooth fungi",7568,FALSE,,,Draft,Broadleaf woodland
+84,Hygrocybe ceracea,Butter waxcap,Cap and stem,7525,FALSE,,,Draft,Grassland
+85,Coprinopsis atramentaria,Common inkcap,Cap and stem,7488,FALSE,Poisonous,Causes illness if alcohol is drunk with it,Draft,Garden or park; Hedgerow or verge
+86,Marasmius oreades,Fairy ring champignon,Cap and stem,7469,FALSE,Caution,"Look-alike: fool's funnel (poisonous), which grows in the same fairy rings. Easily confused with the fool's funnel",Draft,Grassland; Garden or park
+87,Hymenopellis radicata,Rooting shank,Cap and stem,7416,FALSE,,,Draft,Broadleaf woodland
+88,Mycena vitilis,Snapping bonnet,Cap and stem,7402,FALSE,,,Draft,Broadleaf woodland
+89,Diatrype stigma,Common tarcrust,"Other (crusts, spot and cinder fungi)",7364,FALSE,,,Draft,Broadleaf woodland
+90,Chlorophyllum rhacodes,Shaggy parasol,Cap and stem,7339,FALSE,Caution,Can cause stomach upset. Look-alike of parasol. Upsets the stomach of some people. Easily confused with poisonous lookalikes,Draft,Garden or park; Hedgerow or verge
+91,Candolleomyces candolleanus,Pale brittlestem,Cap and stem,7333,FALSE,,,Draft,Broadleaf woodland; Garden or park
+92,Coprinellus disseminatus,Fairy inkcap,Cap and stem,7317,TRUE,,,Draft,Broadleaf woodland; Garden or park
+93,Macrolepiota procera,Parasol,Cap and stem,7262,TRUE,Caution,Large. Look-alikes include poisonous Lepiota and Chlorophyllum. Easily confused with poisonous lepiotas,Draft,Grassland; Hedgerow or verge
+94,Exidia glandulosa,Witches' butter,Jelly fungi,7176,TRUE,,,Draft,Broadleaf woodland
+95,Ascocoryne sarcoides,Purple jellydisc,Cup fungi and morels,7173,TRUE,,,Draft,Broadleaf woodland
+96,Protostropharia semiglobata,Dung roundhead,Cap and stem,7151,FALSE,,,Draft,Grassland
+97,Parasola plicatilis,Pleated inkcap,Cap and stem,7135,FALSE,,,Draft,Grassland; Garden or park
+98,Xylaria polymorpha,Dead man's fingers,"Other (crusts, spot and cinder fungi)",7079,TRUE,,,Draft,Broadleaf woodland
+99,Gymnopus confluens,Clustered toughshank,Cap and stem,7023,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+100,Chlorociboria aeruginascens,Green elfcup,Cup fungi and morels,6958,TRUE,,,Draft,Broadleaf woodland
+101,Fomes fomentarius,Hoof fungus,Brackets and crusts,6940,TRUE,,,Draft,Broadleaf woodland
+102,Byssomerulius corium,Netted crust,"Other (crusts, spot and cinder fungi)",6928,FALSE,,,Draft,Broadleaf woodland
+103,Russula nobilis,Beechwood sickener,Cap and stem,6916,FALSE,Poisonous,Poisonous. Do not eat,Draft,Broadleaf woodland
+104,Clitocybe fragrans,Fragrant funnel,Cap and stem,6870,FALSE,Poisonous,Contains muscarine,Draft,Broadleaf woodland; Conifer woodland
+105,Hebeloma crustuliniforme,Poison pie,Cap and stem,6804,FALSE,Poisonous,Poisonous. Do not eat,Draft,Broadleaf woodland
+106,Entoloma conferendum,Star pinkgill,Cap and stem,6743,FALSE,,,Draft,Grassland
+107,Lepiota cristata,Stinking dapperling,Cap and stem,6738,FALSE,Poisonous,Small dapperling; look-alike of deadly species,Draft,Garden or park; Hedgerow or verge
+108,Lactarius blennius,Beech milkcap,Cap and stem,6727,FALSE,Caution,Acrid taste. Stomach irritant,Draft,Broadleaf woodland
+109,Suillus grevillei,Larch bolete,Cap and stem,6710,FALSE,,,Draft,Conifer woodland
+110,Marasmius rotula,Collared parachute,Cap and stem,6584,TRUE,,,Draft,Broadleaf woodland
+111,Rhodocollybia maculata,Spotted toughshank,Cap and stem,6552,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+112,Mycena inclinata,Clustered bonnet,Cap and stem,6540,FALSE,,,Draft,Broadleaf woodland
+113,Kuehneromyces mutabilis,Sheathed woodtuft,Cap and stem,6483,FALSE,Caution,Look-alike: funeral bell (deadly). Easily confused with the deadly funeral bell,Draft,Broadleaf woodland; Conifer woodland
+114,Mycena arcangeliana,Angel's bonnet,Cap and stem,6432,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+115,Hygrocybe punicea,Crimson waxcap,Cap and stem,6302,FALSE,,,Draft,Grassland
+116,Clavulinopsis corniculata,Meadow coral,"Clubs, corals and tooth fungi",6128,FALSE,,,Draft,Grassland
+117,Mycena filopes,Iodine bonnet,Cap and stem,6120,FALSE,,,Draft,Broadleaf woodland
+118,Clitopilus prunulus,The miller,Cap and stem,6114,FALSE,Caution,Look-alike: poisonous white funnels (Clitocybe). Easily confused with the ivory funnel,Draft,Broadleaf woodland; Grassland
+119,Lacrymaria lacrymabunda,Weeping widow,Cap and stem,6089,FALSE,,,Draft,Garden or park; Hedgerow or verge
+120,Lactarius subdulcis,Mild milkcap,Cap and stem,6086,FALSE,,,Draft,Broadleaf woodland
+121,Xylodon sambuci,Elder whitewash,"Other (crusts, spot and cinder fungi)",6065,FALSE,,,Draft,Hedgerow or verge
+122,Psathyrella piluliformis,Common stump brittlestem,Cap and stem,6038,FALSE,,,Draft,Broadleaf woodland; Garden or park
+123,Polyporus leptocephalus,Blackfoot polypore,Brackets and crusts,5861,FALSE,,,Draft,Broadleaf woodland
+124,Pholiota squarrosa,Shaggy scalycap,Cap and stem,5818,FALSE,Caution,Can upset the stomach,Draft,Broadleaf woodland; Garden or park
+125,Collybiopsis ramealis,Twig parachute,Cap and stem,5787,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+126,Clavulina coralloides,White coral fungus,"Clubs, corals and tooth fungi",5779,TRUE,,,Draft,Broadleaf woodland; Conifer woodland
+127,Hygrocybe reidii,Honey waxcap,Cap and stem,5680,FALSE,,,Draft,Grassland
+128,Mycena leptocephala,Nitrous bonnet,Cap and stem,5656,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+129,Hygrocybe insipida,Spangle waxcap,Cap and stem,5645,FALSE,,,Draft,Grassland
+130,Agaricus campestris,Field mushroom,Cap and stem,5554,FALSE,Caution,"Gills pink then brown, never white. White gills can mean a deadly Amanita. Easily confused with deadly white amanitas",Draft,Grassland; Coast and dunes
+131,Hygrocybe quieta,Oily waxcap,Cap and stem,5498,FALSE,,,Draft,Grassland
+132,Lycoperdon nigrescens,Dusky puffball,"Puffballs, stinkhorns and earthstars",5436,FALSE,,,Draft,Grassland; Heath and moor
+133,Ganoderma applanatum,Artist's bracket,Brackets and crusts,5427,TRUE,,,Draft,Broadleaf woodland; Garden or park
+134,Mycena epipterygia,Yellowleg bonnet,Cap and stem,5415,FALSE,,,Draft,Heath and moor; Conifer woodland
+135,Russula fellea,Geranium brittlegill,Cap and stem,5408,FALSE,Caution,Acrid taste. Stomach irritant,Draft,Broadleaf woodland; Conifer woodland
+136,Russula betularum,Birch brittlegill,Cap and stem,5407,FALSE,Poisonous,Poisonous. Do not eat,Draft,Broadleaf woodland
+137,Panaeolus papilionaceus,Petticoat mottlegill,Cap and stem,5374,FALSE,,,Draft,Grassland
+138,Phlebia radiata,Wrinkled crust,"Other (crusts, spot and cinder fungi)",5318,FALSE,,,Draft,Broadleaf woodland
+139,Crepidotus mollis,Peeling oysterling,Cap and stem,5284,FALSE,,,Draft,Broadleaf woodland
+140,Trichaptum abietinum,Purplepore bracket,Brackets and crusts,5236,FALSE,,,Draft,Conifer woodland
+141,Stereum gausapatum,Bleeding oak crust,"Other (crusts, spot and cinder fungi)",5229,FALSE,,,Draft,Broadleaf woodland
+142,Kretzschmaria deusta,Brittle cinder,"Other (crusts, spot and cinder fungi)",5222,FALSE,,,Draft,Broadleaf woodland
+143,Mycena haematopus,Burgundydrop bonnet,Cap and stem,5146,TRUE,,,Draft,Broadleaf woodland
+144,Gliophorus laetus,Heath waxcap,Cap and stem,5124,FALSE,,,Draft,Grassland; Heath and moor
+145,Gliophorus irrigatus,Slimy waxcap,Cap and stem,5120,FALSE,,,Draft,Grassland
+146,Hymenochaete rubiginosa,Oak curtain crust,"Other (crusts, spot and cinder fungi)",5096,FALSE,,,Draft,Broadleaf woodland
+147,Hydnum repandum,Wood hedgehog,"Clubs, corals and tooth fungi",5054,TRUE,,"Spines, not gills, under the cap",Draft,Broadleaf woodland; Conifer woodland
+148,Phaeolus schweinitzii,Dyer's polypore,Brackets and crusts,5028,FALSE,,,Draft,Conifer woodland
+149,Mycena polygramma,Grooved bonnet,Cap and stem,5017,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+150,Exidia nucleata,Crystal brain,Jelly fungi,4974,FALSE,,,Draft,Broadleaf woodland
+151,Calocybe gambosa,St George's mushroom,Cap and stem,4941,FALSE,Caution,Spring species. Look-alikes: poisonous fibrecaps and livid pinkgill. Easily confused with the deadly fibrecap,Draft,Grassland; Hedgerow or verge
+152,Infundibulicybe geotropa,Trooping funnel,Cap and stem,4812,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+153,Lactarius glyciosmus,Coconut milkcap,Cap and stem,4809,FALSE,,,Draft,Broadleaf woodland
+154,Tricholoma fulvum,Birch knight,Cap and stem,4806,FALSE,,,Draft,Broadleaf woodland
+155,Porpolomopsis calyptriformis,Pink waxcap,Cap and stem,4736,FALSE,,,Draft,Grassland
+156,Russula fragilis,Fragile brittlegill,Cap and stem,4726,FALSE,Caution,Acrid taste. Stomach irritant,Draft,Broadleaf woodland; Conifer woodland
+157,Aleuria aurantia,Orange peel fungus,Cup fungi and morels,4687,TRUE,,,Draft,Hedgerow or verge; Garden or park
+158,Exidia thuretiana,White brain,Jelly fungi,4687,FALSE,,,Draft,Broadleaf woodland
+159,Lactarius rufus,Rufous milkcap,Cap and stem,4648,FALSE,Caution,"Hot, acrid taste. Toxic when raw",Draft,Conifer woodland
+160,Xerocomus subtomentosus,Suede bolete,Cap and stem,4641,FALSE,,,Draft,Broadleaf woodland
+161,Suillus luteus,Slippery jack,Cap and stem,4638,FALSE,,,Draft,Conifer woodland
+162,Phloeomana speirea,Branched shanklet,Cap and stem,4608,FALSE,,,Draft,Broadleaf woodland
+163,Geastrum triplex,Collared earthstar,"Puffballs, stinkhorns and earthstars",4564,TRUE,,,Draft,Broadleaf woodland; Conifer woodland
+164,Gymnopus fusipes,Spindle toughshank,Cap and stem,4462,FALSE,,,Draft,Broadleaf woodland
+165,Crepidotus cesatii,Short-stemmed oysterling,Cap and stem,4446,FALSE,,,Draft,Broadleaf woodland
+166,Chalciporus piperatus,Peppery bolete,Cap and stem,4412,FALSE,,,Draft,Conifer woodland; Heath and moor
+167,Lycoperdon excipuliforme,Pestle puffball,"Puffballs, stinkhorns and earthstars",4373,FALSE,,,Draft,Grassland
+168,Clitocybe rivulosa,Fool's funnel,Cap and stem,4357,FALSE,Poisonous,Grows in lawns and fairy rings. Look-alike of fairy ring champignon and the miller,Draft,Grassland
+169,Infundibulicybe gibba,Common funnel,Cap and stem,4318,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+170,Megacollybia platyphylla,Whitelaced shank,Cap and stem,4318,FALSE,,,Draft,Broadleaf woodland
+171,Clavulina rugosa,Wrinkled club,"Clubs, corals and tooth fungi",4270,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+172,Mycena tenerrima,Frosty bonnet,Cap and stem,4263,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+173,Psilocybe semilanceata,Liberty cap,Cap and stem,4158,FALSE,Controlled substance,"Controlled substance in the UK. Shown as a flagged species; the app advises photographing, not picking. Grows in grassland",Draft,Grassland
+174,Coprinopsis lagopus,Hare's foot inkcap,Cap and stem,4136,FALSE,,,Draft,Broadleaf woodland
+175,Auricularia mesenterica,Tripe fungus,Jelly fungi,4025,TRUE,,,Draft,Broadleaf woodland; Hedgerow or verge
+176,Agaricus sylvaticus,Blushing wood mushroom,Cap and stem,3974,FALSE,Caution,Easily confused with the yellow stainer,Draft,Conifer woodland
+177,Russula vesca,Bare-toothed russula,Cap and stem,3926,FALSE,,,Draft,Broadleaf woodland
+178,Panellus stipticus,Bitter oysterling,Cap and stem,3849,FALSE,,,Draft,Broadleaf woodland
+179,Clavulina cinerea,Grey coral,"Clubs, corals and tooth fungi",3835,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+180,Lactarius torminosus,Woolly milkcap,Cap and stem,3820,FALSE,Poisonous,Poisonous. Do not eat,Draft,Broadleaf woodland
+181,Suillus bovinus,Bovine bolete,Cap and stem,3818,FALSE,,,Draft,Conifer woodland
+182,Lycoperdon pratense,Meadow puffball,"Puffballs, stinkhorns and earthstars",3765,FALSE,,,Draft,Grassland
+183,Atheniella flavoalba,Ivory bonnet,Cap and stem,3730,FALSE,,,Draft,Conifer woodland
+184,Entoloma rhodopolium,Wood pinkgill,Cap and stem,3688,FALSE,Poisonous,Poisonous. Do not eat,Draft,Broadleaf woodland
+185,Cyanosporus caesius,Conifer blueing bracket,Brackets and crusts,3683,FALSE,,,Draft,Conifer woodland
+186,Psathyrella corrugis,Red-edged brittlestem,Cap and stem,3681,FALSE,,,Draft,Broadleaf woodland; Garden or park
+187,Gymnopus androsaceus,Horsehair parachute,Cap and stem,3637,FALSE,,,Draft,Conifer woodland
+188,Pluteus salicinus,Willow shield,Cap and stem,3610,FALSE,,,Draft,Broadleaf woodland; Wetland
+189,Amanita excelsa,Grey spotted amanita,Cap and stem,3584,FALSE,Caution,Look-alike of panther cap (poisonous). Easily confused with the panther cap,Draft,Broadleaf woodland
+190,Leccinum versipelle,Orange birch bolete,Cap and stem,3584,FALSE,,,Draft,Broadleaf woodland; Heath and moor
+191,Scutellinia scutellata,Eyelash cup,Cup fungi and morels,3578,TRUE,,,Draft,Broadleaf woodland; Wetland
+192,Inonotus hispidus,Shaggy bracket,Brackets and crusts,3498,FALSE,,,Draft,Broadleaf woodland
+193,Amaropostia stiptica,Bitter bracket,Brackets and crusts,3484,FALSE,,,Draft,Conifer woodland
+194,Russula sardonia,Primrose brittlegill,Cap and stem,3470,FALSE,Poisonous,Stomach irritant when eaten,Draft,Broadleaf woodland; Conifer woodland
+195,Picipes badius,Black-footed polypore,Brackets and crusts,3415,FALSE,,,Draft,Broadleaf woodland
+196,Amanita phalloides,Death cap,Cap and stem,3406,FALSE,Deadly,Deadly. Look-alikes include some green-capped and white-gilled mushrooms,Draft,Broadleaf woodland
+197,Mycena sanguinolenta,Bleeding bonnet,Cap and stem,3388,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+198,Inocybe lilacina,Lilac fibrecap,Cap and stem,3369,FALSE,Poisonous,Poisonous. Do not eat,Draft,Broadleaf woodland; Conifer woodland
+199,Russula emetica,The sickener,Cap and stem,3367,FALSE,Poisonous,Poisonous. Do not eat,Draft,Conifer woodland
+200,Cuphophyllus russocoriaceus,Cedarwood waxcap,Cap and stem,3363,FALSE,,,Draft,Grassland
+201,Mensularia radiata,Alder bracket,Brackets and crusts,3321,FALSE,,,Draft,Broadleaf woodland
+202,Armillaria gallica,Bulbous honey fungus,Cap and stem,3307,FALSE,,,Draft,Broadleaf woodland; Conifer woodland; Garden or park
+203,Clitocybe odora,Aniseed toadstool,Cap and stem,3292,FALSE,Caution,Easily confused with poisonous funnels,Draft,Broadleaf woodland; Conifer woodland
+204,Pseudosperma rimosum,Split fibrecap,Cap and stem,3240,FALSE,Poisonous,Poisonous. Do not eat,Draft,Broadleaf woodland; Garden or park
+205,Agaricus arvensis,Horse mushroom,Cap and stem,3229,FALSE,Caution,Gills never white. Look-alike: yellow stainer (poisonous). Easily confused with the yellow stainer and white amanitas,Draft,Grassland
+206,Mutinus caninus,Dog stinkhorn,"Puffballs, stinkhorns and earthstars",3190,TRUE,,,Draft,Broadleaf woodland
+207,Lactarius pyrogalus,Hazel milkcap,Cap and stem,3181,FALSE,Caution,Acrid taste. Stomach irritant,Draft,Broadleaf woodland
+208,Clavaria fragilis,White spindles,"Clubs, corals and tooth fungi",3148,TRUE,,,Draft,Grassland
+209,Coprinopsis picacea,Magpie inkcap,Cap and stem,3123,TRUE,,,Draft,Broadleaf woodland
+210,Russula claroflava,Yellow swamp russula,Cap and stem,3107,FALSE,,,Draft,Broadleaf woodland; Wetland
+211,Daedalea quercina,Oak mazegill,Brackets and crusts,3066,FALSE,,,Draft,Broadleaf woodland
+212,Clavulinopsis fusiformis,Golden spindles,"Clubs, corals and tooth fungi",3062,FALSE,,,Draft,Grassland
+213,Agaricus xanthodermus,Yellow stainer,Cap and stem,3054,FALSE,Poisonous,Base stains bright yellow when cut or scratched,Draft,Garden or park; Grassland
+214,Calvatia gigantea,Giant puffball,"Puffballs, stinkhorns and earthstars",3012,FALSE,,,Draft,Grassland; Hedgerow or verge
+215,Volvopluteus gloiocephalus,Stubble rosegill,Cap and stem,3002,FALSE,,,Draft,Garden or park; Hedgerow or verge
+216,Stereum sanguinolentum,Bleeding conifer crust,"Other (crusts, spot and cinder fungi)",2987,FALSE,,,Draft,Conifer woodland
+217,Lyophyllum decastes,Clustered domecap,Cap and stem,2979,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+218,Stropharia aeruginosa,Verdigris agaric,Cap and stem,2979,FALSE,Caution,Reported as mildly toxic,Draft,Grassland; Garden or park
+219,Rickenella swartzii,Collared mosscap,Cap and stem,2977,FALSE,,,Draft,Grassland; Heath and moor
+220,Schizophyllum commune,Splitgill,Brackets and crusts,2949,FALSE,,,Draft,Broadleaf woodland; Garden or park
+221,Clavulinopsis luteoalba,Apricot club,"Clubs, corals and tooth fungi",2944,FALSE,,,Draft,Grassland
+222,Baeospora myosura,Conifercone cap,Cap and stem,2939,FALSE,,,Draft,Conifer woodland
+223,Lactarius vietus,Grey milkcap,Cap and stem,2903,FALSE,Caution,Acrid taste. Stomach irritant,Draft,Broadleaf woodland; Wetland
+224,Phaeotremella foliacea,Leafy brain,Jelly fungi,2897,FALSE,,,Draft,Broadleaf woodland
+225,Amanita vaginata,Grisette,Cap and stem,2895,FALSE,Caution,Look-alike of poisonous Amanita species. Easily confused with deadly amanitas,Draft,Broadleaf woodland
+226,Tricholoma sulphureum,Sulphur knight,Cap and stem,2884,FALSE,Poisonous,Strong gas-tar smell,Draft,Broadleaf woodland; Conifer woodland
+227,Lactarius deliciosus,Saffron milkcap,Cap and stem,2871,FALSE,,,Draft,Conifer woodland
+228,Mycena acicula,Orange bonnet,Cap and stem,2864,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+229,Laccaria proxima,Scurfy deceiver,Cap and stem,2817,FALSE,,,Draft,Conifer woodland; Heath and moor
+230,Tricholoma terreum,Grey knight,Cap and stem,2815,FALSE,,Look-alike: tiger tricholoma (poisonous),Draft,Conifer woodland
+231,Mycena aetites,Drab bonnet,Cap and stem,2761,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+232,Craterellus tubaeformis,Winter chanterelle,Cap and stem,2760,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+233,Hebeloma mesophaeum,Veiled poisonpie,Cap and stem,2753,FALSE,Poisonous,Poisonous. Do not eat,Draft,Conifer woodland
+234,Plicatura crispa,Crimped gill,Brackets and crusts,2728,FALSE,,,Draft,Broadleaf woodland
+235,Lentinus brumalis,Winter polypore,Brackets and crusts,2714,FALSE,,,Draft,Conifer woodland
+236,Lactarius camphoratus,Curry milkcap,Cap and stem,2696,FALSE,,,Draft,Conifer woodland
+237,Bovista plumbea,Grey puffball,"Puffballs, stinkhorns and earthstars",2681,FALSE,,,Draft,Grassland; Coast and dunes
+238,Hygrocybe glutinipes,Glutinous waxcap,Cap and stem,2649,FALSE,,,Draft,Grassland
+239,Scleroderma areolatum,Leopard earthball,"Puffballs, stinkhorns and earthstars",2644,FALSE,Poisonous,Poisonous. Do not eat,Draft,Broadleaf woodland; Garden or park
+240,Sparassis crispa,Cauliflower fungus,"Clubs, corals and tooth fungi",2616,FALSE,,,Draft,Conifer woodland
+241,Galerina marginata,Funeral bell,Cap and stem,2603,FALSE,Deadly,Deadly. Easily confused with sheathed woodtuft and velvet shank,Draft,Broadleaf woodland; Conifer woodland
+242,Lactarius pubescens,Bearded milkcap,Cap and stem,2588,FALSE,Poisonous,"Close relative of the woolly milkcap, treated as poisonous",Draft,Broadleaf woodland
+243,Grifola frondosa,Hen of the woods,Brackets and crusts,2573,FALSE,,,Draft,Broadleaf woodland
+244,Clitocybe vibecina,Mealy funnel,Cap and stem,2569,FALSE,,,Draft,Conifer woodland
+245,Lactarius deterrimus,False saffron milkcap,Cap and stem,2553,FALSE,,,Draft,Conifer woodland
+246,Stereum subtomentosum,Yellowing curtain crust,"Other (crusts, spot and cinder fungi)",2551,FALSE,,,Draft,Broadleaf woodland
+247,Pholiota gummosa,Greenleaf scalycap,Cap and stem,2547,FALSE,,,Draft,Broadleaf woodland; Garden or park
+248,Russula xerampelina,Shrimp russula,Cap and stem,2520,FALSE,,,Draft,Conifer woodland
+249,Coniophora puteana,Cellar fungus,"Other (crusts, spot and cinder fungi)",2518,FALSE,,,Draft,Garden or park
+250,Hydnellum peckii,Bleeding tooth fungus,"Clubs, corals and tooth fungi",2457,FALSE,,,Draft,Conifer woodland
+251,Thelephora terrestris,Earthfan,"Other (crusts, spot and cinder fungi)",2404,FALSE,,,Draft,Conifer woodland
+252,Hygrocybe miniata,Vermilion waxcap,Cap and stem,2393,FALSE,,,Draft,Grassland
+253,Entoloma sericellum,Cream pinkgill,Cap and stem,2361,FALSE,,,Draft,Grassland
+254,Pleurotus cornucopiae,Branched oyster,Cap and stem,2336,FALSE,,,Draft,Broadleaf woodland
+255,Lactifluus vellereus,Fleecy milkcap,Cap and stem,2333,FALSE,Caution,Acrid taste. Stomach irritant,Draft,Broadleaf woodland
+256,Xerocomellus pruinatus,Matt bolete,Cap and stem,2329,FALSE,,,Draft,Broadleaf woodland
+257,Cortinarius hemitrichus,Frosty webcap,Cap and stem,2328,FALSE,Caution,Webcaps are hard to identify; some are deadly. The webcap genus includes deadly species,Draft,Broadleaf woodland; Conifer woodland
+258,Rhodotus palmatus,Wrinkled peach,Cap and stem,2326,FALSE,,,Draft,Broadleaf woodland
+259,Suillus variegatus,Velvet bolete,Cap and stem,2302,FALSE,,,Draft,Conifer woodland
+260,Sarcomyxa serotina,Olive oysterling,Cap and stem,2288,FALSE,,,Draft,Broadleaf woodland
+261,Pseudoclitocybe cyathiformis,The goblet,Cap and stem,2265,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+262,Rugosomyces carneus,Pink domecap,Cap and stem,2253,FALSE,,,Draft,Grassland
+263,Agaricus sylvicola,Wood mushroom,Cap and stem,2238,FALSE,Caution,Easily confused with the yellow stainer,Draft,Broadleaf woodland
+264,Cortinarius anomalus,Variable webcap,Cap and stem,2235,FALSE,Caution,Webcaps are hard to identify; some are deadly. The webcap genus includes deadly species,Draft,Broadleaf woodland; Conifer woodland
+265,Stropharia caerulea,Blue roundhead,Cap and stem,2219,FALSE,,,Draft,Grassland; Garden or park
+266,Entoloma sericeum,Silky pinkgill,Cap and stem,2211,FALSE,,,Draft,Grassland
+267,Tricholoma ustale,Burnt knight,Cap and stem,2211,FALSE,Poisonous,Poisonous. Do not eat,Draft,Broadleaf woodland; Conifer woodland
+268,Russula delica,Milk-white brittlegill,Cap and stem,2192,FALSE,,,Draft,Broadleaf woodland
+269,Macrolepiota mastoidea,Slender parasol,Cap and stem,2185,FALSE,,,Draft,Grassland
+270,Abortiporus biennis,Blushing rosette,Brackets and crusts,2157,FALSE,,,Draft,Broadleaf woodland
+271,Agrocybe praecox,Spring fieldcap,Cap and stem,2151,FALSE,,,Draft,Grassland; Hedgerow or verge
+272,Ramaria stricta,Upright coral,"Clubs, corals and tooth fungi",2149,FALSE,Caution,Can upset the stomach,Draft,Broadleaf woodland
+273,Psathyrella spadiceogrisea,Spring brittlestem,Cap and stem,2130,FALSE,,,Draft,Broadleaf woodland; Garden or park
+274,Trametes hirsuta,Hairy bracket,Brackets and crusts,2125,FALSE,,,Draft,Broadleaf woodland
+275,Polyporus tuberaster,Tuberous polypore,Brackets and crusts,2122,FALSE,,,Draft,Broadleaf woodland
+276,Gloeophyllum sepiarium,Conifer mazegill,Brackets and crusts,2098,FALSE,,,Draft,Conifer woodland
+277,Russula foetens,Stinking brittlegill,Cap and stem,2076,FALSE,Caution,Acrid taste. Stomach irritant,Draft,Broadleaf woodland; Conifer woodland
+278,Panaeolus semiovatus,Egghead mottlegill,Cap and stem,1990,FALSE,,,Draft,Grassland
+279,Hypholoma lateritium,Brick tuft,Cap and stem,1982,FALSE,Caution,Easily confused with sulphur tuft,Draft,Broadleaf woodland
+280,Echinoderma asperum,Sharp-scaly parasol,Cap and stem,1971,FALSE,,,Draft,Broadleaf woodland
+281,Peziza badia,Bay cup,Cup fungi and morels,1942,FALSE,,,Draft,Garden or park; Hedgerow or verge
+282,Marasmius epiphyllus,Leaf parachute,Cap and stem,1928,FALSE,,,Draft,Broadleaf woodland
+283,Clavaria fumosa,Smoky spindles,"Clubs, corals and tooth fungi",1924,FALSE,,,Draft,Grassland
+284,Agaricus augustus,The prince,Cap and stem,1909,FALSE,,,Draft,Broadleaf woodland; Garden or park
+285,Chroogomphus rutilus,Copper spike,Cap and stem,1908,FALSE,,,Draft,Conifer woodland
+286,Pseudoinonotus dryadeus,Oak bracket,Brackets and crusts,1898,FALSE,,,Draft,Broadleaf woodland
+287,Mycena pelianthina,Blackedge bonnet,Cap and stem,1887,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+288,Inocybe asterospora,Star fibrecap,Cap and stem,1879,FALSE,Poisonous,Poisonous. Do not eat,Draft,Broadleaf woodland
+289,Lepista personata,Field blewit,Cap and stem,1872,FALSE,Caution,"Look-alike: some webcaps (Cortinarius), which can be deadly. Easily confused with webcaps",Draft,Grassland
+290,Bovista nigrescens,Brown puffball,"Puffballs, stinkhorns and earthstars",1866,FALSE,,,Draft,Grassland
+291,Suillellus luridus,Lurid bolete,Cap and stem,1848,FALSE,,,Draft,Broadleaf woodland
+292,Armillaria ostoyae,Dark honey fungus,Cap and stem,1834,FALSE,,,Draft,Broadleaf woodland; Conifer woodland; Garden or park
+293,Tricholoma scalpturatum,Yellowing knight,Cap and stem,1831,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+294,Conocybe tenera,Brown dunce cap,Cap and stem,1796,FALSE,Caution,Look-alike: fool's conecap (deadly). Small brown mushrooms: some relatives are deadly,Draft,Grassland; Garden or park
+295,Russula caerulea,Humpback brittlegill,Cap and stem,1795,FALSE,,,Draft,Conifer woodland
+296,Hygrophorus hypothejus,Herald of winter,Cap and stem,1781,FALSE,,,Draft,Conifer woodland
+297,Tapinella atrotomentosa,Velvet rollrim,Cap and stem,1781,FALSE,Caution,Reported as mildly toxic,Draft,Conifer woodland
+298,Bovistella utriformis,Mosaic puffball,"Puffballs, stinkhorns and earthstars",1773,FALSE,,,Draft,Grassland
+299,Tubaria conspersa,Felted twiglet,Cap and stem,1772,FALSE,,,Draft,Broadleaf woodland; Hedgerow or verge
+300,Gymnopus erythropus,Redleg toughshank,Cap and stem,1761,FALSE,,,Draft,Broadleaf woodland
+301,Auriscalpium vulgare,Ear-pick fungus,"Clubs, corals and tooth fungi",1759,FALSE,,,Draft,Conifer woodland
+302,Xerocomellus porosporus,Sepia bolete,Cap and stem,1739,FALSE,,,Draft,Broadleaf woodland
+303,Phellinus pomaceus,Cushion bracket,Brackets and crusts,1735,FALSE,,,Draft,Broadleaf woodland
+304,Pleurotus dryinus,Veiled oyster,Cap and stem,1730,FALSE,,,Draft,Broadleaf woodland
+305,Terana coerulea,Cobalt crust,"Other (crusts, spot and cinder fungi)",1722,FALSE,,,Draft,Broadleaf woodland
+306,Russula nitida,Purple swamp brittlegill,Cap and stem,1703,FALSE,,,Draft,Broadleaf woodland; Wetland
+307,Cyathus striatus,Fluted bird's nest,"Puffballs, stinkhorns and earthstars",1695,FALSE,,,Draft,Garden or park; Broadleaf woodland
+308,Hygrocybe acutoconica,Persistent waxcap,Cap and stem,1681,FALSE,,,Draft,Grassland
+309,Exidia recisa,Willow brain,Jelly fungi,1667,FALSE,,,Draft,Broadleaf woodland
+310,Leratiomyces ceres,Redlead roundhead,Cap and stem,1667,FALSE,,,Draft,Garden or park
+311,Macrocystidia cucumis,Cucumber cap,Cap and stem,1630,FALSE,,,Draft,Grassland; Garden or park
+312,Lactarius chrysorrheus,Yellowdrop milkcap,Cap and stem,1613,FALSE,Poisonous,Stomach irritant when eaten,Draft,Broadleaf woodland
+313,Amanita pantherina,Panther cap,Cap and stem,1596,FALSE,Poisonous,Poisonous. Look-alike: the blusher,Draft,Broadleaf woodland; Conifer woodland
+314,Lactarius aurantiacus,Orange milkcap,Cap and stem,1587,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+315,Hygrocybe intermedia,Fibrous waxcap,Cap and stem,1571,FALSE,,,Draft,Grassland
+316,Mycena crocata,Saffrondrop bonnet,Cap and stem,1537,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+317,Russula rosea,Rosy russula,Cap and stem,1532,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+318,Suillus granulatus,Weeping bolete,Cap and stem,1526,FALSE,,,Draft,Conifer woodland
+319,Agrocybe pediades,Common fieldcap,Cap and stem,1525,FALSE,,,Draft,Grassland; Hedgerow or verge
+320,Mycena capillaris,Beechmast bonnet,Cap and stem,1520,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+321,Russula heterophylla,Greasy green brittlegill,Cap and stem,1503,FALSE,,,Draft,Broadleaf woodland
+322,Lactarius hepaticus,Liver milkcap,Cap and stem,1497,FALSE,,,Draft,Conifer woodland
+323,Clavulinopsis laeticolor,Handsome club,"Clubs, corals and tooth fungi",1472,FALSE,,,Draft,Grassland
+324,Phellinus igniarius,Willow bracket,Brackets and crusts,1466,FALSE,,,Draft,Broadleaf woodland
+325,Hypholoma capnoides,Conifer tuft,Cap and stem,1459,FALSE,,,Draft,Conifer woodland
+326,Russula densifolia,Crowded brittlegill,Cap and stem,1457,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+327,Mycena stylobates,Bulbous bonnet,Cap and stem,1443,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+328,Trametes ochracea,Ochre bracket,Brackets and crusts,1441,FALSE,,,Draft,Broadleaf woodland
+329,Caloboletus radicans,Rooting bolete,Cap and stem,1435,FALSE,,,Draft,Broadleaf woodland
+330,Lepiota castanea,Chestnut dapperling,Cap and stem,1422,FALSE,Deadly,Deadly small dapperling,Draft,Broadleaf woodland
+331,Rhizomarasmius setosus,Beechleaf parachute,Cap and stem,1422,FALSE,,,Draft,Broadleaf woodland
+332,Lycoperdon lividum,Grassland puffball,"Puffballs, stinkhorns and earthstars",1408,FALSE,,,Draft,Grassland
+333,Pseudoboletus parasiticus,Parasitic bolete,Cap and stem,1408,FALSE,,,Draft,Broadleaf woodland
+334,Coprinellus domesticus,Firerug inkcap,Cap and stem,1405,FALSE,,,Draft,Garden or park
+335,Lepista sordida,Sordid blewit,Cap and stem,1399,FALSE,,,Draft,Garden or park; Grassland
+336,Russula velenovskyi,Coppery brittlegill,Cap and stem,1394,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+337,Hygrocybe splendidissima,Splendid waxcap,Cap and stem,1384,FALSE,,,Draft,Grassland
+338,Hydnum rufescens,Terracotta hedgehog,"Clubs, corals and tooth fungi",1383,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+339,Resupinatus applicatus,Smoked oysterling,Cap and stem,1379,FALSE,,,Draft,Broadleaf woodland
+340,Craterellus cornucopioides,Horn of plenty,Cap and stem,1376,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+341,Tricholoma saponaceum,Soapy knight,Cap and stem,1366,FALSE,Caution,Can upset the stomach,Draft,Broadleaf woodland; Conifer woodland
+342,Roridomyces roridus,Dripping bonnet,Cap and stem,1364,FALSE,,,Draft,Broadleaf woodland
+343,Coprinopsis nivea,Snowy inkcap,Cap and stem,1360,FALSE,,,Draft,Grassland
+344,Crucibulum laeve,Common bird's nest,"Puffballs, stinkhorns and earthstars",1359,FALSE,,,Draft,Garden or park; Broadleaf woodland
+345,Geastrum fimbriatum,Sessile earthstar,"Puffballs, stinkhorns and earthstars",1307,FALSE,,,Draft,Broadleaf woodland; Conifer woodland
+346,Morchella esculenta,Common morel,Cup fungi and morels,990,FALSE,Caution,Look-alike: false morel (poisonous). Needs expert identification. Toxic when raw. Easily confused with false morels,Draft,Broadleaf woodland; Garden or park
+347,Clathrus archeri,Devil's fingers,"Puffballs, stinkhorns and earthstars",752,FALSE,,,Draft,Garden or park; Broadleaf woodland
+348,Amanita virosa,Destroying angel,Cap and stem,504,FALSE,Deadly,Deadly. All white with white gills. Look-alike of white mushrooms such as field mushroom,Draft,Broadleaf woodland
+349,Psilocybe cyanescens,Wavy cap,Cap and stem,493,FALSE,Controlled substance,"Controlled substance in the UK. Shown as a flagged species; the app advises photographing, not picking. Grows on woodchip and mulch in autumn. Small brown mushrooms on wood include deadly look-alikes such as funeral bell",Draft,Garden or park
+350,Cortinarius rubellus,Deadly webcap,Cap and stem,482,FALSE,Deadly,Deadly. Has been mistaken for chanterelle,Draft,Broadleaf woodland; Conifer woodland
+351,Hericium erinaceus,Lion's mane,"Clubs, corals and tooth fungi",392,FALSE,,Scarce in the UK,Draft,Broadleaf woodland
+352,Pholiotina rugosa,Fool's conecap,Cap and stem,356,FALSE,Deadly,"Deadly. Small, grows in grass. Look-alike: brown dunce cap",Draft,Grassland
+353,Cortinarius orellanus,Fool's webcap,Cap and stem,57,FALSE,Deadly,Deadly,Draft,Broadleaf woodland; Conifer woodland
+354,Clitocybe dealbata,Ivory funnel,Cap and stem,19,FALSE,Poisonous,Poisonous. Grows in lawns and fairy rings,Draft,Grassland
+355,Bisporella citrina,Lemon disco,Cup fungi and morels,,FALSE,,,Draft,Broadleaf woodland
+356,Bulgaria inquinans,Black bulgar,Cup fungi and morels,,FALSE,,,Draft,Broadleaf woodland
+357,Cordyceps militaris,Scarlet caterpillarclub,"Clubs, corals and tooth fungi",,FALSE,,,Draft,Grassland; Broadleaf woodland
+358,Entoloma sinuatum,Livid pinkgill,Cap and stem,,FALSE,Poisonous,Poisonous. Look-alike of St George's mushroom and clouded funnel,Draft,Broadleaf woodland
+359,Helvella crispa,White saddle,Cup fungi and morels,,FALSE,Caution,Toxic when raw,Draft,Broadleaf woodland; Hedgerow or verge
+360,Inocybe erubescens,Deadly fibrecap,Cap and stem,,FALSE,Deadly,"Poisonous, can be fatal. Fruits in spring; look-alike of St George's mushroom",Draft,Broadleaf woodland
+361,Leotia lubrica,Jellybaby,Cup fungi and morels,,FALSE,,,Draft,Broadleaf woodland
+362,Sarcoscypha austriaca,Scarlet elfcup,Cup fungi and morels,,FALSE,,,Draft,Broadleaf woodland
+363,Tricholoma pardinum,Tiger tricholoma,Cap and stem,,FALSE,Poisonous,Poisonous. Look-alike of grey knight,Draft,Conifer woodland

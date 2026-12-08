@@ -1,0 +1,141 @@
+class PhotoInfo {
+  const PhotoInfo({
+    required this.file,
+    required this.credit,
+    required this.licence,
+    required this.source,
+  });
+
+  final String file; // asset path, e.g. assets/photos/amanita-muscaria-1.jpg
+  final String credit;
+  final String licence;
+  final String source;
+
+  factory PhotoInfo.fromJson(Map<String, dynamic> j) => PhotoInfo(
+        file: j['file'] as String,
+        credit: (j['credit'] as String?) ?? '',
+        licence: (j['licence'] as String?) ?? '',
+        source: (j['source'] as String?) ?? '',
+      );
+}
+
+class Species {
+  const Species({
+    required this.id,
+    required this.scientific,
+    required this.common,
+    required this.group,
+    required this.records,
+    required this.beginner,
+    required this.hazard,
+    required this.note,
+    required this.status,
+    required this.features,
+    required this.lookalikes,
+    required this.months,
+    required this.peak,
+    required this.habitat,
+    required this.trees,
+    required this.frequency,
+    required this.photos,
+    this.habitats = const [],
+  });
+
+  final String id;
+  final String scientific;
+  final String common;
+  final String group;
+  final int records;
+  final bool beginner;
+  final String hazard; // '', 'Deadly', 'Poisonous', 'Caution', 'Controlled substance'
+  final String note;
+  final String status;
+  final String features;
+  final String lookalikes;
+  final List<int> months;
+  final List<int> peak;
+  final String habitat;
+  final String trees;
+  final String frequency;
+  final List<PhotoInfo> photos;
+  final List<String> habitats; // draft habitat tags, names from habitats.dart
+
+  bool get hasDetail => features.isNotEmpty;
+
+  PhotoInfo? get photo => photos.isEmpty ? null : photos.first;
+
+  bool inSeason(int month) => months.contains(month);
+
+  factory Species.fromJson(Map<String, dynamic> j) => Species(
+        id: j['id'] as String,
+        scientific: j['scientific'] as String,
+        common: j['common'] as String,
+        group: j['group'] as String,
+        records: (j['records'] as num).toInt(),
+        beginner: j['beginner'] as bool,
+        hazard: j['hazard'] as String,
+        note: j['note'] as String,
+        status: j['status'] as String,
+        features: j['features'] as String,
+        lookalikes: j['lookalikes'] as String,
+        months: (j['months'] as List).cast<int>(),
+        peak: (j['peak'] as List).cast<int>(),
+        habitat: j['habitat'] as String,
+        trees: j['trees'] as String,
+        frequency: j['frequency'] as String,
+        habitats: ((j['habitats'] as List?) ?? const []).cast<String>(),
+        photos: ((j['photos'] as List?) ?? const [])
+            .cast<Map<String, dynamic>>()
+            .map(PhotoInfo.fromJson)
+            .toList(),
+      );
+}
+
+class Find {
+  const Find({
+    required this.id,
+    required this.speciesId,
+    required this.when,
+    this.habitat = '',
+    this.lat,
+    this.lon,
+  });
+
+  final String id;
+  final String speciesId;
+  final DateTime when;
+  final String habitat; // '' when not noted
+  final double? lat; // null when no pin has been placed
+  final double? lon;
+
+  bool get hasPin => lat != null && lon != null;
+
+  Find withHabitat(String h) => Find(
+      id: id, speciesId: speciesId, when: when, habitat: h, lat: lat, lon: lon);
+
+  Find withPin(double? newLat, double? newLon) => Find(
+      id: id,
+      speciesId: speciesId,
+      when: when,
+      habitat: habitat,
+      lat: newLat,
+      lon: newLon);
+
+  Map<String, dynamic> toJson() => {
+        'id': id,
+        'speciesId': speciesId,
+        'when': when.toIso8601String(),
+        'habitat': habitat,
+        if (lat != null) 'lat': lat,
+        if (lon != null) 'lon': lon,
+      };
+
+  factory Find.fromJson(Map<String, dynamic> j) => Find(
+        id: j['id'] as String,
+        speciesId: j['speciesId'] as String,
+        when: DateTime.parse(j['when'] as String),
+        habitat: (j['habitat'] as String?) ?? '',
+        lat: (j['lat'] as num?)?.toDouble(),
+        lon: (j['lon'] as num?)?.toDouble(),
+      );
+}
