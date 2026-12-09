@@ -326,3 +326,22 @@ class DisclaimerLine extends StatelessWidget {
     );
   }
 }
+
+/// Said wherever a species has no hazard label, and under the helper results.
+/// There is deliberately no "safe" badge, so a missing label must not read as one.
+class NoLabelNote extends StatelessWidget {
+  const NoLabelNote({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Text(
+      'No hazard label does not mean safe. It only means nothing has been '
+      'flagged in this draft.',
+      style: Theme.of(context)
+          .textTheme
+          .bodySmall
+          ?.copyWith(color: scheme.onSurfaceVariant),
+    );
+  }
+}

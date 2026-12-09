@@ -251,6 +251,7 @@ class SpeciesScreen extends ConsumerWidget {
                   const _Rule(),
                   step(ReadMoreSection(species)),
                   const _Rule(),
+                  if (species.hazard.isEmpty) step(const NoLabelNote()),
                   step(const DisclaimerLine()),
                 ],
               ),

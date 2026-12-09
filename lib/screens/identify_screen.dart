@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../habitats.dart';
+import '../helper_filter.dart';
 import '../models.dart';
 import '../motion.dart';
 import '../providers.dart';
@@ -164,19 +165,13 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
       };
 
   /// Habitat, shape and month. These are the "where and when" answers.
-  bool _passesBasics(Species s, int month) {
-    if (_habitat.isNotEmpty &&
-        s.habitats.isNotEmpty &&
-        !s.habitats.contains(_habitat)) {
-      return false;
-    }
-    if (_group.isNotEmpty && s.group != _group) return false;
-    // A species with no dates yet stays in, so a dangerous one never drops out.
-    if (_thisMonth && s.months.isNotEmpty && !s.months.contains(month)) {
-      return false;
-    }
-    return true;
-  }
+  bool _passesBasics(Species s, int month) => passesBasics(
+        s,
+        habitat: _habitat,
+        group: _group,
+        thisMonth: _thisMonth,
+        month: month,
+      );
 
   /// The optional look-and-feel clues. Unknown clues never rule a species out.
   bool _passesTraits(Species s) {
@@ -595,12 +590,16 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
           error: (e, _) =>
               Center(child: Text('Could not load the species list.\n$e')),
           data: (all) {
-            final basics = all.where((s) => _passesBasics(s, month)).toList();
-            final matches = basics.where(_passesTraits).toList()
+            final split = splitHelperResults(
+              all,
+              basics: (s) => _passesBasics(s, month),
+              traits: _passesTraits,
+            );
+            final matches = split.matches
               ..sort((a, b) => _byDanger(a, b, month));
 
             if (onResults) {
-              return _results(all, basics, matches, steps, month);
+              return _results(split, matches, steps, month);
             }
 
             final step = steps[idx];
@@ -731,29 +730,18 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
   }
 
   Widget _results(
-    List<Species> all,
-    List<Species> basics,
+    HelperSplit split,
     List<Species> matches,
     List<String> steps,
     int month,
   ) {
     final scheme = Theme.of(context).colorScheme;
     final text = Theme.of(context).textTheme;
-    // Deadly species the optional clues ruled out. Clues can be wrong, so they
-    // are listed again, collapsed, to be double-checked.
-    final ruledOut = _clues == 0
-        ? <Species>[]
-        : (basics
-            .where((s) => s.hazard == 'Deadly' && !_passesTraits(s))
-            .toList()
-          ..sort((a, b) => a.common.compareTo(b.common)));
-    // Deadly species the where, when or shape answers dropped. Seasons and
-    // habitats in this draft can be wrong, and a deadly one can turn up out of
-    // season, so these are never silently hidden.
-    final outsideAnswers = all
-        .where((s) => s.hazard == 'Deadly' && !_passesBasics(s, month))
-        .toList()
-      ..sort((a, b) => a.common.compareTo(b.common));
+    // Deadly species the optional clues ruled out, and those the where, when
+    // or shape answers left out. Clues and dates can be wrong, so they are
+    // listed again, collapsed, to be double-checked.
+    final ruledOut = split.ruledOut;
+    final outsideAnswers = split.outsideAnswers;
     final risky = matches
         .where((s) => s.hazard == 'Deadly' || s.hazard == 'Poisonous')
         .length;
@@ -859,6 +847,8 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
           ),
         ),
         const SizedBox(height: 12),
+        const NoLabelNote(),
+        const SizedBox(height: 8),
         const DisclaimerLine(),
       ],
     );
