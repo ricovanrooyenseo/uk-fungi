@@ -220,6 +220,177 @@ add("Coprinopsis picacea",
     "Cap 4 to 8 cm, stem up to 20 cm", "Soil in beech woods, often on chalk",
     "Named for the magpie: the white veil patches stay on the cap.")
 
+# ---- Batch 2: the species people most need to recognise safely, then the most recorded ----
+add("Amanita phalloides",
+    ["Olive-green to yellow-green, smooth cap", "White gills and a skirt-like ring", "Sac-like cup around the base of the stem"],
+    "Cap 5 to 15 cm", "Soil under oak, beech and other broadleaf trees",
+    "Behind most fatal mushroom poisonings. Even a small piece can be enough to kill.")
+add("Galerina marginata",
+    ["Small honey-brown cap, paler when dry", "Rusty-brown gills", "Thin ring on the stem, sometimes lost"],
+    "Cap 1.5 to 5 cm", "Rotting wood, often in clusters",
+    "Small, brown and easy to overlook, but deadly. It carries the same poison as the death cap.")
+add("Amanita pantherina",
+    ["Brown cap covered in neat white warts", "White gills and a ring on the stem", "Banded rim around the base of the stem"],
+    "Cap 5 to 10 cm", "Soil under broadleaf and conifer trees",
+    "Often mistaken for the blusher, but its flesh does not blush pink.")
+add("Amanita rubescens",
+    ["Flesh turns pink-red where cut or bruised", "Pinkish-brown cap with grey-pink warts", "Fine grooves on top of the ring"],
+    "Cap 5 to 15 cm", "Soil in broadleaf and conifer woods",
+    "It blushes pink where it is cut or nibbled.")
+add("Amanita citrina",
+    ["Pale lemon-yellow cap with pale patches", "White gills and a ring on the stem", "Rounded bulb at the base of the stem"],
+    "Cap 5 to 10 cm", "Soil under beech and oak",
+    "Its name is a warning: it is often confused with the death cap.",
+    smell="Raw potato")
+add("Paxillus involutus",
+    ["Brown cap with a tightly rolled-under rim", "Gills run down the stem and bruise brown", "Funnel-shaped when older"],
+    "Cap 5 to 12 cm", "Soil under birch and pine",
+    "Its harm can build up over time, so a serious reaction can strike without warning.")
+add("Clitocybe nebularis",
+    ["Grey-brown, cloudy-looking, bloomy cap", "Cream gills that run down the stem", "Swollen base to the stem"],
+    "Cap 6 to 20 cm", "Leaf litter in woods",
+    "A late-autumn fungus, often in big rings or arcs.",
+    smell="Sweet and heavy")
+add("Hygrophoropsis aurantiaca",
+    ["Orange, velvety cap with a rolled edge", "Crowded orange gills that fork", "Slim stem, the same colour"],
+    "Cap 2 to 8 cm", "Heaths and conifer woods, on needles and litter",
+    "Not a chanterelle at all: it has real thin gills, where the chanterelle has blunt ridges.")
+add("Cantharellus cibarius",
+    ["Egg-yolk yellow, funnel-shaped", "Blunt ridges, not true gills, running down the stem", "Faint smell of apricots"],
+    "Cap 3 to 10 cm", "Soil under oak, beech and birch",
+    "It smells faintly of apricots, but never rely on smell alone.",
+    smell="Faint apricot")
+add("Marasmius oreades",
+    ["Buff-tan bell-shaped cap, paler when dry", "Wide, widely spaced pale gills", "Grows in rings or arcs in short grass"],
+    "Cap 2 to 5 cm", "Lawns and short grass",
+    "The rings can last for decades, and some are centuries old.")
+add("Agaricus campestris",
+    ["White cap in grass, not in woods", "Pink gills that darken to brown", "Thin ring that fades with age"],
+    "Cap 4 to 10 cm", "Pastures and grassland",
+    "The gills are never white. White gills in a similar mushroom can mean a deadly Amanita.")
+add("Kuehneromyces mutabilis",
+    ["Honey-brown cap, darker where damp", "Scaly ring, with scales below it", "Dense clusters on stumps"],
+    "Cap 3 to 6 cm", "Dead hardwood stumps, esp. beech",
+    "Easily confused with the deadly funeral bell, which grows on the same wood.")
+add("Clitocybe rivulosa",
+    ["Small, pale whitish-buff cap with faint zones", "Gills run down the stem", "On lawns, sometimes in fairy rings"],
+    "Cap 2 to 5 cm", "Lawns and short grass",
+    "It grows in the same places as the fairy ring champignon, and it is poisonous.")
+add("Lepiota cristata",
+    ["Small white cap with a ring of brick-red scales", "Smell of rubber or drains", "Slim stem with a thin ring"],
+    "Cap 2 to 5 cm", "Leaf litter in woods, parks and gardens",
+    "Small and smelly, and in the same family as some deadly dapperlings.",
+    smell="Rubber or drains")
+add("Chlorophyllum rhacodes",
+    ["Big cap with shaggy brown scales", "Cut flesh turns orange-red, then brown", "Smooth stem with a ring and a swollen base"],
+    "Cap 8 to 20 cm", "Soil in gardens, parks and woods",
+    "Cut the flesh and it turns orange-red.")
+add("Hebeloma crustuliniforme",
+    ["Pale clay-brown cap, sticky when damp", "Gills weep tiny drops when young", "Smells of radish"],
+    "Cap 4 to 10 cm", "Soil under broadleaf trees",
+    "Its common name tells you what it is: poison pie.",
+    smell="Radish")
+add("Entoloma rhodopolium",
+    ["Greyish-brown, thin cap, often flat", "White gills that turn pink with age", "On soil in broadleaf woods"],
+    "Cap 4 to 10 cm", "Soil under broadleaf trees",
+    "The pink gills come from pink spores. The whole pinkgill family does this.")
+add("Coprinopsis atramentaria",
+    ["Grey-brown, egg-shaped cap", "Edges turn to black ink", "Clusters from buried wood"],
+    "Cap 3 to 8 cm", "Buried wood, stumps and disturbed ground",
+    "It can make some people ill if they drink alcohol, even days later.")
+add("Stereum hirsutum",
+    ["Thin, leathery, wavy brackets in rows", "Orange-yellow and brown bands, hairy on top", "Smooth cream-grey underside, no pores"],
+    "Brackets 1 to 5 cm", "Dead hardwood logs and branches",
+    "One of the most recorded fungi in the UK, and you can find it all year.")
+add("Laccaria laccata",
+    ["Orange-pink to brown cap, paler when dry", "Thick, widely spaced pinkish gills", "Tough, stringy stem"],
+    "Cap 1 to 6 cm", "Soil in woods and heaths",
+    "It looks different wet and dry, which is why it is called the deceiver.")
+add("Russula ochroleuca",
+    ["Dull ochre-yellow cap", "Brittle white gills, snap like chalk", "White stem that greys with age"],
+    "Cap 5 to 10 cm", "Soil in broadleaf and conifer woods",
+    "Brittlegills snap like chalk when you bend the stem.")
+add("Cuphophyllus virgineus",
+    ["Pure white, waxy cap", "Thick gills running down the stem", "In old grassland"],
+    "Cap 2 to 5 cm", "Old, unfertilised grassland",
+    "A snowy white waxcap, and a sign of old grassland.")
+add("Mycena galericulata",
+    ["Grey-brown bell-shaped cap with grooves", "Pale gills that turn pink", "Tough slim stem, in clumps on wood"],
+    "Cap 2 to 5 cm", "Dead hardwood stumps and logs",
+    "One of the most common small mushrooms on wood in autumn.")
+add("Coprinellus micaceus",
+    ["Orange-brown grooved cap with glittery grains", "Clusters at the base of stumps", "Gills turn black with age"],
+    "Cap 2 to 4 cm", "Buried wood and stumps",
+    "The cap glitters with tiny grains when it is fresh.")
+add("Rhodocollybia butyracea",
+    ["Greasy-feeling brown cap, paler when dry", "Crowded white gills", "Stem with a swollen, spindle-shaped base"],
+    "Cap 3 to 8 cm", "Leaf litter in woods",
+    "The top feels like a smear of butter.")
+add("Cuphophyllus pratensis",
+    ["Orange-buff, waxy cap", "Thick, wide gills running down the stem", "In grass"],
+    "Cap 2 to 8 cm", "Old, unfertilised grassland",
+    "It likes grass that has never been ploughed or fertilised.")
+add("Pluteus cervinus",
+    ["Brown, fibrous cap, often streaked", "Gills white at first, then pink", "White stem with brown fibres"],
+    "Cap 5 to 12 cm", "Dead wood, stumps and sawdust",
+    "The gills turn pink as the spores ripen.")
+add("Hygrocybe conica",
+    ["Cone-shaped, orange to red cap", "Turns black where bruised, and with age", "Waxy, yellow gills"],
+    "Cap 2 to 6 cm", "Grassland",
+    "It turns black when handled, which is why it is called blackening.")
+add("Bjerkandera adusta",
+    ["Thin grey-brown brackets in tiers", "Smoky grey pore surface", "Thin, pale edge"],
+    "Brackets 2 to 6 cm", "Dead hardwood logs and stumps",
+    "The pores look like a puff of smoke: grey and soft.")
+add("Xerocomellus chrysenteron",
+    ["Dry brown cap that cracks, showing red", "Yellow pores that slowly bruise blue-green", "Reddish stem"],
+    "Cap 3 to 8 cm", "Soil in woods",
+    "The cap cracks and shows red flesh in the gaps.")
+add("Leccinum scabrum",
+    ["Dull brown, smooth cap", "White pores that stain brownish", "Slim stem with dark rough scales"],
+    "Cap 5 to 15 cm", "Soil under birch",
+    "Always with birch: no birch, no birch bolete.")
+add("Lepista nuda",
+    ["Violet-lilac all over when young", "Lilac gills", "Sweet, fruity smell"],
+    "Cap 6 to 12 cm", "Soil in woods, hedges and compost",
+    "Late in the year and lilac. Webcaps that look similar have rusty-brown gills.",
+    smell="Sweet and fruity")
+add("Hygrocybe chlorophana",
+    ["Golden-yellow, sticky cap", "Pale yellow gills", "Slippery stem, the same colour"],
+    "Cap 2 to 6 cm", "Old, unfertilised grassland",
+    "A bright yellow, slimy waxcap that glows in short grass.")
+add("Russula cyanoxantha",
+    ["Cap mixes lilac, green and purple", "Gills bend instead of snapping, and feel greasy", "White stem"],
+    "Cap 5 to 12 cm", "Soil under beech and oak",
+    "Unlike most brittlegills, its gills bend instead of snapping.")
+add("Flammulina velutipes",
+    ["Orange-brown, slimy cap", "Dark velvety stem, darkest at the base", "Clusters on wood in winter"],
+    "Cap 2 to 6 cm", "Dead hardwoods, esp. elm",
+    "One of the few mushrooms you can find in frost.")
+add("Pleurotus ostreatus",
+    ["Oyster-shaped grey-brown to blue-grey cap", "White gills running into a short side stem", "Overlapping shelves on wood"],
+    "Cap 5 to 15 cm", "Dead hardwoods, esp. beech",
+    "Shaped like an oyster shell, and often found in cold weather.")
+add("Clitopilus prunulus",
+    ["Chalky, floury white-grey cap", "Pinkish gills running down the stem", "Smell of fresh flour"],
+    "Cap 3 to 10 cm", "Soil in woods",
+    "It smells like flour, which is how it got the name the miller.",
+    smell="Fresh flour")
+add("Calocybe gambosa",
+    ["Creamy-white, thick-fleshed cap", "Crowded white gills", "Appears in spring, often in rings"],
+    "Cap 5 to 15 cm", "Grassland, verges and woodland edges",
+    "A spring mushroom, said to appear around St George's Day, 23 April.",
+    smell="Fresh flour")
+add("Hypoxylon fragiforme",
+    ["Hard red-brown balls on beech", "Surface covered in tiny pimples", "Turns black with age"],
+    "Balls 4 to 10 mm", "Dead beech wood",
+    "A little red-brown ball that goes black as it ages.")
+add("Stereum rugosum",
+    ["Hard, flat crust on dead wood", "Grey-brown surface", "Scratch it and it bleeds red"],
+    "Patches up to 20 cm", "Dead hazel, beech and other hardwoods",
+    "Scratch it and it bleeds red.")
+
+
 out = Path(__file__).resolve().parent / "quick_notes.json"
 out.write_text(json.dumps(N, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"Wrote {len(N)} entries to {out}")

@@ -242,7 +242,23 @@
   ],
   "habitats": [
    "Broadleaf woodland"
-  ]
+  ],
+  "spot": [
+   "Thin, leathery, wavy brackets in rows",
+   "Orange-yellow and brown bands, hairy on top",
+   "Smooth cream-grey underside, no pores"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 1 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood logs and branches"
+   ]
+  ],
+  "hook": "One of the most recorded fungi in the UK, and you can find it all year."
  },
  {
   "id": "auricularia-auricula-judae",
@@ -487,7 +503,23 @@
    "Broadleaf woodland",
    "Conifer woodland",
    "Heath and moor"
-  ]
+  ],
+  "spot": [
+   "Orange-pink to brown cap, paler when dry",
+   "Thick, widely spaced pinkish gills",
+   "Tough, stringy stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in woods and heaths"
+   ]
+  ],
+  "hook": "It looks different wet and dry, which is why it is called the deceiver."
  },
  {
   "id": "rhytisma-acerinum",
@@ -597,7 +629,23 @@
   "habitats": [
    "Broadleaf woodland",
    "Conifer woodland"
-  ]
+  ],
+  "spot": [
+   "Flesh turns pink-red where cut or bruised",
+   "Pinkish-brown cap with grey-pink warts",
+   "Fine grooves on top of the ring"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf and conifer woods"
+   ]
+  ],
+  "hook": "It blushes pink where it is cut or nibbled."
  },
  {
   "id": "russula-ochroleuca",
@@ -641,7 +689,23 @@
   "habitats": [
    "Broadleaf woodland",
    "Conifer woodland"
-  ]
+  ],
+  "spot": [
+   "Dull ochre-yellow cap",
+   "Brittle white gills, snap like chalk",
+   "White stem that greys with age"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf and conifer woods"
+   ]
+  ],
+  "hook": "Brittlegills snap like chalk when you bend the stem."
  },
  {
   "id": "daedaleopsis-confragosa",
@@ -817,7 +881,23 @@
   "habitats": [
    "Grassland",
    "Coast and dunes"
-  ]
+  ],
+  "spot": [
+   "Pure white, waxy cap",
+   "Thick gills running down the stem",
+   "In old grassland"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Old, unfertilised grassland"
+   ]
+  ],
+  "hook": "A snowy white waxcap, and a sign of old grassland."
  },
  {
   "id": "paxillus-involutus",
@@ -861,7 +941,23 @@
   "habitats": [
    "Broadleaf woodland",
    "Conifer woodland"
-  ]
+  ],
+  "spot": [
+   "Brown cap with a tightly rolled-under rim",
+   "Gills run down the stem and bruise brown",
+   "Funnel-shaped when older"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under birch and pine"
+   ]
+  ],
+  "hook": "Its harm can build up over time, so a serious reaction can strike without warning."
  },
  {
   "id": "mycena-galericulata",
@@ -903,7 +999,23 @@
   ],
   "habitats": [
    "Broadleaf woodland"
-  ]
+  ],
+  "spot": [
+   "Grey-brown bell-shaped cap with grooves",
+   "Pale gills that turn pink",
+   "Tough slim stem, in clumps on wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood stumps and logs"
+   ]
+  ],
+  "hook": "One of the most common small mushrooms on wood in autumn."
  },
  {
   "id": "coprinellus-micaceus",
@@ -950,7 +1062,23 @@
   "habitats": [
    "Broadleaf woodland",
    "Garden or park"
-  ]
+  ],
+  "spot": [
+   "Orange-brown grooved cap with glittery grains",
+   "Clusters at the base of stumps",
+   "Gills turn black with age"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Buried wood and stumps"
+   ]
+  ],
+  "hook": "The cap glitters with tiny grains when it is fresh."
  },
  {
   "id": "scleroderma-citrinum",
@@ -1115,7 +1243,27 @@
   "habitats": [
    "Broadleaf woodland",
    "Conifer woodland"
-  ]
+  ],
+  "spot": [
+   "Grey-brown, cloudy-looking, bloomy cap",
+   "Cream gills that run down the stem",
+   "Swollen base to the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 6 to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter in woods"
+   ],
+   [
+    "Smell",
+    "Sweet and heavy"
+   ]
+  ],
+  "hook": "A late-autumn fungus, often in big rings or arcs."
  },
  {
   "id": "lycoperdon-perlatum",
@@ -1278,7 +1426,23 @@
   "habitats": [
    "Broadleaf woodland",
    "Conifer woodland"
-  ]
+  ],
+  "spot": [
+   "Greasy-feeling brown cap, paler when dry",
+   "Crowded white gills",
+   "Stem with a swollen, spindle-shaped base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter in woods"
+   ]
+  ],
+  "hook": "The top feels like a smear of butter."
  },
  {
   "id": "cuphophyllus-pratensis",
@@ -1321,7 +1485,23 @@
   ],
   "habitats": [
    "Grassland"
-  ]
+  ],
+  "spot": [
+   "Orange-buff, waxy cap",
+   "Thick, wide gills running down the stem",
+   "In grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Old, unfertilised grassland"
+   ]
+  ],
+  "hook": "It likes grass that has never been ploughed or fertilised."
  },
  {
   "id": "pluteus-cervinus",
@@ -1366,7 +1546,23 @@
   ],
   "habitats": [
    "Broadleaf woodland"
-  ]
+  ],
+  "spot": [
+   "Brown, fibrous cap, often streaked",
+   "Gills white at first, then pink",
+   "White stem with brown fibres"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Dead wood, stumps and sawdust"
+   ]
+  ],
+  "hook": "The gills turn pink as the spores ripen."
  },
  {
   "id": "armillaria-mellea",
@@ -1468,7 +1664,23 @@
   "habitats": [
    "Grassland",
    "Coast and dunes"
-  ]
+  ],
+  "spot": [
+   "Cone-shaped, orange to red cap",
+   "Turns black where bruised, and with age",
+   "Waxy, yellow gills"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Grassland"
+   ]
+  ],
+  "hook": "It turns black when handled, which is why it is called blackening."
  },
  {
   "id": "apioperdon-pyriforme",
@@ -1834,7 +2046,23 @@
   ],
   "habitats": [
    "Broadleaf woodland"
-  ]
+  ],
+  "spot": [
+   "Thin grey-brown brackets in tiers",
+   "Smoky grey pore surface",
+   "Thin, pale edge"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood logs and stumps"
+   ]
+  ],
+  "hook": "The pores look like a puff of smoke: grey and soft."
  },
  {
   "id": "xerocomellus-chrysenteron",
@@ -1879,7 +2107,23 @@
   ],
   "habitats": [
    "Broadleaf woodland"
-  ]
+  ],
+  "spot": [
+   "Dry brown cap that cracks, showing red",
+   "Yellow pores that slowly bruise blue-green",
+   "Reddish stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in woods"
+   ]
+  ],
+  "hook": "The cap cracks and shows red flesh in the gaps."
  },
  {
   "id": "tremella-mesenterica",
@@ -2264,7 +2508,23 @@
   "habitats": [
    "Broadleaf woodland",
    "Heath and moor"
-  ]
+  ],
+  "spot": [
+   "Dull brown, smooth cap",
+   "White pores that stain brownish",
+   "Slim stem with dark rough scales"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under birch"
+   ]
+  ],
+  "hook": "Always with birch: no birch, no birch bolete."
  },
  {
   "id": "lepista-nuda",
@@ -2308,7 +2568,27 @@
    "Broadleaf woodland",
    "Conifer woodland",
    "Garden or park"
-  ]
+  ],
+  "spot": [
+   "Violet-lilac all over when young",
+   "Lilac gills",
+   "Sweet, fruity smell"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 6 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in woods, hedges and compost"
+   ],
+   [
+    "Smell",
+    "Sweet and fruity"
+   ]
+  ],
+  "hook": "Late in the year and lilac. Webcaps that look similar have rusty-brown gills."
  },
  {
   "id": "hygrophoropsis-aurantiaca",
@@ -2353,7 +2633,23 @@
   "habitats": [
    "Conifer woodland",
    "Heath and moor"
-  ]
+  ],
+  "spot": [
+   "Orange, velvety cap with a rolled edge",
+   "Crowded orange gills that fork",
+   "Slim stem, the same colour"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Heaths and conifer woods, on needles and litter"
+   ]
+  ],
+  "hook": "Not a chanterelle at all: it has real thin gills, where the chanterelle has blunt ridges."
  },
  {
   "id": "hygrocybe-chlorophana",
@@ -2395,7 +2691,23 @@
   ],
   "habitats": [
    "Grassland"
-  ]
+  ],
+  "spot": [
+   "Golden-yellow, sticky cap",
+   "Pale yellow gills",
+   "Slippery stem, the same colour"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Old, unfertilised grassland"
+   ]
+  ],
+  "hook": "A bright yellow, slimy waxcap that glows in short grass."
  },
  {
   "id": "hygrocybe-coccinea",
@@ -2719,7 +3031,23 @@
   ],
   "habitats": [
    "Broadleaf woodland"
-  ]
+  ],
+  "spot": [
+   "Hard, flat crust on dead wood",
+   "Grey-brown surface",
+   "Scratch it and it bleeds red"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Patches up to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hazel, beech and other hardwoods"
+   ]
+  ],
+  "hook": "Scratch it and it bleeds red."
  },
  {
   "id": "amanita-citrina",
@@ -2762,7 +3090,27 @@
   "habitats": [
    "Broadleaf woodland",
    "Conifer woodland"
-  ]
+  ],
+  "spot": [
+   "Pale lemon-yellow cap with pale patches",
+   "White gills and a ring on the stem",
+   "Rounded bulb at the base of the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under beech and oak"
+   ],
+   [
+    "Smell",
+    "Raw potato"
+   ]
+  ],
+  "hook": "Its name is a warning: it is often confused with the death cap."
  },
  {
   "id": "russula-adusta",
@@ -2996,7 +3344,23 @@
   ],
   "habitats": [
    "Broadleaf woodland"
-  ]
+  ],
+  "spot": [
+   "Cap mixes lilac, green and purple",
+   "Gills bend instead of snapping, and feel greasy",
+   "White stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under beech and oak"
+   ]
+  ],
+  "hook": "Unlike most brittlegills, its gills bend instead of snapping."
  },
  {
   "id": "collybiopsis-peronata",
@@ -3088,7 +3452,27 @@
   "habitats": [
    "Broadleaf woodland",
    "Conifer woodland"
-  ]
+  ],
+  "spot": [
+   "Egg-yolk yellow, funnel-shaped",
+   "Blunt ridges, not true gills, running down the stem",
+   "Faint smell of apricots"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under oak, beech and birch"
+   ],
+   [
+    "Smell",
+    "Faint apricot"
+   ]
+  ],
+  "hook": "It smells faintly of apricots, but never rely on smell alone."
  },
  {
   "id": "amanita-fulva",
@@ -3225,7 +3609,23 @@
   "habitats": [
    "Broadleaf woodland",
    "Hedgerow or verge"
-  ]
+  ],
+  "spot": [
+   "Orange-brown, slimy cap",
+   "Dark velvety stem, darkest at the base",
+   "Clusters on wood in winter"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwoods, esp. elm"
+   ]
+  ],
+  "hook": "One of the few mushrooms you can find in frost."
  },
  {
   "id": "paralepista-flaccida",
@@ -3422,7 +3822,23 @@
   ],
   "habitats": [
    "Broadleaf woodland"
-  ]
+  ],
+  "spot": [
+   "Hard red-brown balls on beech",
+   "Surface covered in tiny pimples",
+   "Turns black with age"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Balls 4 to 10 mm"
+   ],
+   [
+    "Grows on",
+    "Dead beech wood"
+   ]
+  ],
+  "hook": "A little red-brown ball that goes black as it ages."
  },
  {
   "id": "pleurotus-ostreatus",
@@ -3475,7 +3891,23 @@
   ],
   "habitats": [
    "Broadleaf woodland"
-  ]
+  ],
+  "spot": [
+   "Oyster-shaped grey-brown to blue-grey cap",
+   "White gills running into a short side stem",
+   "Overlapping shelves on wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwoods, esp. beech"
+   ]
+  ],
+  "hook": "Shaped like an oyster shell, and often found in cold weather."
  },
  {
   "id": "oudemansiella-mucida",
@@ -4396,7 +4828,23 @@
   "habitats": [
    "Garden or park",
    "Hedgerow or verge"
-  ]
+  ],
+  "spot": [
+   "Grey-brown, egg-shaped cap",
+   "Edges turn to black ink",
+   "Clusters from buried wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Buried wood, stumps and disturbed ground"
+   ]
+  ],
+  "hook": "It can make some people ill if they drink alcohol, even days later."
  },
  {
   "id": "marasmius-oreades",
@@ -4444,7 +4892,23 @@
   "habitats": [
    "Grassland",
    "Garden or park"
-  ]
+  ],
+  "spot": [
+   "Buff-tan bell-shaped cap, paler when dry",
+   "Wide, widely spaced pale gills",
+   "Grows in rings or arcs in short grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Lawns and short grass"
+   ]
+  ],
+  "hook": "The rings can last for decades, and some are centuries old."
  },
  {
   "id": "hymenopellis-radicata",
@@ -4630,7 +5094,23 @@
   "habitats": [
    "Garden or park",
    "Hedgerow or verge"
-  ]
+  ],
+  "spot": [
+   "Big cap with shaggy brown scales",
+   "Cut flesh turns orange-red, then brown",
+   "Smooth stem with a ring and a swollen base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 8 to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in gardens, parks and woods"
+   ]
+  ],
+  "hook": "Cut the flesh and it turns orange-red."
  },
  {
   "id": "candolleomyces-candolleanus",
@@ -5456,7 +5936,27 @@
   ],
   "habitats": [
    "Broadleaf woodland"
-  ]
+  ],
+  "spot": [
+   "Pale clay-brown cap, sticky when damp",
+   "Gills weep tiny drops when young",
+   "Smells of radish"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf trees"
+   ],
+   [
+    "Smell",
+    "Radish"
+   ]
+  ],
+  "hook": "Its common name tells you what it is: poison pie."
  },
  {
   "id": "entoloma-conferendum",
@@ -5544,7 +6044,27 @@
   "habitats": [
    "Garden or park",
    "Hedgerow or verge"
-  ]
+  ],
+  "spot": [
+   "Small white cap with a ring of brick-red scales",
+   "Smell of rubber or drains",
+   "Slim stem with a thin ring"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter in woods, parks and gardens"
+   ],
+   [
+    "Smell",
+    "Rubber or drains"
+   ]
+  ],
+  "hook": "Small and smelly, and in the same family as some deadly dapperlings."
  },
  {
   "id": "lactarius-blennius",
@@ -5829,7 +6349,23 @@
   "habitats": [
    "Broadleaf woodland",
    "Conifer woodland"
-  ]
+  ],
+  "spot": [
+   "Honey-brown cap, darker where damp",
+   "Scaly ring, with scales below it",
+   "Dense clusters on stumps"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood stumps, esp. beech"
+   ]
+  ],
+  "hook": "Easily confused with the deadly funeral bell, which grows on the same wood."
  },
  {
   "id": "mycena-arcangeliana",
@@ -6048,7 +6584,27 @@
   "habitats": [
    "Broadleaf woodland",
    "Grassland"
-  ]
+  ],
+  "spot": [
+   "Chalky, floury white-grey cap",
+   "Pinkish gills running down the stem",
+   "Smell of fresh flour"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in woods"
+   ],
+   [
+    "Smell",
+    "Fresh flour"
+   ]
+  ],
+  "hook": "It smells like flour, which is how it got the name the miller."
  },
  {
   "id": "lacrymaria-lacrymabunda",
@@ -6602,7 +7158,23 @@
   "habitats": [
    "Grassland",
    "Coast and dunes"
-  ]
+  ],
+  "spot": [
+   "White cap in grass, not in woods",
+   "Pink gills that darken to brown",
+   "Thin ring that fades with age"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Pastures and grassland"
+   ]
+  ],
+  "hook": "The gills are never white. White gills in a similar mushroom can mean a deadly Amanita."
  },
  {
   "id": "hygrocybe-quieta",
@@ -7613,7 +8185,27 @@
   "habitats": [
    "Grassland",
    "Hedgerow or verge"
-  ]
+  ],
+  "spot": [
+   "Creamy-white, thick-fleshed cap",
+   "Crowded white gills",
+   "Appears in spring, often in rings"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Grassland, verges and woodland edges"
+   ],
+   [
+    "Smell",
+    "Fresh flour"
+   ]
+  ],
+  "hook": "A spring mushroom, said to appear around St George's Day, 23 April."
  },
  {
   "id": "infundibulicybe-geotropa",
@@ -8398,7 +8990,23 @@
   ],
   "habitats": [
    "Grassland"
-  ]
+  ],
+  "spot": [
+   "Small, pale whitish-buff cap with faint zones",
+   "Gills run down the stem",
+   "On lawns, sometimes in fairy rings"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Lawns and short grass"
+   ]
+  ],
+  "hook": "It grows in the same places as the fairy ring champignon, and it is poisonous."
  },
  {
   "id": "infundibulicybe-gibba",
@@ -9119,7 +9727,23 @@
   ],
   "habitats": [
    "Broadleaf woodland"
-  ]
+  ],
+  "spot": [
+   "Greyish-brown, thin cap, often flat",
+   "White gills that turn pink with age",
+   "On soil in broadleaf woods"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf trees"
+   ]
+  ],
+  "hook": "The pink gills come from pink spores. The whole pinkgill family does this."
  },
  {
   "id": "cyanosporus-caesius",
@@ -9681,7 +10305,23 @@
   ],
   "habitats": [
    "Broadleaf woodland"
-  ]
+  ],
+  "spot": [
+   "Olive-green to yellow-green, smooth cap",
+   "White gills and a skirt-like ring",
+   "Sac-like cup around the base of the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under oak, beech and other broadleaf trees"
+   ]
+  ],
+  "hook": "Behind most fatal mushroom poisonings. Even a small piece can be enough to kill."
  },
  {
   "id": "mycena-sanguinolenta",
@@ -11357,7 +11997,23 @@
   "habitats": [
    "Broadleaf woodland",
    "Conifer woodland"
-  ]
+  ],
+  "spot": [
+   "Small honey-brown cap, paler when dry",
+   "Rusty-brown gills",
+   "Thin ring on the stem, sometimes lost"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1.5 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Rotting wood, often in clusters"
+   ]
+  ],
+  "hook": "Small, brown and easy to overlook, but deadly. It carries the same poison as the death cap."
  },
  {
   "id": "lactarius-pubescens",
@@ -13906,7 +14562,23 @@
   "habitats": [
    "Broadleaf woodland",
    "Conifer woodland"
-  ]
+  ],
+  "spot": [
+   "Brown cap covered in neat white warts",
+   "White gills and a ring on the stem",
+   "Banded rim around the base of the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf and conifer trees"
+   ]
+  ],
+  "hook": "Often mistaken for the blusher, but its flesh does not blush pink."
  },
  {
   "id": "lactarius-aurantiacus",
