@@ -43,7 +43,7 @@ List<ReadMoreLink> readMoreLinks(Species s) {
   ];
 }
 
-Future<void> _open(BuildContext context, Uri uri) async {
+Future<void> openLink(BuildContext context, Uri uri) async {
   var opened = false;
   try {
     opened = await launchUrl(uri, mode: LaunchMode.externalApplication);
@@ -77,7 +77,7 @@ class ReadMoreSection extends StatelessWidget {
         for (final l in links)
           InkWell(
             borderRadius: BorderRadius.circular(10),
-            onTap: () => _open(context, l.uri),
+            onTap: () => openLink(context, l.uri),
             child: ConstrainedBox(
               constraints: const BoxConstraints(minHeight: 52),
               child: Padding(

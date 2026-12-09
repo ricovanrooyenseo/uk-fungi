@@ -5,6 +5,7 @@ import '../motion.dart';
 import '../providers.dart';
 import '../theme.dart';
 import 'about_screen.dart';
+import 'safety_screen.dart';
 import 'achievements_screen.dart';
 import 'checklist_screen.dart';
 import 'finds_screen.dart';
@@ -45,6 +46,14 @@ class _HomeShellState extends ConsumerState<HomeShell> {
               color: motionOn ? ochreOf(context) : scheme.outline,
             ),
             onPressed: () => ref.read(motionProvider.notifier).toggle(),
+          ),
+          IconButton(
+            tooltip: 'If something goes wrong',
+            icon: Icon(Icons.health_and_safety_outlined,
+                color: scheme.onSurfaceVariant),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const SafetyScreen()),
+            ),
           ),
           IconButton(
             tooltip: 'Settings and about',

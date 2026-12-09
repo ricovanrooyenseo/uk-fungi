@@ -43,6 +43,8 @@ for n, line in enumerate((DATA / "pilot_entries.txt").read_text(encoding="utf-8"
 # A month counts as "recorded" when it has at least 10% of the busiest month's records,
 # and as "peak" at 55% or more. Hand-written pilot entries always win over these.
 SEASON_MIN, PEAK_MIN = 0.10, 0.55
+# Seasons built from fewer month-tagged UK records than this get a "rough guide" caption.
+THIN_BELOW = 600
 gbif_path = DATA / "gbif_months.json"
 gbif_months = json.loads(gbif_path.read_text(encoding="utf-8")) if gbif_path.exists() else {}
 
@@ -59,6 +61,11 @@ def derive_season(counts):
 # tool/data/make_quick_notes.py. Draft and unreviewed, like everything else.
 quick_path = DATA / "quick_notes.json"
 quick_notes = json.loads(quick_path.read_text(encoding="utf-8")) if quick_path.exists() else {}
+
+# Look-and-feel traits (cap shape, colour, gills and so on) for "What could this
+# be?", written in tool/data/make_traits.py. Draft and unreviewed.
+traits_path = DATA / "traits.json"
+traits = json.loads(traits_path.read_text(encoding="utf-8")) if traits_path.exists() else {}
 
 credits_path = ROOT / "assets" / "photos" / "credits.json"
 credits = json.loads(credits_path.read_text(encoding="utf-8")) if credits_path.exists() else {}
@@ -83,9 +90,16 @@ with open(DATA / "uk_fungi_shortlist.csv", newline="", encoding="utf-8") as fh:
             entry.update(pilot.pop(sci))
         elif sci in gbif_months and len(gbif_months[sci]) == 12:
             entry["months"], entry["peak"] = derive_season(gbif_months[sci])
+            if sum(gbif_months[sci]) < THIN_BELOW:
+                entry["seasonThin"] = True
         if sci in quick_notes:
             entry.update(quick_notes.pop(sci))
+        if sci in traits:
+            entry["traits"] = traits.pop(sci)
         species.append(entry)
+
+if traits:
+    sys.exit(f"Traits for species missing from shortlist: {sorted(traits)}")
 
 if quick_notes:
     sys.exit(f"Quick notes for species missing from shortlist: {sorted(quick_notes)}")
@@ -97,4 +111,6 @@ out = ROOT / "assets" / "species.json"
 out.parent.mkdir(exist_ok=True)
 out.write_text(json.dumps(species, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"Wrote {len(species)} species ({sum(1 for s in species if s['months'])} with a season, "
-      f"{sum(1 for s in species if s['photos'])} with photos, {sum(1 for s in species if s.get('spot'))} with quick notes) to {out}")
+      f"{sum(1 for s in species if s['photos'])} with photos, {sum(1 for s in species if s.get('spot'))} with quick notes, "
+      f"{sum(1 for s in species if s.get('seasonThin'))} with a thin season, "
+      f"{sum(1 for s in species if s.get('traits'))} with traits) to {out}")

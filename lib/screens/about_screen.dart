@@ -5,9 +5,12 @@ import '../motion.dart';
 import '../settings.dart';
 import '../theme.dart';
 import '../widgets.dart';
+import 'compare_screen.dart';
 import 'credits_screen.dart';
 import 'dangerous_screen.dart';
+import 'help_screens.dart';
 import 'onboarding_screen.dart';
+import 'safety_screen.dart';
 
 /// Settings and about: appearance, animations, safety, credits.
 class AboutScreen extends ConsumerWidget {
@@ -20,6 +23,7 @@ class AboutScreen extends ConsumerWidget {
     final mode = ref.watch(themeModeProvider);
     final motionOn = ref.watch(motionProvider);
     final highContrast = ref.watch(highContrastProvider);
+    final comfort = ref.watch(comfortProvider);
 
     void open(Widget page) =>
         Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => page));
@@ -71,13 +75,71 @@ class AboutScreen extends ConsumerWidget {
           SwitchListTile(
             contentPadding: EdgeInsets.zero,
             title: const Text('Animations'),
-            subtitle: const Text('Soft fades and a little movement'),
+            subtitle: const Text(
+                'Soft fades and a little movement. Off automatically if your '
+                'phone asks for reduced motion'),
             value: motionOn,
             onChanged: (_) => ref.read(motionProvider.notifier).toggle(),
           ),
           const SizedBox(height: 16),
+          const Overline('Field comfort'),
+          const SizedBox(height: 10),
+          Text('Text size', style: text.titleSmall),
+          const SizedBox(height: 8),
+          SegmentedButton<int>(
+            showSelectedIcon: false,
+            segments: const [
+              ButtonSegment(value: 0, label: Text('Normal')),
+              ButtonSegment(value: 1, label: Text('Large')),
+              ButtonSegment(value: 2, label: Text('Larger')),
+            ],
+            selected: {comfort.textSize},
+            onSelectionChanged: (s) =>
+                ref.read(comfortProvider.notifier).setTextSize(s.first),
+          ),
+          const SizedBox(height: 4),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text('Low glare'),
+            subtitle: const Text('Softer, warmer, dimmer colours for dusk'),
+            value: comfort.lowGlare,
+            onChanged: (v) => ref.read(comfortProvider.notifier).setLowGlare(v),
+          ),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text('Easy reading'),
+            subtitle: const Text('A plainer, more open type style'),
+            value: comfort.easyRead,
+            onChanged: (v) => ref.read(comfortProvider.notifier).setEasyRead(v),
+          ),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text('Roomier buttons'),
+            subtitle: const Text('Bigger tap targets, easier with cold hands'),
+            value: comfort.roomy,
+            onChanged: (v) => ref.read(comfortProvider.notifier).setRoomy(v),
+          ),
+          const SizedBox(height: 16),
           const Overline('Safety'),
           const SizedBox(height: 4),
+          _NavTile(
+            icon: Icons.health_and_safety_outlined,
+            title: 'If something goes wrong',
+            subtitle: 'Works offline. Who to call, what to do',
+            onTap: () => open(const SafetyScreen()),
+          ),
+          _NavTile(
+            icon: Icons.menu_book_outlined,
+            title: 'Mushroom words',
+            subtitle: 'Gills, ring, volva and more, in plain English',
+            onTap: () => open(const GlossaryScreen()),
+          ),
+          _NavTile(
+            icon: Icons.compare_arrows_rounded,
+            title: 'Easily confused',
+            subtitle: 'Look-alike pairs side by side',
+            onTap: () => open(const ConfusablesScreen()),
+          ),
           _NavTile(
             icon: Icons.dangerous_outlined,
             title: 'The dangerous ones',

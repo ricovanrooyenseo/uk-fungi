@@ -1,0 +1,7763 @@
+{
+ "Hypholoma fasciculare": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "?",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Amanita muscaria": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "R",
+   "O",
+   "Y",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "1",
+  "on": [
+   "S"
+  ]
+ },
+ "Laccaria laccata": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P",
+   "N"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Amanita rubescens": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "1",
+  "on": [
+   "S"
+  ]
+ },
+ "Russula ochroleuca": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Cuphophyllus virgineus": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Paxillus involutus": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "N"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Mycena galericulata": {
+  "cap": [
+   "B",
+   "D",
+   "M"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Coprinellus micaceus": {
+  "cap": [
+   "D",
+   "B"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "D"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Coprinus comatus": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P",
+   "D"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "L",
+   "S"
+  ]
+ },
+ "Clitocybe nebularis": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Gliophorus psittacinus": {
+  "cap": [
+   "D",
+   "B"
+  ],
+  "col": [
+   "X",
+   "Y",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Rhodocollybia butyracea": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F",
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Cuphophyllus pratensis": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "O",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Pluteus cervinus": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Armillaria mellea": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Hygrocybe conica": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "O",
+   "R",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Laccaria amethystina": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "X"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "D"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Xerocomellus chrysenteron": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Mycena galopus": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Gymnopus dryophilus": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Leccinum scabrum": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lepista nuda": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "X",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hygrophoropsis aurantiaca": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hygrocybe chlorophana": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Hygrocybe coccinea": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P",
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Boletus edulis": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Mycena pura": {
+  "cap": [
+   "B",
+   "D"
+  ],
+  "col": [
+   "X",
+   "R",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Imleria badia": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Amanita citrina": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "1",
+  "on": [
+   "S"
+  ]
+ },
+ "Russula adusta": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lactarius quietus": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "N"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Tubaria furfuracea": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Russula cyanoxantha": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "X",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Collybiopsis peronata": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Cantharellus cibarius": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Amanita fulva": {
+  "cap": [
+   "B",
+   "D",
+   "M"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "1",
+  "on": [
+   "S"
+  ]
+ },
+ "Bolbitius titubans": {
+  "cap": [
+   "B",
+   "D"
+  ],
+  "col": [
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L",
+   "D"
+  ]
+ },
+ "Flammulina velutipes": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "O",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Paralepista flaccida": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "O",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Russula atropurpurea": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "X",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Pleurotus ostreatus": {
+  "cap": [
+   "F",
+   "U"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Oudemansiella mucida": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Gymnopilus penetrans": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "O",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "?",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Tricholomopsis rutilans": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Rickenella fibula": {
+  "cap": [
+   "D",
+   "U"
+  ],
+  "col": [
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lactarius tabidus": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Cystoderma amianthinum": {
+  "cap": [
+   "D",
+   "B",
+   "M"
+  ],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lactarius turpis": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Crepidotus variabilis": {
+  "cap": [
+   "F"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Inocybe geophylla": {
+  "cap": [
+   "B",
+   "M"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hygrocybe ceracea": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Coprinopsis atramentaria": {
+  "cap": [
+   "D",
+   "B"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "D"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S",
+   "W"
+  ]
+ },
+ "Marasmius oreades": {
+  "cap": [
+   "D",
+   "M"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Hymenopellis radicata": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S",
+   "W"
+  ]
+ },
+ "Mycena vitilis": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Chlorophyllum rhacodes": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "N",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S",
+   "L"
+  ]
+ },
+ "Candolleomyces candolleanus": {
+  "cap": [
+   "B",
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y",
+   "N",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N",
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Coprinellus disseminatus": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "W",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Macrolepiota procera": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "N",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S",
+   "L"
+  ]
+ },
+ "Protostropharia semiglobata": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N",
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "D"
+  ]
+ },
+ "Parasola plicatilis": {
+  "cap": [
+   "B",
+   "F"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "D"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Gymnopus confluens": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Russula nobilis": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Clitocybe fragrans": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "W",
+   "N",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hebeloma crustuliniforme": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Entoloma conferendum": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Lepiota cristata": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "N",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lactarius blennius": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Suillus grevillei": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Marasmius rotula": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Rhodocollybia maculata": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "W",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Mycena inclinata": {
+  "cap": [
+   "B",
+   "D"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Kuehneromyces mutabilis": {
+  "cap": [
+   "D",
+   "M"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Mycena arcangeliana": {
+  "cap": [
+   "B",
+   "D"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Hygrocybe punicea": {
+  "cap": [
+   "D",
+   "B"
+  ],
+  "col": [
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Mycena filopes": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Clitopilus prunulus": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lacrymaria lacrymabunda": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S",
+   "L"
+  ]
+ },
+ "Lactarius subdulcis": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Psathyrella piluliformis": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N",
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Pholiota squarrosa": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Collybiopsis ramealis": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Hygrocybe reidii": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Mycena leptocephala": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hygrocybe insipida": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Agaricus campestris": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P",
+   "D"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Hygrocybe quieta": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Mycena epipterygia": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "Y",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Russula fellea": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Russula betularum": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "R",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Panaeolus papilionaceus": {
+  "cap": [
+   "B",
+   "D"
+  ],
+  "col": [
+   "G",
+   "W",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "?",
+  "cup": "0",
+  "on": [
+   "D"
+  ]
+ },
+ "Crepidotus mollis": {
+  "cap": [
+   "F"
+  ],
+  "col": [
+   "W",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Mycena haematopus": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "R",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Gliophorus laetus": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "X"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Gliophorus irrigatus": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Mycena polygramma": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Calocybe gambosa": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L",
+   "S"
+  ]
+ },
+ "Infundibulicybe geotropa": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "W",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lactarius glyciosmus": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Tricholoma fulvum": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Porpolomopsis calyptriformis": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Russula fragilis": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "R",
+   "X"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lactarius rufus": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "N",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Xerocomus subtomentosus": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Suillus luteus": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Phloeomana speirea": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Gymnopus fusipes": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W",
+   "S"
+  ]
+ },
+ "Crepidotus cesatii": {
+  "cap": [
+   "F"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Chalciporus piperatus": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Clitocybe rivulosa": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "W",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Infundibulicybe gibba": {
+  "cap": [
+   "U"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Megacollybia platyphylla": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Mycena tenerrima": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Psilocybe semilanceata": {
+  "cap": [
+   "B",
+   "M"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N",
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Coprinopsis lagopus": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "G",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "D"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Agaricus sylvaticus": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P",
+   "D"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Russula vesca": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "N",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Panellus stipticus": {
+  "cap": [
+   "F"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "N"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Lactarius torminosus": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "R",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Suillus bovinus": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Atheniella flavoalba": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "W",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Entoloma rhodopolium": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "G",
+   "N",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Psathyrella corrugis": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N",
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S",
+   "L"
+  ]
+ },
+ "Gymnopus androsaceus": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Pluteus salicinus": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "G",
+   "X"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Amanita excelsa": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "1",
+  "on": [
+   "S"
+  ]
+ },
+ "Leccinum versipelle": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "O"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Russula sardonia": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "X",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Amanita phalloides": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "X",
+   "Y",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "1",
+  "on": [
+   "S"
+  ]
+ },
+ "Mycena sanguinolenta": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "R",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Inocybe lilacina": {
+  "cap": [
+   "B",
+   "D",
+   "M"
+  ],
+  "col": [
+   "X",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Russula emetica": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Cuphophyllus russocoriaceus": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Armillaria gallica": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Clitocybe odora": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "X",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Pseudosperma rimosum": {
+  "cap": [
+   "B",
+   "D",
+   "M"
+  ],
+  "col": [
+   "Y",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Agaricus arvensis": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P",
+   "D"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Lactarius pyrogalus": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Coprinopsis picacea": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "G",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "D"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Russula claroflava": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Agaricus xanthodermus": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "W",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P",
+   "D"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S",
+   "L"
+  ]
+ },
+ "Volvopluteus gloiocephalus": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "W",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "1",
+  "on": [
+   "S",
+   "L"
+  ]
+ },
+ "Lyophyllum decastes": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S",
+   "L"
+  ]
+ },
+ "Stropharia aeruginosa": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "X",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Rickenella swartzii": {
+  "cap": [
+   "D",
+   "U"
+  ],
+  "col": [
+   "X",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Baeospora myosura": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lactarius vietus": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Amanita vaginata": {
+  "cap": [
+   "B",
+   "D",
+   "F"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "1",
+  "on": [
+   "S"
+  ]
+ },
+ "Tricholoma sulphureum": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lactarius deliciosus": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Mycena acicula": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Laccaria proxima": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P",
+   "N"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Tricholoma terreum": {
+  "cap": [
+   "B",
+   "D",
+   "M"
+  ],
+  "col": [
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Mycena aetites": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Craterellus tubaeformis": {
+  "cap": [
+   "U"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hebeloma mesophaeum": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lactarius camphoratus": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "N",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hygrocybe glutinipes": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "O",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Galerina marginata": {
+  "cap": [
+   "D",
+   "B",
+   "M"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Lactarius pubescens": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "W",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Clitocybe vibecina": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lactarius deterrimus": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Pholiota gummosa": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y",
+   "X"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Russula xerampelina": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "R",
+   "N",
+   "X"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hygrocybe miniata": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "R",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Entoloma sericellum": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Pleurotus cornucopiae": {
+  "cap": [
+   "F",
+   "U"
+  ],
+  "col": [
+   "W",
+   "Y",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Lactifluus vellereus": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Xerocomellus pruinatus": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N",
+   "R"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Cortinarius hemitrichus": {
+  "cap": [
+   "B",
+   "D",
+   "M"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "?",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Rhodotus palmatus": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "R",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Suillus variegatus": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Sarcomyxa serotina": {
+  "cap": [
+   "F"
+  ],
+  "col": [
+   "X",
+   "Y",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Pseudoclitocybe cyathiformis": {
+  "cap": [
+   "U"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "D"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S",
+   "W"
+  ]
+ },
+ "Rugosomyces carneus": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Agaricus sylvicola": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "W",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P",
+   "D"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Cortinarius anomalus": {
+  "cap": [
+   "B",
+   "D",
+   "M"
+  ],
+  "col": [
+   "X",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N",
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "?",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Stropharia caerulea": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "X",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Entoloma sericeum": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Tricholoma ustale": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "N",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Russula delica": {
+  "cap": [
+   "F",
+   "U"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Macrolepiota mastoidea": {
+  "cap": [
+   "B",
+   "D",
+   "M"
+  ],
+  "col": [
+   "N",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S",
+   "L"
+  ]
+ },
+ "Agrocybe praecox": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S",
+   "L",
+   "W"
+  ]
+ },
+ "Psathyrella spadiceogrisea": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N",
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Russula foetens": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Panaeolus semiovatus": {
+  "cap": [
+   "B",
+   "D"
+  ],
+  "col": [
+   "W",
+   "Y",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "D"
+  ]
+ },
+ "Hypholoma lateritium": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "R",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "?",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Echinoderma asperum": {
+  "cap": [
+   "B",
+   "D",
+   "M"
+  ],
+  "col": [
+   "N",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Marasmius epiphyllus": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Agaricus augustus": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P",
+   "D"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Chroogomphus rutilus": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "N",
+   "O",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N",
+   "D"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "?",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Mycena pelianthina": {
+  "cap": [
+   "B",
+   "D",
+   "M"
+  ],
+  "col": [
+   "X",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Inocybe asterospora": {
+  "cap": [
+   "B",
+   "M"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lepista personata": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Suillellus luridus": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Armillaria ostoyae": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Tricholoma scalpturatum": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Conocybe tenera": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Russula caerulea": {
+  "cap": [
+   "D",
+   "M"
+  ],
+  "col": [
+   "X",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hygrophorus hypothejus": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "?",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Tapinella atrotomentosa": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "N"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Tubaria conspersa": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Gymnopus erythropus": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Xerocomellus porosporus": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Pleurotus dryinus": {
+  "cap": [
+   "F",
+   "U"
+  ],
+  "col": [
+   "W",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "R"
+  ],
+  "ring": "?",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Russula nitida": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "X",
+   "R",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hygrocybe acutoconica": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "Y",
+   "O",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Leratiomyces ceres": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "R",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N",
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "W",
+   "S"
+  ]
+ },
+ "Macrocystidia cucumis": {
+  "cap": [
+   "B",
+   "D"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lactarius chrysorrheus": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Amanita pantherina": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "1",
+  "on": [
+   "S"
+  ]
+ },
+ "Lactarius aurantiacus": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hygrocybe intermedia": {
+  "cap": [
+   "B",
+   "D"
+  ],
+  "col": [
+   "O",
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Mycena crocata": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Russula rosea": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Suillus granulatus": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Agrocybe pediades": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Mycena capillaris": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "W",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Russula heterophylla": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "X"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lactarius hepaticus": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hypholoma capnoides": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "Y",
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "?",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Russula densifolia": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Mycena stylobates": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W",
+   "S"
+  ]
+ },
+ "Caloboletus radicans": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "G",
+   "W"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lepiota castanea": {
+  "cap": [
+   "B",
+   "D",
+   "M"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "?",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Rhizomarasmius setosus": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Pseudoboletus parasiticus": {
+  "cap": [
+   "D"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Coprinellus domesticus": {
+  "cap": [
+   "D",
+   "B"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "D"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Lepista sordida": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "X",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S",
+   "L"
+  ]
+ },
+ "Russula velenovskyi": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "R",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hygrocybe splendidissima": {
+  "cap": [
+   "D",
+   "F"
+  ],
+  "col": [
+   "R"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Resupinatus applicatus": {
+  "cap": [
+   "F"
+  ],
+  "col": [
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Craterellus cornucopioides": {
+  "cap": [
+   "U"
+  ],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Tricholoma saponaceum": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "G",
+   "N",
+   "X"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Roridomyces roridus": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "W",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Coprinopsis nivea": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "D"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "D"
+  ]
+ },
+ "Amanita virosa": {
+  "cap": [
+   "B",
+   "D",
+   "F"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "F"
+  ],
+  "ring": "1",
+  "cup": "1",
+  "on": [
+   "S"
+  ]
+ },
+ "Psilocybe cyanescens": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N",
+   "D"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Cortinarius rubellus": {
+  "cap": [
+   "B",
+   "D",
+   "M"
+  ],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "?",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Pholiotina rugosa": {
+  "cap": [
+   "B"
+  ],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "1",
+  "cup": "0",
+  "on": [
+   "L",
+   "S"
+  ]
+ },
+ "Cortinarius orellanus": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "O",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "?",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Clitocybe dealbata": {
+  "cap": [
+   "D",
+   "F",
+   "U"
+  ],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J",
+   "R"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Entoloma sinuatum": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "G",
+   "N",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "Y",
+   "P"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Inocybe erubescens": {
+  "cap": [
+   "B",
+   "D",
+   "M"
+  ],
+  "col": [
+   "W",
+   "R",
+   "N"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W",
+   "N"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Tricholoma pardinum": {
+  "cap": [
+   "D",
+   "F",
+   "M"
+  ],
+  "col": [
+   "G"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [
+   "J"
+  ],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Trametes versicolor": {
+  "cap": [],
+  "col": [
+   "N",
+   "G",
+   "X",
+   "W"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Fomitopsis betulina": {
+  "cap": [],
+  "col": [
+   "N",
+   "W"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Daedaleopsis confragosa": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P",
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Cerioporus squamosus": {
+  "cap": [],
+  "col": [
+   "Y",
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Bjerkandera adusta": {
+  "cap": [],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Laetiporus sulphureus": {
+  "cap": [],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Ganoderma adspersum": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Fistulina hepatica": {
+  "cap": [],
+  "col": [
+   "R"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Meripilus giganteus": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W",
+   "S"
+  ]
+ },
+ "Trametes gibbosa": {
+  "cap": [],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "P",
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Heterobasidion annosum": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Fomes fomentarius": {
+  "cap": [],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Polyporus leptocephalus": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Ganoderma applanatum": {
+  "cap": [],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Trichaptum abietinum": {
+  "cap": [],
+  "col": [
+   "G",
+   "X"
+  ],
+  "under": [
+   "P",
+   "S"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Phaeolus schweinitzii": {
+  "cap": [],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W",
+   "S"
+  ]
+ },
+ "Cyanosporus caesius": {
+  "cap": [],
+  "col": [
+   "W",
+   "G",
+   "X"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Inonotus hispidus": {
+  "cap": [],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Amaropostia stiptica": {
+  "cap": [],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Picipes badius": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Mensularia radiata": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Daedalea quercina": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Schizophyllum commune": {
+  "cap": [],
+  "col": [
+   "G",
+   "W"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Plicatura crispa": {
+  "cap": [],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [
+   "G"
+  ],
+  "gills": [
+   "W"
+  ],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Lentinus brumalis": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Grifola frondosa": {
+  "cap": [],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W",
+   "S"
+  ]
+ },
+ "Abortiporus biennis": {
+  "cap": [],
+  "col": [
+   "W",
+   "R",
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S",
+   "W"
+  ]
+ },
+ "Trametes hirsuta": {
+  "cap": [],
+  "col": [
+   "G",
+   "W"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Polyporus tuberaster": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S",
+   "W"
+  ]
+ },
+ "Gloeophyllum sepiarium": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Pseudoinonotus dryadeus": {
+  "cap": [],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W",
+   "S"
+  ]
+ },
+ "Phellinus pomaceus": {
+  "cap": [],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Phellinus igniarius": {
+  "cap": [],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Trametes ochracea": {
+  "cap": [],
+  "col": [
+   "N",
+   "Y",
+   "W"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Xylaria hypoxylon": {
+  "cap": [],
+  "col": [
+   "G",
+   "W"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Stereum hirsutum": {
+  "cap": [],
+  "col": [
+   "Y",
+   "N",
+   "G"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Rhytisma acerinum": {
+  "cap": [],
+  "col": [
+   "G"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Daldinia concentrica": {
+  "cap": [],
+  "col": [
+   "G"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Nectria cinnabarina": {
+  "cap": [],
+  "col": [
+   "R",
+   "O"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Stereum rugosum": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Schizopora paradoxa": {
+  "cap": [],
+  "col": [
+   "W",
+   "Y"
+  ],
+  "under": [
+   "P"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Hypoxylon fragiforme": {
+  "cap": [],
+  "col": [
+   "R",
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Hypoxylon fuscum": {
+  "cap": [],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Jackrogersella multiformis": {
+  "cap": [],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Chondrostereum purpureum": {
+  "cap": [],
+  "col": [
+   "X",
+   "G"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Diatrype stigma": {
+  "cap": [],
+  "col": [
+   "G"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Xylaria polymorpha": {
+  "cap": [],
+  "col": [
+   "G"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Byssomerulius corium": {
+  "cap": [],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Xylodon sambuci": {
+  "cap": [],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "S"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Phlebia radiata": {
+  "cap": [],
+  "col": [
+   "O",
+   "R"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Stereum gausapatum": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Kretzschmaria deusta": {
+  "cap": [],
+  "col": [
+   "G"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Hymenochaete rubiginosa": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Stereum sanguinolentum": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Stereum subtomentosum": {
+  "cap": [],
+  "col": [
+   "Y",
+   "N"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Coniophora puteana": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Thelephora terrestris": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Terana coerulea": {
+  "cap": [],
+  "col": [
+   "X"
+  ],
+  "under": [
+   "V"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Calocera viscosa": {
+  "cap": [],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Clavulinopsis helvola": {
+  "cap": [],
+  "col": [
+   "Y"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Calocera cornea": {
+  "cap": [],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Clavulinopsis corniculata": {
+  "cap": [],
+  "col": [
+   "Y"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Clavulina coralloides": {
+  "cap": [],
+  "col": [
+   "W"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hydnum repandum": {
+  "cap": [],
+  "col": [
+   "O",
+   "N"
+  ],
+  "under": [
+   "S"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Clavulina rugosa": {
+  "cap": [],
+  "col": [
+   "W"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Clavulina cinerea": {
+  "cap": [],
+  "col": [
+   "G"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Clavaria fragilis": {
+  "cap": [],
+  "col": [
+   "W"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Clavulinopsis fusiformis": {
+  "cap": [],
+  "col": [
+   "Y"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Clavulinopsis luteoalba": {
+  "cap": [],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Sparassis crispa": {
+  "cap": [],
+  "col": [
+   "W",
+   "Y"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W",
+   "S"
+  ]
+ },
+ "Hydnellum peckii": {
+  "cap": [],
+  "col": [
+   "W",
+   "R",
+   "N"
+  ],
+  "under": [
+   "S"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Ramaria stricta": {
+  "cap": [],
+  "col": [
+   "N",
+   "O"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Clavaria fumosa": {
+  "cap": [],
+  "col": [
+   "G"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Auriscalpium vulgare": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [
+   "S"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Clavulinopsis laeticolor": {
+  "cap": [],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Hydnum rufescens": {
+  "cap": [],
+  "col": [
+   "O",
+   "N"
+  ],
+  "under": [
+   "S"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Hericium erinaceus": {
+  "cap": [],
+  "col": [
+   "W"
+  ],
+  "under": [
+   "S"
+  ],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Cordyceps militaris": {
+  "cap": [],
+  "col": [
+   "O",
+   "R"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Scleroderma citrinum": {
+  "cap": [],
+  "col": [
+   "Y",
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lycoperdon perlatum": {
+  "cap": [],
+  "col": [
+   "W",
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Apioperdon pyriforme": {
+  "cap": [],
+  "col": [
+   "W",
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Phallus impudicus": {
+  "cap": [],
+  "col": [
+   "W",
+   "G"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S",
+   "W"
+  ]
+ },
+ "Lycoperdon nigrescens": {
+  "cap": [],
+  "col": [
+   "N",
+   "G"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Geastrum triplex": {
+  "cap": [],
+  "col": [
+   "N",
+   "W"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Lycoperdon excipuliforme": {
+  "cap": [],
+  "col": [
+   "W",
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S",
+   "L"
+  ]
+ },
+ "Lycoperdon pratense": {
+  "cap": [],
+  "col": [
+   "W",
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Mutinus caninus": {
+  "cap": [],
+  "col": [
+   "R",
+   "O"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S",
+   "W"
+  ]
+ },
+ "Calvatia gigantea": {
+  "cap": [],
+  "col": [
+   "W"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Bovista plumbea": {
+  "cap": [],
+  "col": [
+   "W",
+   "G"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Scleroderma areolatum": {
+  "cap": [],
+  "col": [
+   "Y",
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Bovista nigrescens": {
+  "cap": [],
+  "col": [
+   "W",
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Bovistella utriformis": {
+  "cap": [],
+  "col": [
+   "W",
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Cyathus striatus": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Lycoperdon lividum": {
+  "cap": [],
+  "col": [
+   "W",
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "L"
+  ]
+ },
+ "Crucibulum laeve": {
+  "cap": [],
+  "col": [
+   "Y",
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Geastrum fimbriatum": {
+  "cap": [],
+  "col": [
+   "N",
+   "W"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Clathrus archeri": {
+  "cap": [],
+  "col": [
+   "R",
+   "W"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S",
+   "W"
+  ]
+ },
+ "Ascocoryne sarcoides": {
+  "cap": [],
+  "col": [
+   "X",
+   "R"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Chlorociboria aeruginascens": {
+  "cap": [],
+  "col": [
+   "X"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Aleuria aurantia": {
+  "cap": [],
+  "col": [
+   "O"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Scutellinia scutellata": {
+  "cap": [],
+  "col": [
+   "R"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W",
+   "S"
+  ]
+ },
+ "Peziza badia": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Morchella esculenta": {
+  "cap": [],
+  "col": [
+   "Y",
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Bisporella citrina": {
+  "cap": [],
+  "col": [
+   "Y"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Bulgaria inquinans": {
+  "cap": [],
+  "col": [
+   "G"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Helvella crispa": {
+  "cap": [],
+  "col": [
+   "W",
+   "Y"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Leotia lubrica": {
+  "cap": [],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "S"
+  ]
+ },
+ "Sarcoscypha austriaca": {
+  "cap": [],
+  "col": [
+   "R"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Auricularia auricula-judae": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Tremella mesenterica": {
+  "cap": [],
+  "col": [
+   "Y"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Dacrymyces stillatus": {
+  "cap": [],
+  "col": [
+   "Y",
+   "O"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Exidia glandulosa": {
+  "cap": [],
+  "col": [
+   "G"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Exidia nucleata": {
+  "cap": [],
+  "col": [
+   "W"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Exidia thuretiana": {
+  "cap": [],
+  "col": [
+   "W"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Auricularia mesenterica": {
+  "cap": [],
+  "col": [
+   "G",
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Phaeotremella foliacea": {
+  "cap": [],
+  "col": [
+   "N"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ },
+ "Exidia recisa": {
+  "cap": [],
+  "col": [
+   "N",
+   "Y"
+  ],
+  "under": [],
+  "gills": [],
+  "attach": [],
+  "ring": "0",
+  "cup": "0",
+  "on": [
+   "W"
+  ]
+ }
+}

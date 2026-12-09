@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'settings.dart';
+
 /// Quiet naturalist palette: warm paper, ink, deep green, one ochre accent.
 class AppColors {
   static const paper = Color(0xFFF6F3EC);
@@ -64,9 +66,26 @@ Color hazardColor(String hazard, Brightness brightness,
   };
 }
 
+/// Set by [buildTheme] when the easy-reading option is on, so [serif] can swap
+/// the headline serif for the plainer face. Theme changes rebuild the screens
+/// that call it.
+bool easyReadFont = false;
+
+const _easyFamily = 'Verdana';
+const _easyFallback = ['Tahoma', 'Trebuchet MS', 'Roboto', 'sans-serif'];
+
 /// Serif for names and headings, like a printed field guide. Falls back to the
-/// device's default serif where Georgia is not installed.
+/// device's default serif where Georgia is not installed. With easy reading on,
+/// it uses a plainer, wider face instead.
 TextStyle serif(TextStyle? base, {FontWeight? weight}) {
+  if (easyReadFont) {
+    return (base ?? const TextStyle()).copyWith(
+      fontFamily: _easyFamily,
+      fontFamilyFallback: _easyFallback,
+      fontWeight: weight ?? FontWeight.w700,
+      letterSpacing: 0.2,
+    );
+  }
   return (base ?? const TextStyle()).copyWith(
     fontFamily: 'Georgia',
     fontFamilyFallback: const ['Times New Roman', 'Noto Serif', 'serif'],
@@ -75,13 +94,15 @@ TextStyle serif(TextStyle? base, {FontWeight? weight}) {
   );
 }
 
-ThemeData buildTheme(Brightness brightness, {bool highContrast = false}) {
+ThemeData buildTheme(Brightness brightness,
+    {bool highContrast = false, Comfort comfort = const Comfort()}) {
+  easyReadFont = comfort.easyRead;
   final isLight = brightness == Brightness.light;
   final seeded = ColorScheme.fromSeed(
     seedColor: AppColors.green,
     brightness: brightness,
   );
-  final ColorScheme scheme;
+  ColorScheme scheme;
   if (isLight && !highContrast) {
     scheme = seeded.copyWith(
       surface: AppColors.paper,
@@ -148,11 +169,97 @@ ThemeData buildTheme(Brightness brightness, {bool highContrast = false}) {
       outlineVariant: const Color(0xFF8D9A91),
     );
   }
-  return ThemeData(
+  // Low glare: warmer, dimmer surfaces. High contrast wins if both are on.
+  if (comfort.lowGlare && !highContrast) {
+    scheme = isLight
+        ? scheme.copyWith(
+            surface: const Color(0xFFE9E1CD),
+            onSurface: const Color(0xFF2A2A22),
+            onSurfaceVariant: const Color(0xFF55574A),
+            primary: const Color(0xFF3A5444),
+            surfaceContainerLowest: const Color(0xFFEFE8D6),
+            surfaceContainerLow: const Color(0xFFE1D9C3),
+            surfaceContainer: const Color(0xFFDBD3BC),
+            surfaceContainerHigh: const Color(0xFFD5CCB5),
+            surfaceContainerHighest: const Color(0xFFCFC6AE),
+            outlineVariant: const Color(0xFFC4BBA2),
+          )
+        : scheme.copyWith(
+            surface: const Color(0xFF0F0F0C),
+            onSurface: const Color(0xFFC9C3B0),
+            onSurfaceVariant: const Color(0xFF9A9584),
+            primary: const Color(0xFF86AC92),
+            surfaceContainerLowest: const Color(0xFF0B0B09),
+            surfaceContainerLow: const Color(0xFF161611),
+            surfaceContainer: const Color(0xFF1B1B15),
+            surfaceContainerHigh: const Color(0xFF21211A),
+            surfaceContainerHighest: const Color(0xFF282820),
+            outlineVariant: const Color(0xFF2E2E25),
+          );
+  }
+
+  final base = ThemeData(
     useMaterial3: true,
     colorScheme: scheme,
     scaffoldBackgroundColor: scheme.surface,
     dividerColor: scheme.outlineVariant,
     extensions: [AppExtras(highContrast: highContrast)],
+  );
+
+  var textTheme = base.textTheme;
+  if (comfort.easyRead) {
+    TextStyle? open(TextStyle? t) => t?.copyWith(
+          fontFamily: _easyFamily,
+          fontFamilyFallback: _easyFallback,
+          letterSpacing: 0.3,
+          wordSpacing: 1.5,
+          height: 1.5,
+        );
+    textTheme = TextTheme(
+      displayLarge: open(textTheme.displayLarge),
+      displayMedium: open(textTheme.displayMedium),
+      displaySmall: open(textTheme.displaySmall),
+      headlineLarge: open(textTheme.headlineLarge),
+      headlineMedium: open(textTheme.headlineMedium),
+      headlineSmall: open(textTheme.headlineSmall),
+      titleLarge: open(textTheme.titleLarge),
+      titleMedium: open(textTheme.titleMedium),
+      titleSmall: open(textTheme.titleSmall),
+      bodyLarge: open(textTheme.bodyLarge),
+      bodyMedium: open(textTheme.bodyMedium),
+      bodySmall: open(textTheme.bodySmall),
+      labelLarge: open(textTheme.labelLarge),
+      labelMedium: open(textTheme.labelMedium),
+      labelSmall: open(textTheme.labelSmall),
+    );
+  }
+
+  if (!comfort.roomy && !comfort.easyRead) return base;
+
+  const roomySize = Size(64, 56);
+  return base.copyWith(
+    textTheme: textTheme,
+    filledButtonTheme: comfort.roomy
+        ? FilledButtonThemeData(
+            style: FilledButton.styleFrom(minimumSize: roomySize))
+        : null,
+    outlinedButtonTheme: comfort.roomy
+        ? OutlinedButtonThemeData(
+            style: OutlinedButton.styleFrom(minimumSize: roomySize))
+        : null,
+    textButtonTheme: comfort.roomy
+        ? TextButtonThemeData(
+            style: TextButton.styleFrom(minimumSize: roomySize))
+        : null,
+    iconButtonTheme: comfort.roomy
+        ? IconButtonThemeData(
+            style: IconButton.styleFrom(minimumSize: const Size(56, 56)))
+        : null,
+    listTileTheme: comfort.roomy
+        ? const ListTileThemeData(minTileHeight: 68)
+        : null,
+    navigationBarTheme: comfort.roomy
+        ? const NavigationBarThemeData(height: 84)
+        : null,
   );
 }

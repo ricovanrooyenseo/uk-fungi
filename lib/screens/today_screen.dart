@@ -9,6 +9,8 @@ import '../providers.dart';
 import '../theme.dart';
 import '../today_picks.dart';
 import '../widgets.dart';
+import 'coming_up_screen.dart';
+import 'compare_screen.dart';
 import 'species_screen.dart';
 
 /// A short, calm page: up to three species in season now.
@@ -44,7 +46,30 @@ class TodayScreen extends ConsumerWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Overline('In season · ${monthFull[now.month - 1]}'),
+              Row(
+                children: [
+                  Expanded(
+                    child: Overline('In season · ${monthFull[now.month - 1]}'),
+                  ),
+                  IconButton.filledTonal(
+                    tooltip: 'Coming up: what is in season next',
+                    icon: const Icon(Icons.event_outlined),
+                    onPressed: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                          builder: (_) => const ComingUpScreen()),
+                    ),
+                  ),
+                  const SizedBox(width: 4),
+                  IconButton.filledTonal(
+                    tooltip: 'Easily confused: look-alikes side by side',
+                    icon: const Icon(Icons.compare_arrows_rounded),
+                    onPressed: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                          builder: (_) => const ConfusablesScreen()),
+                    ),
+                  ),
+                ],
+              ),
               const SizedBox(height: 6),
               Text(
                 picks.isEmpty ? 'Quiet month' : 'Worth looking for',

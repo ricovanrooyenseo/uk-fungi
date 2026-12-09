@@ -7,6 +7,7 @@ import '../motion.dart';
 import '../providers.dart';
 import '../theme.dart';
 import '../widgets.dart';
+import 'identify_screen.dart';
 import 'species_screen.dart';
 
 /// The life list as a picture grid. Found species are in full colour with a
@@ -108,6 +109,55 @@ class _ChecklistScreenState extends ConsumerState<ChecklistScreen> {
                 ),
               ),
               onChanged: (v) => setState(() => _query = v),
+            ),
+          ),
+        ),
+        SliverToBoxAdapter(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
+            child: Material(
+              color: scheme.surfaceContainerLow,
+              borderRadius: BorderRadius.circular(12),
+              child: InkWell(
+                borderRadius: BorderRadius.circular(12),
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                      builder: (_) => const IdentifyScreen()),
+                ),
+                child: Container(
+                  constraints: const BoxConstraints(minHeight: 60),
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(12),
+                    border: Border.all(color: scheme.outlineVariant),
+                  ),
+                  child: Row(
+                    children: [
+                      Icon(Icons.manage_search_rounded,
+                          color: scheme.primary),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text('What could this be?',
+                                style: text.titleSmall),
+                            Text(
+                              'Found something? Narrow it down by place, '
+                              'cap, gills and more',
+                              style: text.bodySmall?.copyWith(
+                                  color: scheme.onSurfaceVariant),
+                            ),
+                          ],
+                        ),
+                      ),
+                      Icon(Icons.chevron_right_rounded,
+                          color: scheme.onSurfaceVariant),
+                    ],
+                  ),
+                ),
+              ),
             ),
           ),
         ),

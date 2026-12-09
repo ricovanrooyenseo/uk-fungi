@@ -3,11 +3,13 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../found_button.dart';
 import '../models.dart';
+import '../pairs.dart';
 import '../motion.dart';
 import '../quick_notes.dart';
 import '../read_more.dart';
 import '../theme.dart';
 import '../widgets.dart';
+import 'compare_screen.dart';
 import 'photo_viewer.dart';
 
 /// Opens a species with a soft fade, while its picture grows from the tile.
@@ -190,7 +192,10 @@ class SpeciesScreen extends ConsumerWidget {
                         children: [
                           SeasonBar(species),
                           Text(
-                            'Dark months are the peak. The dot is this month.',
+                            species.seasonThin
+                                ? 'Dark months are the peak. The dot is this month. '
+                                    'Few records, so treat this as a rough guide.'
+                                : 'Dark months are the peak. The dot is this month.',
                             style: text.bodySmall
                                 ?.copyWith(color: scheme.onSurfaceVariant),
                           ),
@@ -238,6 +243,10 @@ class SpeciesScreen extends ConsumerWidget {
                         ),
                       )),
                     ],
+                  ],
+                  if (pairsFor(species.id).isNotEmpty) ...[
+                    const _Rule(),
+                    step(OftenConfusedSection(species: species)),
                   ],
                   const _Rule(),
                   step(ReadMoreSection(species)),

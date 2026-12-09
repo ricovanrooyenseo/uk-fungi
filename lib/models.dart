@@ -27,6 +27,45 @@ class QuickFact {
   final String value;
 }
 
+/// What a species looks like, as short codes. Draft, from general knowledge.
+/// Empty lists mean "not applicable or unknown", and an unsure ring or cup
+/// ('?') never rules a species out. See tool/data/make_traits.py for the codes.
+class Traits {
+  const Traits({
+    this.cap = const {},
+    this.col = const {},
+    this.under = const {},
+    this.gills = const {},
+    this.attach = const {},
+    this.ring = '?',
+    this.cup = '?',
+    this.on = const {},
+  });
+
+  final Set<String> cap;
+  final Set<String> col;
+  final Set<String> under;
+  final Set<String> gills;
+  final Set<String> attach;
+  final String ring;
+  final String cup;
+  final Set<String> on;
+
+  factory Traits.fromJson(Map<String, dynamic> j) {
+    Set<String> set(String k) => ((j[k] as List?) ?? const []).cast<String>().toSet();
+    return Traits(
+      cap: set('cap'),
+      col: set('col'),
+      under: set('under'),
+      gills: set('gills'),
+      attach: set('attach'),
+      ring: (j['ring'] as String?) ?? '?',
+      cup: (j['cup'] as String?) ?? '?',
+      on: set('on'),
+    );
+  }
+}
+
 class Species {
   const Species({
     required this.id,
@@ -50,6 +89,8 @@ class Species {
     this.spot = const [],
     this.facts = const [],
     this.hook = '',
+    this.seasonThin = false,
+    this.traits,
   });
 
   final String id;
@@ -73,6 +114,12 @@ class Species {
   final List<String> spot; // three short recognition clues (draft)
   final List<QuickFact> facts; // size, grows on, smell (draft)
   final String hook; // one memorable line
+
+  /// True when the season comes from only a few UK records, so it is a rough guide.
+  final bool seasonThin;
+
+  /// Look-and-feel clues for the "What could this be?" helper. Null if unknown.
+  final Traits? traits;
 
   bool get hasDetail => features.isNotEmpty;
 
@@ -105,6 +152,10 @@ class Species {
             .map((f) => QuickFact((f as List)[0] as String, f[1] as String))
             .toList(),
         hook: (j['hook'] as String?) ?? '',
+        seasonThin: (j['seasonThin'] as bool?) ?? false,
+        traits: j['traits'] == null
+            ? null
+            : Traits.fromJson(j['traits'] as Map<String, dynamic>),
         photos: ((j['photos'] as List?) ?? const [])
             .cast<Map<String, dynamic>>()
             .map(PhotoInfo.fromJson)

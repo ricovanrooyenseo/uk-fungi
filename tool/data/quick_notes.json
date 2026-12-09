@@ -1658,5 +1658,4991 @@
    ]
   ],
   "hook": "Scratch it and it bleeds red."
+ },
+ "Mycena galopus": {
+  "spot": [
+   "Small grey-brown bell cap, grooved",
+   "Snap the stem: white milky juice",
+   "Very thin, hair-like stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 1.5 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter in woods"
+   ]
+  ],
+  "hook": "Snap the stem and it oozes white 'milk', which is unusual for a bonnet."
+ },
+ "Gymnopus dryophilus": {
+  "spot": [
+   "Tan to orange-brown cap, paler at the edge",
+   "Crowded, narrow whitish gills",
+   "Smooth, slim stem, in troops"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter, esp. under oak and beech"
+   ]
+  ],
+  "hook": "One of the first toughshanks of the year, from about May."
+ },
+ "Mycena pura": {
+  "spot": [
+   "Lilac to pink-purple cap, grooved",
+   "Pale gills",
+   "Strong smell of radish"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter in woods"
+   ],
+   [
+    "Smell",
+    "Radish"
+   ]
+  ],
+  "hook": "The radish smell is the giveaway, and it is poisonous."
+ },
+ "Ganoderma adspersum": {
+  "spot": [
+   "Big, hard, woody bracket",
+   "Brown top coated in cocoa-like dust",
+   "White pores that bruise brown"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Up to 60 cm across"
+   ],
+   [
+    "Grows on",
+    "Living hardwoods, esp. beech and horse chestnut"
+   ]
+  ],
+  "hook": "It is perennial and woody, and adds a new layer each year."
+ },
+ "Russula adusta": {
+  "spot": [
+   "Pale grey-brown cap, dips in the middle",
+   "Whitish gills that slowly stain brown",
+   "Flesh browns, then greys, when cut"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 6 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in conifer woods"
+   ]
+  ],
+  "hook": "Cut or bruise it and the flesh slowly browns, then greys."
+ },
+ "Lactarius quietus": {
+  "spot": [
+   "Reddish-brown cap with darker rings",
+   "Cut the gills: watery white milk",
+   "Under oak"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 9 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under oak"
+   ]
+  ],
+  "hook": "Found under oak, nearly every time."
+ },
+ "Tubaria furfuracea": {
+  "spot": [
+   "Small cinnamon-brown cap, fades paler",
+   "Scurfy white fibres at the cap edge",
+   "On twigs and woodchip"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Twigs, woodchip and woody litter"
+   ]
+  ],
+  "hook": "A late fungus of twigs and woodchip, found well into winter."
+ },
+ "Schizopora paradoxa": {
+  "spot": [
+   "Flat, crust-like, cream to buff",
+   "Pores split into little teeth with age",
+   "On dead hardwood, often hazel"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Patches up to 30 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood"
+   ]
+  ],
+  "hook": "The pores look like honeycomb that splits into tiny teeth."
+ },
+ "Collybiopsis peronata": {
+  "spot": [
+   "Small tan-brown, leathery cap",
+   "Yellowish gills",
+   "Stem base covered in yellow-brown hairs"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter, esp. beech"
+   ]
+  ],
+  "hook": "The base of the stem looks like a woolly sock."
+ },
+ "Amanita fulva": {
+  "spot": [
+   "Orange-brown cap with grooved edge",
+   "No ring on the stem",
+   "Sac-like cup at the base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under birch and other broadleaf trees"
+   ]
+  ],
+  "hook": "An Amanita with no ring. It still has the sac at the base."
+ },
+ "Bolbitius titubans": {
+  "spot": [
+   "Egg-yolk yellow, sticky cap",
+   "Thin and ribbed, very delicate",
+   "Fades paler, gills turn rusty"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Dung, compost and rich grass"
+   ]
+  ],
+  "hook": "Short-lived: a fresh yellow cap often lasts only a day."
+ },
+ "Paralepista flaccida": {
+  "spot": [
+   "Orange-tan, funnel-shaped cap",
+   "Gills run down the stem",
+   "In troops in leaf litter"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter, often under conifers"
+   ]
+  ],
+  "hook": "The cap dips into a bowl as it ages."
+ },
+ "Russula atropurpurea": {
+  "spot": [
+   "Dark purple-black cap, blackest in the middle",
+   "Cream gills",
+   "White stem that greys with age"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under beech and oak"
+   ]
+  ],
+  "hook": "Purple-black in the middle, paler purple at the edge."
+ },
+ "Gymnopilus penetrans": {
+  "spot": [
+   "Orange-brown, fairly flat cap",
+   "Yellow gills that gain rusty spots",
+   "On conifer wood or needles"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Conifer stumps, logs and needles"
+   ]
+  ],
+  "hook": "The gills start yellow, then speckle with rusty brown."
+ },
+ "Hypoxylon fuscum": {
+  "spot": [
+   "Hard rusty-brown to black balls",
+   "Packed tightly in patches",
+   "On dead hazel"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Balls 2 to 5 mm"
+   ],
+   [
+    "Grows on",
+    "Dead hazel and alder"
+   ]
+  ],
+  "hook": "Mostly found on dead hazel."
+ },
+ "Jackrogersella multiformis": {
+  "spot": [
+   "Hard black cushions with a rough crust",
+   "On dead birch or beech",
+   "Cushions merge into patches"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Patches 1 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Dead birch and beech"
+   ]
+  ],
+  "hook": "It takes many shapes: lumps, cushions and crusts."
+ },
+ "Rickenella fibula": {
+  "spot": [
+   "Tiny, bright orange, grooved cap",
+   "Gills run down a thin orange stem",
+   "Always growing in moss"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 1.5 cm"
+   ],
+   [
+    "Grows on",
+    "Moss on lawns and in woods"
+   ]
+  ],
+  "hook": "Tiny orange bells in the moss, and one of the most colourful small finds."
+ },
+ "Lactarius tabidus": {
+  "spot": [
+   "Orange-brown, slightly wrinkled cap",
+   "Cut the gills: watery white milk",
+   "Under birch"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under birch"
+   ]
+  ],
+  "hook": "A small milkcap that is almost always found under birch."
+ },
+ "Cystoderma amianthinum": {
+  "spot": [
+   "Ochre-yellow, finely granular cap",
+   "Pale, crowded gills",
+   "Granular stem with a ring zone"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Heath, grass, moss and conifer woods"
+   ]
+  ],
+  "hook": "The surface looks as if it has been dusted with flour."
+ },
+ "Lactarius turpis": {
+  "spot": [
+   "Sticky, dark olive-brown cap",
+   "Cut the gills: white milk",
+   "Often under birch"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under birch"
+   ]
+  ],
+  "hook": "Dark, slimy and olive-brown, and it is poisonous."
+ },
+ "Chondrostereum purpureum": {
+  "spot": [
+   "Thin bracket, hairy white-grey on top",
+   "Lilac-purple underside",
+   "On dead or sick hardwood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Hardwoods, esp. plum and cherry"
+   ]
+  ],
+  "hook": "It causes silver leaf disease in plum trees."
+ },
+ "Crepidotus variabilis": {
+  "spot": [
+   "Small white to cream shells on wood",
+   "Gills turn cinnamon",
+   "No stem, or a tiny stub"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 2 cm"
+   ],
+   [
+    "Grows on",
+    "Dead twigs and branches"
+   ]
+  ],
+  "hook": "Tiny white shells on dead twigs, with gills that turn cinnamon."
+ },
+ "Trametes gibbosa": {
+  "spot": [
+   "White to cream, lumpy bracket",
+   "Maze-like pores underneath",
+   "Often green at the base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 5 to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Beech stumps and logs"
+   ]
+  ],
+  "hook": "It often turns green at the base from algae growing on it."
+ },
+ "Heterobasidion annosum": {
+  "spot": [
+   "Flat, hard brown bracket at a tree base",
+   "Cream pores underneath",
+   "On conifer stumps or roots"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 5 to 25 cm"
+   ],
+   [
+    "Grows on",
+    "Conifer stumps and roots"
+   ]
+  ],
+  "hook": "A serious tree disease: it rots conifer roots."
+ },
+ "Inocybe geophylla": {
+  "spot": [
+   "Small, silky-white, cone-shaped cap",
+   "Pale gills turn muddy brown",
+   "Slim white stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf and conifer woods"
+   ]
+  ],
+  "hook": "Many fibrecaps contain muscarine, a poison that affects the nerves."
+ },
+ "Calocera cornea": {
+  "spot": [
+   "Tiny yellow-orange rubbery spikes",
+   "Unbranched, pointed",
+   "On dead hardwood in groups"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Spikes 0.5 to 1.5 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood"
+   ]
+  ],
+  "hook": "A miniature, spiky cousin of the stagshorn."
+ },
+ "Hygrocybe ceracea": {
+  "spot": [
+   "Butter-yellow, waxy cap",
+   "Widely spaced yellow gills",
+   "In old grassland"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Old, unfertilised grassland"
+   ]
+  ],
+  "hook": "The colour of butter, and a waxcap of old grass."
+ },
+ "Hymenopellis radicata": {
+  "spot": [
+   "Long root-like stem going down into the soil",
+   "Slimy, wrinkled brown cap",
+   "White, widely spaced gills"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 10 cm, stem up to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Buried hardwood roots"
+   ]
+  ],
+  "hook": "The stem runs down like a root to the buried wood it grows from."
+ },
+ "Mycena vitilis": {
+  "spot": [
+   "Grey-brown bell on a long thin stem",
+   "Stem snaps cleanly",
+   "In leaf litter"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 2 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter and buried twigs"
+   ]
+  ],
+  "hook": "Bend the stem and it snaps cleanly."
+ },
+ "Diatrype stigma": {
+  "spot": [
+   "Hard black crust on bark",
+   "Tiny bumps, like pepper dots",
+   "On dead branches"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Crusts 5 to 50 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood branches"
+   ]
+  ],
+  "hook": "A black crust that looks like burnt skin on the bark."
+ },
+ "Candolleomyces candolleanus": {
+  "spot": [
+   "Thin, pale cap, yellowish",
+   "Veil scraps on the cap edge",
+   "Gills turn purple-brown"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Soil near broadleaf trees, and grass"
+   ]
+  ],
+  "hook": "Fragile and quick to fall apart, which is what brittlestem means."
+ },
+ "Protostropharia semiglobata": {
+  "spot": [
+   "Round, buttery, sticky yellow cap",
+   "Slimy stem with a ring",
+   "Gills dark grey-black"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Dung and grass"
+   ]
+  ],
+  "hook": "Always found on dung, out in the grass."
+ },
+ "Parasola plicatilis": {
+  "spot": [
+   "Tiny, grey-brown, pleated parasol",
+   "Opens flat like a fan",
+   "Thin, hair-like stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Lawns and short grass"
+   ]
+  ],
+  "hook": "It opens like a tiny paper parasol, then collapses within a day."
+ },
+ "Gymnopus confluens": {
+  "spot": [
+   "Small buff cap with fine hairs",
+   "Very crowded, narrow gills",
+   "Hairy stems, in tufts"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter in woods"
+   ]
+  ],
+  "hook": "It grows in tufts, and the stems are covered in tiny hairs."
+ },
+ "Byssomerulius corium": {
+  "spot": [
+   "Flat, thin crust, pale cream-pink",
+   "Net-like ridges underneath",
+   "Edge peels slightly"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Patches 5 to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood"
+   ]
+  ],
+  "hook": "The surface looks like a fine net."
+ },
+ "Russula nobilis": {
+  "spot": [
+   "Pale rose-pink cap",
+   "White gills",
+   "Always under beech"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under beech"
+   ]
+  ],
+  "hook": "Called a sickener for a reason: it is poisonous."
+ },
+ "Clitocybe fragrans": {
+  "spot": [
+   "Small, pale buff to grey cap",
+   "Gills run down the stem",
+   "Sweet smell of aniseed"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter in woods"
+   ],
+   [
+    "Smell",
+    "Aniseed"
+   ]
+  ],
+  "hook": "It smells of aniseed, but it is poisonous."
+ },
+ "Entoloma conferendum": {
+  "spot": [
+   "Small, grey-brown, silky cap",
+   "Gills turn pink",
+   "Star-shaped spores under a microscope"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Grassland and open woodland"
+   ]
+  ],
+  "hook": "Its spores are shaped like stars, which you need a microscope to see."
+ },
+ "Lactarius blennius": {
+  "spot": [
+   "Slimy, grey-olive cap with darker spots",
+   "Cut the gills: white milk",
+   "Under beech"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 9 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under beech"
+   ]
+  ],
+  "hook": "Slimy, olive-green and nearly always under beech."
+ },
+ "Suillus grevillei": {
+  "spot": [
+   "Bright yellow-orange, sticky cap",
+   "Yellow pores",
+   "Under larch"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under larch"
+   ]
+  ],
+  "hook": "It only grows under larch, which gives it away."
+ },
+ "Rhodocollybia maculata": {
+  "spot": [
+   "White cap that gets rusty spots",
+   "Crowded white gills with rusty marks",
+   "Tough stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter and needles in woods"
+   ]
+  ],
+  "hook": "Rusty spots appear as it ages."
+ },
+ "Mycena inclinata": {
+  "spot": [
+   "Greyish-brown bell with a wavy edge",
+   "Dense clumps on oak stumps",
+   "Slim stem, darker at the base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Dead oak stumps and logs"
+   ]
+  ],
+  "hook": "A bonnet that clusters on oak stumps."
+ },
+ "Hygrocybe punicea": {
+  "spot": [
+   "Large, deep blood-red, waxy cap",
+   "Thick yellow-orange gills",
+   "Stout, fibrous stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Old, unfertilised grassland"
+   ]
+  ],
+  "hook": "One of the biggest waxcaps, and a deep red."
+ },
+ "Clavulinopsis corniculata": {
+  "spot": [
+   "Yellow, with thin curved branches",
+   "Branched like antlers",
+   "In grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "3 to 8 cm tall"
+   ],
+   [
+    "Grows on",
+    "Old grassland"
+   ]
+  ],
+  "hook": "A meadow coral: branched like antlers, not a plain club."
+ },
+ "Mycena filopes": {
+  "spot": [
+   "Small grey-brown bell cap",
+   "Very long, wiry stem",
+   "Smell of iodine"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 1.5 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter in woods"
+   ],
+   [
+    "Smell",
+    "Iodine"
+   ]
+  ],
+  "hook": "The smell of iodine is the clue."
+ },
+ "Lacrymaria lacrymabunda": {
+  "spot": [
+   "Brown, fibrous cap with ragged veil",
+   "Gills turn black and weep drops",
+   "Slender, shaggy stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Disturbed ground and paths"
+   ]
+  ],
+  "hook": "The gills 'weep' tiny drops when young."
+ },
+ "Lactarius subdulcis": {
+  "spot": [
+   "Cinnamon-brown, smooth cap",
+   "Cut the gills: white milk",
+   "Under beech and oak"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 7 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under beech and oak"
+   ]
+  ],
+  "hook": "A small, reddish-brown milkcap of broadleaf woods."
+ },
+ "Xylodon sambuci": {
+  "spot": [
+   "White crust on dead elder",
+   "Flat and patchy",
+   "Looks like whitewash"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Patches 10 to 50 cm"
+   ],
+   [
+    "Grows on",
+    "Dead elder"
+   ]
+  ],
+  "hook": "It looks like whitewash painted on dead elder."
+ },
+ "Psathyrella piluliformis": {
+  "spot": [
+   "Reddish-brown cap, fading as it dries",
+   "Clusters on stumps",
+   "Gills turn dark brown"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Stumps and buried hardwood"
+   ]
+  ],
+  "hook": "The cap fades from reddish-brown as it dries."
+ },
+ "Polyporus leptocephalus": {
+  "spot": [
+   "Funnel-shaped cap on a short stalk",
+   "Thin, smooth, brown cap",
+   "Black foot at the base of the stalk"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood twigs and branches"
+   ]
+  ],
+  "hook": "The black foot gives it away."
+ },
+ "Pholiota squarrosa": {
+  "spot": [
+   "Dry, shaggy golden-brown scales",
+   "Clumps at the base of trees",
+   "Scaly stem with a ring"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Base of trees and stumps"
+   ]
+  ],
+  "hook": "The shaggy scales curl up at the tips."
+ },
+ "Collybiopsis ramealis": {
+  "spot": [
+   "Tiny pale pinkish-buff caps in tufts",
+   "Very thin, dark, wiry stems",
+   "On twigs and branches"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 2 cm"
+   ],
+   [
+    "Grows on",
+    "Dead twigs and branches"
+   ]
+  ],
+  "hook": "Tiny parachutes in tufts on dead twigs."
+ },
+ "Hygrocybe reidii": {
+  "spot": [
+   "Orange-yellow, honey-coloured waxcap",
+   "Waxy, thick gills",
+   "Sweet smell of honey"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Old, unfertilised grassland"
+   ],
+   [
+    "Smell",
+    "Honey"
+   ]
+  ],
+  "hook": "It smells of honey."
+ },
+ "Mycena leptocephala": {
+  "spot": [
+   "Small grey-brown bell cap",
+   "Slender stem",
+   "Smell of bleach"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 2.5 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter, esp. under conifers"
+   ],
+   [
+    "Smell",
+    "Bleach"
+   ]
+  ],
+  "hook": "The smell of bleach is the clue."
+ },
+ "Hygrocybe insipida": {
+  "spot": [
+   "Small orange-yellow, waxy cap",
+   "Pale yellow gills",
+   "Slim stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Lawns and old grassland"
+   ]
+  ],
+  "hook": "A small waxcap of lawns and old grass."
+ },
+ "Hygrocybe quieta": {
+  "spot": [
+   "Orange-buff, shiny, greasy-looking cap",
+   "Pale orange gills",
+   "Stem the same colour"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Old, unfertilised grassland"
+   ]
+  ],
+  "hook": "The cap looks greasy, which is why it is called oily."
+ },
+ "Lycoperdon nigrescens": {
+  "spot": [
+   "Round puffball with dark spines in clusters",
+   "Spines fall off, leaving a net pattern",
+   "Turns brown with age"
+  ],
+  "facts": [
+   [
+    "Size",
+    "2 to 5 cm across"
+   ],
+   [
+    "Grows on",
+    "Heaths, moors and conifer woods"
+   ]
+  ],
+  "hook": "Dark spines in clumps, like a tiny hedgehog."
+ },
+ "Mycena epipterygia": {
+  "spot": [
+   "Small yellow-grey bell cap, sticky",
+   "Yellow, slimy stem",
+   "Stem skin peels like a sleeve"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 2 cm"
+   ],
+   [
+    "Grows on",
+    "Moss, grass and conifer litter"
+   ]
+  ],
+  "hook": "The slimy stem skin peels off like a sleeve."
+ },
+ "Russula fellea": {
+  "spot": [
+   "Pale straw-yellow cap",
+   "Pale buff gills",
+   "Smell of geraniums"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 9 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under beech"
+   ],
+   [
+    "Smell",
+    "Geranium"
+   ]
+  ],
+  "hook": "It smells of geraniums."
+ },
+ "Russula betularum": {
+  "spot": [
+   "Pale pink cap with a whitish middle",
+   "Brittle white gills",
+   "Under birch"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under birch"
+   ]
+  ],
+  "hook": "Delicate and pink, found under birch, and it is poisonous."
+ },
+ "Panaeolus papilionaceus": {
+  "spot": [
+   "Grey-brown bell cap with veil teeth at the rim",
+   "Gills mottled grey and black",
+   "Slim stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Dung and rich grass"
+   ]
+  ],
+  "hook": "The gills look mottled, with dark and pale patches."
+ },
+ "Phlebia radiata": {
+  "spot": [
+   "Orange-pink, wavy crust",
+   "Radiating ridges",
+   "On dead hardwood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Patches 2 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood"
+   ]
+  ],
+  "hook": "The radiating ridges give it a petal-like pattern."
+ },
+ "Crepidotus mollis": {
+  "spot": [
+   "Soft, fan-shaped, pale brown shells",
+   "Top skin peels like jelly",
+   "Gills pale, then brown"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood"
+   ]
+  ],
+  "hook": "The top skin peels off like jelly."
+ },
+ "Trichaptum abietinum": {
+  "spot": [
+   "Thin, tiered brackets, grey and hairy on top",
+   "Violet pores underneath on young ones",
+   "On dead conifer wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 1 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Dead conifer wood"
+   ]
+  ],
+  "hook": "Young pores are bright violet, then fade to brown."
+ },
+ "Stereum gausapatum": {
+  "spot": [
+   "Hard, thin crust on dead oak",
+   "Brown, with a wavy edge",
+   "Scratch it and it bleeds red"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Patches 5 to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Dead oak"
+   ]
+  ],
+  "hook": "Scratch it and it bleeds red, like its cousin on hazel."
+ },
+ "Kretzschmaria deusta": {
+  "spot": [
+   "Grey crust at the base of a tree, white edge",
+   "Turns black and brittle with age",
+   "On beech and maple"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Patches up to 30 cm"
+   ],
+   [
+    "Grows on",
+    "Base of living hardwoods"
+   ]
+  ],
+  "hook": "It rots the base of a tree, and trees can fall without warning."
+ },
+ "Gliophorus laetus": {
+  "spot": [
+   "Slimy, orange-pink to grey-green cap",
+   "Slimy, glossy stem",
+   "Old grass and heath"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Old grassland and heath"
+   ]
+  ],
+  "hook": "Slimy and changeable in colour, a waxcap of old grass."
+ },
+ "Gliophorus irrigatus": {
+  "spot": [
+   "Grey-brown, very slimy cap",
+   "Slimy stem",
+   "In old grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1.5 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Old, unfertilised grassland"
+   ]
+  ],
+  "hook": "Very slimy, like a snail has been over it."
+ },
+ "Hymenochaete rubiginosa": {
+  "spot": [
+   "Tough, leathery, rusty-brown bracket",
+   "Grows in rows",
+   "Mostly on dead oak"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Dead oak"
+   ]
+  ],
+  "hook": "Rusty-brown, as tough as leather, and mostly on oak."
+ },
+ "Phaeolus schweinitzii": {
+  "spot": [
+   "Big, velvety yellow-green to brown rosette",
+   "Greenish-yellow pores that bruise brown",
+   "At the base of conifers"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Up to 40 cm across"
+   ],
+   [
+    "Grows on",
+    "Base of conifers"
+   ]
+  ],
+  "hook": "It has been used to dye wool in yellow-green shades."
+ },
+ "Mycena polygramma": {
+  "spot": [
+   "Grey bell cap, grooved",
+   "Stem lined with fine silvery grooves",
+   "On wood and litter"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Rotting wood and litter"
+   ]
+  ],
+  "hook": "The stem is lined with fine grooves."
+ },
+ "Exidia nucleata": {
+  "spot": [
+   "Translucent white jelly blobs",
+   "Merge into wobbly masses",
+   "On dead hardwood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Masses 2 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood"
+   ]
+  ],
+  "hook": "It looks like frogspawn on dead wood."
+ },
+ "Infundibulicybe geotropa": {
+  "spot": [
+   "Big tan funnel with a central bump",
+   "Gills run down the stem",
+   "In large troops or rings"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 8 to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in woods"
+   ]
+  ],
+  "hook": "It can form huge rings with dozens of funnels."
+ },
+ "Lactarius glyciosmus": {
+  "spot": [
+   "Small grey-lilac cap",
+   "Cut the gills: white milk",
+   "Smell of coconut"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under birch"
+   ],
+   [
+    "Smell",
+    "Coconut"
+   ]
+  ],
+  "hook": "It really does smell of coconut."
+ },
+ "Tricholoma fulvum": {
+  "spot": [
+   "Sticky, chestnut-brown cap",
+   "Yellow gills with rusty spots",
+   "Under birch"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under birch"
+   ]
+  ],
+  "hook": "It is nearly always found with birch."
+ },
+ "Porpolomopsis calyptriformis": {
+  "spot": [
+   "Pale pink, pointed cap",
+   "Cap edge splits",
+   "In old grassland"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 9 cm"
+   ],
+   [
+    "Grows on",
+    "Old, unfertilised grassland"
+   ]
+  ],
+  "hook": "A pink waxcap, and a sign of old grassland."
+ },
+ "Russula fragilis": {
+  "spot": [
+   "Small purple-pink cap, grooved edge",
+   "Brittle white gills",
+   "Under broadleaf trees"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf trees"
+   ]
+  ],
+  "hook": "Fragile by name and by nature."
+ },
+ "Exidia thuretiana": {
+  "spot": [
+   "Pale cream-white jelly lobes",
+   "Brain-like, on dead hardwood",
+   "Hard when dry"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Masses 2 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood, esp. beech"
+   ]
+  ],
+  "hook": "Soft and pale when wet, a tiny crust when dry."
+ },
+ "Lactarius rufus": {
+  "spot": [
+   "Dull red-brown cap with a small central bump",
+   "Cut the gills: white milk",
+   "Under pine, on heathy ground"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine and birch"
+   ]
+  ],
+  "hook": "Plain red-brown with white milk, and it carries a caution label."
+ },
+ "Xerocomus subtomentosus": {
+  "spot": [
+   "Olive-brown cap with a suede feel",
+   "Wide yellow pores",
+   "Pores bruise only faintly blue-green"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf woods"
+   ]
+  ],
+  "hook": "The cap feels like suede."
+ },
+ "Suillus luteus": {
+  "spot": [
+   "Slimy, chocolate-brown cap",
+   "Ring on the stem",
+   "Yellow pores, under pine"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine"
+   ]
+  ],
+  "hook": "Slimy cap, ring on the stem, and always near pine."
+ },
+ "Phloeomana speirea": {
+  "spot": [
+   "Tiny, fragile white-grey bell",
+   "Grooved cap",
+   "In groups on fallen twigs"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 1.5 cm"
+   ],
+   [
+    "Grows on",
+    "Dead twigs and branches"
+   ]
+  ],
+  "hook": "Tiny fragile bells on fallen twigs."
+ },
+ "Gymnopus fusipes": {
+  "spot": [
+   "Clustered at the base of oak",
+   "Tough, twisted, spindle-shaped stems",
+   "Red-brown cap"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Base of oak and other hardwoods"
+   ]
+  ],
+  "hook": "Twisted, spindle-shaped stems in clusters at oak bases."
+ },
+ "Crepidotus cesatii": {
+  "spot": [
+   "Small whitish fan, slightly hairy",
+   "Very short stalk off to one side",
+   "On twigs and branches"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 2.5 cm"
+   ],
+   [
+    "Grows on",
+    "Dead twigs and branches"
+   ]
+  ],
+  "hook": "A small, hairy white fan with a very short stalk."
+ },
+ "Chalciporus piperatus": {
+  "spot": [
+   "Small copper-brown cap",
+   "Cinnamon-coloured pores",
+   "Bright yellow base to the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 7 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under conifers and birch"
+   ]
+  ],
+  "hook": "Copper-coloured pores and a bright yellow stem base."
+ },
+ "Lycoperdon excipuliforme": {
+  "spot": [
+   "Tall, pestle shape",
+   "Rounded head on a thick stem",
+   "Top breaks open with age"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Up to 20 cm tall"
+   ],
+   [
+    "Grows on",
+    "Grassland and woodland edges"
+   ]
+  ],
+  "hook": "Shaped like a pestle: a rounded head on a thick stem."
+ },
+ "Infundibulicybe gibba": {
+  "spot": [
+   "Pale buff funnel",
+   "Gills run down the stem",
+   "In leaf litter"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter in woods"
+   ],
+   [
+    "Smell",
+    "Mild, almond-like"
+   ]
+  ],
+  "hook": "A neat buff funnel in the leaf litter."
+ },
+ "Megacollybia platyphylla": {
+  "spot": [
+   "Grey-brown, streaky cap",
+   "Wide, widely spaced white gills",
+   "White root-like cords at the base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Rotting wood and buried roots"
+   ]
+  ],
+  "hook": "White, root-like cords at the base give it away."
+ },
+ "Mycena tenerrima": {
+  "spot": [
+   "Tiny white cap",
+   "Frosted, powdery look",
+   "On twigs and bark"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 1 cm"
+   ],
+   [
+    "Grows on",
+    "Bark and twigs of hardwoods"
+   ]
+  ],
+  "hook": "A tiny white cap that looks dusted with frost."
+ },
+ "Coprinopsis lagopus": {
+  "spot": [
+   "Fragile, pale grey, hairy cap",
+   "Opens flat, then curls back",
+   "Dissolves into black ink"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Rotting wood and leaf litter"
+   ]
+  ],
+  "hook": "It is fragile and gone within hours."
+ },
+ "Agaricus sylvaticus": {
+  "spot": [
+   "Scaly brown cap",
+   "Flesh turns red when cut",
+   "Ring on stem, pink gills turning dark brown"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 6 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in conifer woods"
+   ]
+  ],
+  "hook": "A close look-alike, the yellow stainer, is poisonous."
+ },
+ "Russula vesca": {
+  "spot": [
+   "Pinkish-brown cap",
+   "The cap skin stops short of the edge",
+   "Brittle white gills"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf woods"
+   ]
+  ],
+  "hook": "The cap skin stops short of the rim, leaving a bare edge."
+ },
+ "Panellus stipticus": {
+  "spot": [
+   "Small tan fan or kidney shape",
+   "Short stalk off to one side",
+   "Tiers on dead wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood"
+   ]
+  ],
+  "hook": "Small, tough tan fans stacked in tiers on dead wood."
+ },
+ "Clavulina cinerea": {
+  "spot": [
+   "Grey to lilac-grey coral",
+   "Branches flattened and blunt at the tips",
+   "On soil"
+  ],
+  "facts": [
+   [
+    "Size",
+    "3 to 8 cm tall"
+   ],
+   [
+    "Grows on",
+    "Soil in woods"
+   ]
+  ],
+  "hook": "A grey coral with blunt, flattened branches."
+ },
+ "Lactarius torminosus": {
+  "spot": [
+   "Pink cap with a shaggy, woolly rim",
+   "Cut the gills: white milk",
+   "Under birch"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under birch"
+   ]
+  ],
+  "hook": "Shaggy-rimmed pink cap under birch, and it is poisonous."
+ },
+ "Suillus bovinus": {
+  "spot": [
+   "Orange-brown, tacky cap",
+   "Large, irregular olive-yellow pores",
+   "No ring, under pine"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine"
+   ]
+  ],
+  "hook": "Big, irregular pores, no ring, and pine nearby."
+ },
+ "Lycoperdon pratense": {
+  "spot": [
+   "Small, pale, flat-topped puffball",
+   "Fine grains on the surface",
+   "In short grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Short grass and lawns"
+   ]
+  ],
+  "hook": "A small pale puffball of short grass."
+ },
+ "Atheniella flavoalba": {
+  "spot": [
+   "Small ivory bell cap",
+   "Pale yellow tint in the middle",
+   "Slim, pale stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 2 cm"
+   ],
+   [
+    "Grows on",
+    "Litter in woods"
+   ]
+  ],
+  "hook": "A delicate ivory bell with a hint of yellow."
+ },
+ "Cyanosporus caesius": {
+  "spot": [
+   "Soft, pale bracket",
+   "Pores bruise blue-grey",
+   "On conifer wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Dead conifer wood"
+   ]
+  ],
+  "hook": "Soft and pale, and it bruises blue-grey."
+ },
+ "Psathyrella corrugis": {
+  "spot": [
+   "Pale brown, brittle cap",
+   "Reddish edge to the cap",
+   "Gills turn dark brown"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Soil, lawns and woodland edges"
+   ]
+  ],
+  "hook": "Brittle and pale, with a reddish edge."
+ },
+ "Gymnopus androsaceus": {
+  "spot": [
+   "Tiny brown parachute cap",
+   "Black, wiry stem",
+   "On fallen pine needles"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 1.5 cm"
+   ],
+   [
+    "Grows on",
+    "Fallen conifer needles"
+   ]
+  ],
+  "hook": "Tiny parachutes on black wires, on pine needles."
+ },
+ "Pluteus salicinus": {
+  "spot": [
+   "Grey-brown cap, often with a blue-green tint",
+   "Blue-green tint at the stem base",
+   "Pink gills"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Dead willow and other hardwood"
+   ]
+  ],
+  "hook": "Look for a blue-green tint at the stem base."
+ },
+ "Amanita excelsa": {
+  "spot": [
+   "Grey-brown cap with grey warts",
+   "Ring on the stem, fine grooves on top",
+   "Bulbous base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 6 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf woods"
+   ]
+  ],
+  "hook": "Easily confused with the poisonous panther cap."
+ },
+ "Leccinum versipelle": {
+  "spot": [
+   "Orange cap",
+   "Black scales on a pale stem",
+   "Under birch"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 8 to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under birch"
+   ]
+  ],
+  "hook": "An orange cap over a black-scaled stem, under birch."
+ },
+ "Inonotus hispidus": {
+  "spot": [
+   "Large, shaggy, rusty-orange bracket",
+   "Fur-like surface",
+   "On living ash and apple"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 10 to 30 cm"
+   ],
+   [
+    "Grows on",
+    "Living and dead ash, apple and other hardwoods"
+   ]
+  ],
+  "hook": "Rusty and shaggy, as if wearing a fur coat."
+ },
+ "Amaropostia stiptica": {
+  "spot": [
+   "Soft white bracket",
+   "Pores fine and white",
+   "Can weep droplets"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 3 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Dead conifer wood"
+   ]
+  ],
+  "hook": "A soft white bracket that can weep droplets."
+ },
+ "Russula sardonia": {
+  "spot": [
+   "Violet-purple cap",
+   "Primrose-yellow gills",
+   "Under pine"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine"
+   ]
+  ],
+  "hook": "Purple cap, yellow gills, and it is poisonous."
+ },
+ "Picipes badius": {
+  "spot": [
+   "Glossy, deep chestnut-brown funnel",
+   "Black stem",
+   "Tiny pores"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood and fallen branches"
+   ]
+  ],
+  "hook": "Glossy chestnut funnel on a black stem."
+ },
+ "Mycena sanguinolenta": {
+  "spot": [
+   "Small pink-brown bell cap",
+   "Gill edges red-brown",
+   "Stem oozes red when damaged"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 1.5 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf and needle litter"
+   ]
+  ],
+  "hook": "The stem oozes red when damaged."
+ },
+ "Inocybe lilacina": {
+  "spot": [
+   "Silky lilac cap",
+   "Small pointed bump in the middle",
+   "Lilac-tinted stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf and conifer woods"
+   ]
+  ],
+  "hook": "Lilac, silky, and poisonous."
+ },
+ "Mycena arcangeliana": {
+  "spot": [
+   "Grey-brown bell cap, often olive-tinted",
+   "Blue-green tint at the stem base",
+   "Smell of iodine"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood and stumps"
+   ],
+   [
+    "Smell",
+    "Iodine"
+   ]
+  ],
+  "hook": "A grey bonnet with a blue-green stem base. Many bonnets look alike."
+ },
+ "Clavulina rugosa": {
+  "spot": [
+   "White to cream club",
+   "Wrinkled, rarely branched",
+   "On soil in woods"
+  ],
+  "facts": [
+   [
+    "Size",
+    "3 to 10 cm tall"
+   ],
+   [
+    "Grows on",
+    "Soil in woods"
+   ]
+  ],
+  "hook": "A pale, wrinkled club that is rarely branched."
+ },
+ "Russula emetica": {
+  "spot": [
+   "Shiny, bright cherry-red cap",
+   "White gills and white stem",
+   "Often in damp moss, under pine"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine, often in moss"
+   ]
+  ],
+  "hook": "A bright red russula that makes people ill, hence the name."
+ },
+ "Cuphophyllus russocoriaceus": {
+  "spot": [
+   "Small white to cream, waxy cap",
+   "Thick, widely spaced gills",
+   "Smell of cedarwood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1.5 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Old, unfertilised grassland"
+   ],
+   [
+    "Smell",
+    "Cedarwood"
+   ]
+  ],
+  "hook": "It smells like freshly sharpened pencils."
+ },
+ "Mensularia radiata": {
+  "spot": [
+   "Small, rusty-brown hoof shape",
+   "Silky, zoned top",
+   "Almost always on alder"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 3 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Dead and dying alder"
+   ]
+  ],
+  "hook": "A tough rusty bracket that is almost always on alder."
+ },
+ "Armillaria gallica": {
+  "spot": [
+   "Honey-coloured cap with small scales",
+   "Ring on the stem",
+   "Stem swells into a bulb at the base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Wood, roots and buried stumps"
+   ]
+  ],
+  "hook": "The stem swells into a bulb at the base."
+ },
+ "Clitocybe odora": {
+  "spot": [
+   "Blue-green cap that fades",
+   "Gills run down the stem",
+   "Smell of aniseed"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter in woods"
+   ],
+   [
+    "Smell",
+    "Aniseed"
+   ]
+  ],
+  "hook": "Aniseed smell, but other pale funnels look similar and some are poisonous."
+ },
+ "Pseudosperma rimosum": {
+  "spot": [
+   "Straw to ochre, conical cap",
+   "Fibres split along the cap",
+   "Pale, fibrous stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf trees"
+   ]
+  ],
+  "hook": "The cap splits along its fibres, and it is poisonous."
+ },
+ "Agaricus arvensis": {
+  "spot": [
+   "Large, white cap that yellows with age",
+   "Double ring like a cogwheel",
+   "Gills pink, then dark brown"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 8 to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Grassland and pasture"
+   ],
+   [
+    "Smell",
+    "Aniseed"
+   ]
+  ],
+  "hook": "Aniseed smell, but the yellow stainer, a poisonous look-alike, is similar."
+ },
+ "Lactarius pyrogalus": {
+  "spot": [
+   "Grey-buff cap with faint rings",
+   "Cream-yellow gills",
+   "Under hazel"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under hazel"
+   ]
+  ],
+  "hook": "A grey-buff milkcap found under hazel."
+ },
+ "Russula claroflava": {
+  "spot": [
+   "Bright lemon-yellow cap",
+   "White gills",
+   "Flesh greys with age"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Damp soil under birch"
+   ]
+  ],
+  "hook": "Bright yellow, and it greys with age."
+ },
+ "Daedalea quercina": {
+  "spot": [
+   "Thick, corky, cork-coloured bracket",
+   "Maze-like pores underneath",
+   "On oak"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 5 to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Dead oak wood"
+   ]
+  ],
+  "hook": "A maze of slots on the underside, almost always on oak."
+ },
+ "Clavulinopsis fusiformis": {
+  "spot": [
+   "Bright yellow spindles",
+   "Grow in tight bunches",
+   "In grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "6 to 15 cm tall"
+   ],
+   [
+    "Grows on",
+    "Old grassland"
+   ]
+  ],
+  "hook": "Bright yellow spindles in tight bunches in the grass."
+ },
+ "Agaricus xanthodermus": {
+  "spot": [
+   "White, often squarish cap",
+   "Stains bright yellow where damaged",
+   "Smell of ink or disinfectant"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 6 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Lawns, gardens and grassland"
+   ],
+   [
+    "Smell",
+    "Ink or disinfectant"
+   ]
+  ],
+  "hook": "Stains bright yellow where damaged, and it is poisonous."
+ },
+ "Calvatia gigantea": {
+  "spot": [
+   "Huge, smooth white ball",
+   "Grows on the ground, no stem",
+   "Turns yellow-brown and dusty"
+  ],
+  "facts": [
+   [
+    "Size",
+    "20 to 60 cm across"
+   ],
+   [
+    "Grows on",
+    "Meadows, hedge bottoms and gardens"
+   ]
+  ],
+  "hook": "As big as a football, and sometimes bigger."
+ },
+ "Volvopluteus gloiocephalus": {
+  "spot": [
+   "Grey-white, sticky cap",
+   "Pink gills",
+   "Sack-like cup at the base, no ring"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Compost, rich soil and mulch"
+   ]
+  ],
+  "hook": "A sack-like cup at the base, a feature shared with deadly amanitas."
+ },
+ "Stereum sanguinolentum": {
+  "spot": [
+   "Thin grey-brown crust on conifer wood",
+   "Wavy edge",
+   "Bleeds red when scratched"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Patches 3 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Dead conifer wood"
+   ]
+  ],
+  "hook": "Scratch it and it bleeds red."
+ },
+ "Lyophyllum decastes": {
+  "spot": [
+   "Dense clumps of grey-brown caps",
+   "White gills",
+   "Often on bare, disturbed ground"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Disturbed soil and tracks"
+   ]
+  ],
+  "hook": "Dense clumps of grey-brown caps, often by paths and tracks."
+ },
+ "Stropharia aeruginosa": {
+  "spot": [
+   "Slimy, blue-green cap",
+   "White flecks on the cap edge",
+   "Ring on the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Woodland litter and grass"
+   ]
+  ],
+  "hook": "Slimy and blue-green, though it fades to yellow."
+ },
+ "Rickenella swartzii": {
+  "spot": [
+   "Tiny orange-brown cap",
+   "Dark centre",
+   "Gills run down the stem, in moss"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 1.5 cm"
+   ],
+   [
+    "Grows on",
+    "Moss in grass and heath"
+   ]
+  ],
+  "hook": "A tiny orange cap with a dark centre, in moss."
+ },
+ "Schizophyllum commune": {
+  "spot": [
+   "Small, white-grey, hairy fan",
+   "Gill-like folds that split lengthways",
+   "On dead wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Fans 1 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood"
+   ]
+  ],
+  "hook": "The gill-like folds split lengthways when they dry."
+ },
+ "Clavulinopsis luteoalba": {
+  "spot": [
+   "Apricot-orange club",
+   "Yellow tip",
+   "Unbranched, in grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "3 to 8 cm tall"
+   ],
+   [
+    "Grows on",
+    "Old grassland"
+   ]
+  ],
+  "hook": "Apricot-coloured, with a yellow tip."
+ },
+ "Baeospora myosura": {
+  "spot": [
+   "Small, tan to brown cap",
+   "Very crowded, narrow gills",
+   "Grows from buried cones"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Buried conifer cones"
+   ]
+  ],
+  "hook": "It grows from buried pine and spruce cones."
+ },
+ "Lactarius vietus": {
+  "spot": [
+   "Grey-lilac to brown, sticky cap",
+   "Cut the gills: white milk",
+   "Milk turns grey as it dries"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 7 cm"
+   ],
+   [
+    "Grows on",
+    "Damp soil under birch"
+   ]
+  ],
+  "hook": "White milk that turns grey as it dries."
+ },
+ "Phaeotremella foliacea": {
+  "spot": [
+   "Brown, frilly, rubbery jelly",
+   "Leafy lobes",
+   "On dead wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Masses 3 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Dead wood, on crust fungi"
+   ]
+  ],
+  "hook": "A frilly, rubbery brown jelly on dead wood."
+ },
+ "Amanita vaginata": {
+  "spot": [
+   "Grey cap with grooved edge",
+   "No ring",
+   "Sack-like cup at the base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf woods"
+   ]
+  ],
+  "hook": "No ring, but a sack at the base. Deadly amanitas look similar."
+ },
+ "Tricholoma sulphureum": {
+  "spot": [
+   "Sulphur-yellow cap and gills",
+   "Yellow flesh",
+   "Smell of coal gas"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf and conifer trees"
+   ],
+   [
+    "Smell",
+    "Coal gas"
+   ]
+  ],
+  "hook": "Sulphur-yellow all over with a smell of coal gas, and it is poisonous."
+ },
+ "Lactarius deliciosus": {
+  "spot": [
+   "Orange cap with rings",
+   "Carrot-orange milk",
+   "Gills turn green where bruised"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine"
+   ]
+  ],
+  "hook": "Orange milk, and green stains where bruised."
+ },
+ "Mycena acicula": {
+  "spot": [
+   "Tiny orange cap",
+   "Thin yellow stem",
+   "On fallen twigs and litter"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.3 to 1 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter and twigs"
+   ]
+  ],
+  "hook": "A tiny orange cap on a thin yellow stem."
+ },
+ "Laccaria proxima": {
+  "spot": [
+   "Orange-brown, scaly cap",
+   "Fibrous, scurfy, tall stem",
+   "Pinkish-orange gills"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Damp soil under conifers and heath"
+   ]
+  ],
+  "hook": "Orange-brown with a tall, scurfy, fibrous stem."
+ },
+ "Tricholoma terreum": {
+  "spot": [
+   "Grey, fine-scaly, conical cap",
+   "White to grey gills",
+   "Under pine"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine"
+   ]
+  ],
+  "hook": "A plain grey knight, but the poisonous tiger tricholoma looks similar."
+ },
+ "Mycena aetites": {
+  "spot": [
+   "Pale grey-brown bell cap",
+   "Thin, pale stem",
+   "In short grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 2 cm"
+   ],
+   [
+    "Grows on",
+    "Short grass"
+   ]
+  ],
+  "hook": "A drab grey bonnet of short grass."
+ },
+ "Craterellus tubaeformis": {
+  "spot": [
+   "Yellow-brown funnel",
+   "Hollow yellow stem",
+   "Blunt ridges, not true gills"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Moss and litter in woods"
+   ]
+  ],
+  "hook": "Blunt wrinkled ridges under the cap instead of gills."
+ },
+ "Hebeloma mesophaeum": {
+  "spot": [
+   "Brown cap with a darker centre",
+   "Cobwebby veil on young ones",
+   "Smell of radish"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under conifers"
+   ],
+   [
+    "Smell",
+    "Radish"
+   ]
+  ],
+  "hook": "Brown, with a radish smell, and it is poisonous."
+ },
+ "Plicatura crispa": {
+  "spot": [
+   "Tiny cream-tan fans",
+   "Crimped, narrow gill folds",
+   "In rows on dead branches"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Fans 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood branches"
+   ]
+  ],
+  "hook": "Tiny crimped fans in rows on dead branches."
+ },
+ "Lentinus brumalis": {
+  "spot": [
+   "Small brown funnel",
+   "Pale pores underneath",
+   "Thin, central stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Fallen branches and dead wood"
+   ]
+  ],
+  "hook": "A small brown polypore of winter and early spring."
+ },
+ "Lactarius camphoratus": {
+  "spot": [
+   "Small, dark red-brown cap",
+   "Cut the gills: white milk",
+   "Smell of curry when dried"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine"
+   ],
+   [
+    "Smell",
+    "Curry"
+   ]
+  ],
+  "hook": "It smells of curry, especially as it dries."
+ },
+ "Bovista plumbea": {
+  "spot": [
+   "Small, round, white skin that peels",
+   "Lead-grey ball beneath",
+   "Small hole at the top"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Ball 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Short grass and dunes"
+   ]
+  ],
+  "hook": "A lead-grey ball with a small hole at the top."
+ },
+ "Hygrocybe glutinipes": {
+  "spot": [
+   "Small orange-red to yellow cap",
+   "Very slimy cap",
+   "Slimy, glossy stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Old grassland"
+   ]
+  ],
+  "hook": "Slimy on the cap and stem, a tiny waxcap of old grass."
+ },
+ "Scleroderma areolatum": {
+  "spot": [
+   "Round, yellow-brown ball",
+   "Scaly like a leopard",
+   "Firm, dark purple-black inside"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Ball 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in woods and gardens"
+   ]
+  ],
+  "hook": "A scaly ball that is dark and firm inside, and it is poisonous."
+ },
+ "Sparassis crispa": {
+  "spot": [
+   "Big, cream, curly lobes",
+   "Looks like a cauliflower or sponge",
+   "Base of conifers"
+  ],
+  "facts": [
+   [
+    "Size",
+    "20 to 40 cm across"
+   ],
+   [
+    "Grows on",
+    "Base of conifers"
+   ]
+  ],
+  "hook": "It looks like a big cream sponge at the base of a pine."
+ },
+ "Lactarius pubescens": {
+  "spot": [
+   "Pale pinkish-white cap",
+   "Shaggy rim",
+   "Cut the gills: white milk"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under birch"
+   ]
+  ],
+  "hook": "A pale, shaggy-rimmed milkcap under birch, treated as poisonous."
+ },
+ "Grifola frondosa": {
+  "spot": [
+   "Big clump of overlapping grey-brown fans",
+   "White pores underneath",
+   "At the base of oak"
+  ],
+  "facts": [
+   [
+    "Size",
+    "20 to 60 cm across"
+   ],
+   [
+    "Grows on",
+    "Base of oak and other hardwoods"
+   ]
+  ],
+  "hook": "A big clump of overlapping grey-brown fans at the base of oak."
+ },
+ "Clitocybe vibecina": {
+  "spot": [
+   "Small grey-brown funnel",
+   "Dries paler",
+   "Smell of meal"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Conifer litter"
+   ],
+   [
+    "Smell",
+    "Meal"
+   ]
+  ],
+  "hook": "It smells of meal. Several small funnels look alike and some are poisonous."
+ },
+ "Lactarius deterrimus": {
+  "spot": [
+   "Orange cap with rings",
+   "Orange milk turns wine-red",
+   "Under spruce"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under spruce"
+   ]
+  ],
+  "hook": "Orange milk that turns wine-red, found under spruce."
+ },
+ "Stereum subtomentosum": {
+  "spot": [
+   "Tiers of velvety yellow-orange fans",
+   "Zoned top",
+   "Stains deeper yellow when scratched"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Fans 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood"
+   ]
+  ],
+  "hook": "Velvety, yellow-orange tiers that deepen in colour when scratched."
+ },
+ "Pholiota gummosa": {
+  "spot": [
+   "Sticky yellow-green cap",
+   "Pale scales on the cap",
+   "Green tint at the stem base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Buried wood and wood chips"
+   ]
+  ],
+  "hook": "Look for green tints on the cap and the stem base."
+ },
+ "Russula xerampelina": {
+  "spot": [
+   "Wine-red to olive-brown cap",
+   "Cream gills that brown with age",
+   "Smell of shrimp as it ages"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under conifers"
+   ],
+   [
+    "Smell",
+    "Shrimp"
+   ]
+  ],
+  "hook": "It smells of shrimp as it ages."
+ },
+ "Coniophora puteana": {
+  "spot": [
+   "Flat olive-brown crust",
+   "Warty surface",
+   "Pale edge"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Patches 10 to 50 cm"
+   ],
+   [
+    "Grows on",
+    "Damp, rotting wood, inside and out"
+   ]
+  ],
+  "hook": "A flat olive-brown crust on damp wood, even in buildings."
+ },
+ "Hydnellum peckii": {
+  "spot": [
+   "White velvety cap",
+   "Blood-red droplets when young",
+   "Spines, not gills, underneath"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under conifers"
+   ]
+  ],
+  "hook": "Young ones ooze blood-red droplets."
+ },
+ "Thelephora terrestris": {
+  "spot": [
+   "Brown, layered fan-shaped tufts",
+   "Fibrous and tough",
+   "On sandy, acid ground"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Tufts 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Sandy soil under conifers"
+   ]
+  ],
+  "hook": "Layered brown fans that look like dried leaves on the ground."
+ },
+ "Hygrocybe miniata": {
+  "spot": [
+   "Small scarlet cap",
+   "Scaly, dry cap",
+   "Orange stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Damp, old grassland"
+   ]
+  ],
+  "hook": "A tiny scarlet waxcap of damp, old grass."
+ },
+ "Entoloma sericellum": {
+  "spot": [
+   "Small cream convex cap",
+   "Gills turn pink with age",
+   "Slender stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Old grassland"
+   ]
+  ],
+  "hook": "A little cream mushroom whose gills turn pink with age."
+ },
+ "Pleurotus cornucopiae": {
+  "spot": [
+   "Cream-tan funnels in clusters",
+   "Gills run down the stem",
+   "Stems fused at the base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood, esp. elm"
+   ]
+  ],
+  "hook": "Clusters of cream-tan funnels, fused at the base."
+ },
+ "Lactifluus vellereus": {
+  "spot": [
+   "White, felty funnel",
+   "Thick, widely spaced gills",
+   "Cut the gills: white milk"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 10 to 25 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf trees"
+   ]
+  ],
+  "hook": "Thick, white and felty, like suede, and it has a caution label."
+ },
+ "Xerocomellus pruinatus": {
+  "spot": [
+   "Matt, dark chestnut cap",
+   "Yellow pores",
+   "Yellow stem with a reddish tint"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf woods"
+   ]
+  ],
+  "hook": "A matt, dark chestnut cap above yellow pores."
+ },
+ "Cortinarius hemitrichus": {
+  "spot": [
+   "Dark brown cap with white frosting",
+   "Rust-brown gills",
+   "Cobweb veil on young ones"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf and conifer woods"
+   ]
+  ],
+  "hook": "Webcaps are hard to tell apart and some are deadly."
+ },
+ "Rhodotus palmatus": {
+  "spot": [
+   "Wrinkled, peach-pink cap",
+   "Veined, net-like surface",
+   "On dead elm"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Dead elm and other hardwood"
+   ]
+  ],
+  "hook": "A wrinkled, veined, peach-coloured cap, usually on elm."
+ },
+ "Suillus variegatus": {
+  "spot": [
+   "Felty, sandy-yellow cap",
+   "Olive-brown pores",
+   "Under pine"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine"
+   ]
+  ],
+  "hook": "A felty, sandy cap over olive-brown pores, under pine."
+ },
+ "Sarcomyxa serotina": {
+  "spot": [
+   "Olive-green, velvety fan",
+   "Yellow-orange gills",
+   "On dead wood, late in the year"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood"
+   ]
+  ],
+  "hook": "Olive-green, velvety fans of late autumn and winter."
+ },
+ "Pseudoclitocybe cyathiformis": {
+  "spot": [
+   "Dark grey-brown goblet",
+   "Gills run down the stem",
+   "Late autumn and winter"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil and litter in woods"
+   ]
+  ],
+  "hook": "A tall, dark, goblet-shaped funnel of late autumn."
+ },
+ "Rugosomyces carneus": {
+  "spot": [
+   "Pale pink dome",
+   "Pink-tinted stem",
+   "In grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Grassland"
+   ]
+  ],
+  "hook": "A pale pink dome in grass, often late in the year."
+ },
+ "Agaricus sylvicola": {
+  "spot": [
+   "White, slender cap that yellows",
+   "Ring on the stem",
+   "Smell of aniseed"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 6 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in woods"
+   ],
+   [
+    "Smell",
+    "Aniseed"
+   ]
+  ],
+  "hook": "Aniseed smell, but it can be mistaken for the poisonous yellow stainer."
+ },
+ "Cortinarius anomalus": {
+  "spot": [
+   "Brown cap, often with lilac tints",
+   "Lilac cobweb veil on young ones",
+   "Rust-brown gills"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 7 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf and conifer woods"
+   ]
+  ],
+  "hook": "Variable in colour. Webcaps are hard to tell apart and some are deadly."
+ },
+ "Stropharia caerulea": {
+  "spot": [
+   "Slimy, blue-green cap",
+   "Fades to yellow with age",
+   "Ring on the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Grass, litter and gardens"
+   ]
+  ],
+  "hook": "Blue-green and slimy, fading to yellow, much like the verdigris agaric."
+ },
+ "Entoloma sericeum": {
+  "spot": [
+   "Dark brown, silky cap",
+   "Gills turn pink with age",
+   "Smell of meal"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Old grassland"
+   ],
+   [
+    "Smell",
+    "Meal"
+   ]
+  ],
+  "hook": "A silky brown cap with a mealy smell, found in grass."
+ },
+ "Tricholoma ustale": {
+  "spot": [
+   "Sticky, chestnut cap",
+   "Looks scorched",
+   "Cream gills spotted brown"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under beech and other trees"
+   ]
+  ],
+  "hook": "Sticky, chestnut and burnt-looking, and it is poisonous."
+ },
+ "Russula delica": {
+  "spot": [
+   "Big white funnel",
+   "Crowded white gills",
+   "Green tint near the top of the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 8 to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf woods"
+   ]
+  ],
+  "hook": "A big white funnel with a faint green tint near the stem."
+ },
+ "Macrolepiota mastoidea": {
+  "spot": [
+   "Pale cream cap with small scales",
+   "Pointed bump on the cap",
+   "Ring slides along the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 6 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Grassland and woodland edges"
+   ]
+  ],
+  "hook": "A slender parasol. Some small dapperling look-alikes are deadly."
+ },
+ "Abortiporus biennis": {
+  "spot": [
+   "Pink-brown rosette bracket",
+   "Soft, spongy flesh",
+   "Stains reddish-brown when touched"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Rosettes 5 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Stumps and buried hardwood"
+   ]
+  ],
+  "hook": "A pink-brown rosette that stains reddish-brown when touched."
+ },
+ "Agrocybe praecox": {
+  "spot": [
+   "Smooth, pale tan cap",
+   "Ring on the stem",
+   "Appears in spring"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Grass, hedge bottoms and wood chips"
+   ]
+  ],
+  "hook": "A spring mushroom with a smooth tan cap and a ring."
+ },
+ "Ramaria stricta": {
+  "spot": [
+   "Dense, upright tan branches",
+   "Pointed tips",
+   "On dead wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "5 to 10 cm tall"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood"
+   ]
+  ],
+  "hook": "Dense upright branches on dead wood. It can upset the stomach."
+ },
+ "Psathyrella spadiceogrisea": {
+  "spot": [
+   "Grey-brown cap that dries paler",
+   "Fragile, thin stem",
+   "Appears in spring"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Soil and litter in woods"
+   ]
+  ],
+  "hook": "A fragile grey-brown mushroom that appears in spring."
+ },
+ "Trametes hirsuta": {
+  "spot": [
+   "Grey, hairy, zoned fans",
+   "Pale pore surface underneath",
+   "On dead hardwood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Fans 3 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood"
+   ]
+  ],
+  "hook": "Hairy, grey, zoned fans with a pale underside."
+ },
+ "Polyporus tuberaster": {
+  "spot": [
+   "Tan cap with dark fibre-like scales",
+   "Big, angular pores",
+   "Central stalk"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Dead or buried hardwood"
+   ]
+  ],
+  "hook": "It can grow from a buried, stone-like lump."
+ },
+ "Gloeophyllum sepiarium": {
+  "spot": [
+   "Rusty-brown, hairy bracket",
+   "Gill-like slots underneath",
+   "Orange-yellow edge"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Dead conifer wood and old fences"
+   ]
+  ],
+  "hook": "Rusty brackets with gill-like slots, often on conifer fence posts."
+ },
+ "Russula foetens": {
+  "spot": [
+   "Ochre-brown, sticky cap",
+   "Grooved cap edge",
+   "Rancid, oily smell"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf and conifer woods"
+   ],
+   [
+    "Smell",
+    "Rancid oil"
+   ]
+  ],
+  "hook": "It smells unpleasant and oily, and it has a caution label."
+ },
+ "Panaeolus semiovatus": {
+  "spot": [
+   "Egg-shaped, pale cap",
+   "Ring on the stem",
+   "Black, mottled gills"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Dung and manured grass"
+   ]
+  ],
+  "hook": "An egg-shaped cap on dung, with a ring and black gills."
+ },
+ "Hypholoma lateritium": {
+  "spot": [
+   "Brick-red centre, paler rim",
+   "Dense clumps on stumps",
+   "Gills turn purple-brown"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Stumps and dead hardwood"
+   ]
+  ],
+  "hook": "Brick-red caps in clusters. Easily confused with poisonous sulphur tuft."
+ },
+ "Echinoderma asperum": {
+  "spot": [
+   "Pointed, dark scales on a pale cap",
+   "Ring on the stem",
+   "Scaly stem below the ring"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf woods"
+   ]
+  ],
+  "hook": "Pointed dark scales on a pale cap. Some dapperling relatives are poisonous."
+ },
+ "Peziza badia": {
+  "spot": [
+   "Chestnut-brown cup",
+   "Wavy rim",
+   "On bare soil or paths"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cup 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Bare clay soil and tracks"
+   ]
+  ],
+  "hook": "A chestnut-brown cup on bare soil and paths."
+ },
+ "Marasmius epiphyllus": {
+  "spot": [
+   "Tiny white parachute",
+   "Thin, dark, wiry stem",
+   "On dead leaves and twigs"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 1 cm"
+   ],
+   [
+    "Grows on",
+    "Fallen leaves and twigs, esp. ash"
+   ]
+  ],
+  "hook": "A tiny white parachute on dead leaves and twigs."
+ },
+ "Clavaria fumosa": {
+  "spot": [
+   "Pale smoky-grey spindles",
+   "In tufts",
+   "In grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "4 to 12 cm tall"
+   ],
+   [
+    "Grows on",
+    "Old grassland"
+   ]
+  ],
+  "hook": "Pale smoky-grey spindles in tufts, in grass."
+ },
+ "Agaricus augustus": {
+  "spot": [
+   "Big, scaly brown cap",
+   "Skirt-like ring with scales",
+   "Smell of almond"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 10 to 25 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in woods, parks and gardens"
+   ],
+   [
+    "Smell",
+    "Almond"
+   ]
+  ],
+  "hook": "Large and scaly with an almond smell. Some Agaricus species are poisonous."
+ },
+ "Chroogomphus rutilus": {
+  "spot": [
+   "Slimy, copper-brown cap",
+   "Grey-violet gills run down the stem",
+   "Stem tapers to a point"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine"
+   ]
+  ],
+  "hook": "A slimy copper cap with a tapered stem, under pine."
+ },
+ "Pseudoinonotus dryadeus": {
+  "spot": [
+   "Big, pale-to-brown cushion",
+   "Weeps amber droplets",
+   "At the base of oak"
+  ],
+  "facts": [
+   [
+    "Size",
+    "10 to 30 cm across"
+   ],
+   [
+    "Grows on",
+    "Base of oak"
+   ]
+  ],
+  "hook": "It weeps amber droplets when fresh."
+ },
+ "Mycena pelianthina": {
+  "spot": [
+   "Grey-lilac cap",
+   "Dark edges on the gills",
+   "Smell of radish"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter, esp. under beech"
+   ],
+   [
+    "Smell",
+    "Radish"
+   ]
+  ],
+  "hook": "Dark edges to the gills, and a radish smell."
+ },
+ "Inocybe asterospora": {
+  "spot": [
+   "Brown, fibrous cap",
+   "Sharp central bump",
+   "Cap edge cracks with age"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf trees"
+   ]
+  ],
+  "hook": "A brown, fibrous cap with a sharp bump, and it is poisonous."
+ },
+ "Lepista personata": {
+  "spot": [
+   "Buff cap, lilac-blue stem",
+   "Pale lilac gills",
+   "In grass, often in rings"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 6 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Grassland and pasture"
+   ]
+  ],
+  "hook": "A lilac stem, but deadly webcaps can look similar."
+ },
+ "Bovista nigrescens": {
+  "spot": [
+   "Round ball, white then brown-black",
+   "Outer skin flakes off",
+   "Hole opens at the top"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Ball 3 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Grassland"
+   ]
+  ],
+  "hook": "A round ball that darkens to brown-black with age."
+ },
+ "Suillellus luridus": {
+  "spot": [
+   "Olive-brown cap",
+   "Red-orange pores that stain blue",
+   "Red net pattern on the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 6 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf trees"
+   ]
+  ],
+  "hook": "Red pores that stain blue, and a red net on the stem."
+ },
+ "Armillaria ostoyae": {
+  "spot": [
+   "Dark brown cap with dense scales",
+   "Thick ring with a yellow edge",
+   "Clusters on wood and roots"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Conifer and broadleaf wood and roots"
+   ]
+  ],
+  "hook": "A dark honey fungus with dense scales and a thick, yellow-edged ring."
+ },
+ "Tricholoma scalpturatum": {
+  "spot": [
+   "Grey-brown, silky, scaly cap",
+   "Yellows with age",
+   "Smell of meal"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf and conifer trees"
+   ],
+   [
+    "Smell",
+    "Meal"
+   ]
+  ],
+  "hook": "Grey-brown and silky, yellowing as it ages, with a mealy smell."
+ },
+ "Conocybe tenera": {
+  "spot": [
+   "Rusty-ochre cone cap",
+   "Very slim stem",
+   "In grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Grass and gardens"
+   ]
+  ],
+  "hook": "Small brown cones in grass. A deadly look-alike is the fool's conecap."
+ },
+ "Russula caerulea": {
+  "spot": [
+   "Purple-brown cap",
+   "Pointed hump in the middle",
+   "Under pine"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine"
+   ]
+  ],
+  "hook": "A purple-brown cap with a pointed hump, under pine."
+ },
+ "Hygrophorus hypothejus": {
+  "spot": [
+   "Slimy, olive-brown cap",
+   "Yellow-orange gills",
+   "Appears after the first frosts"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 7 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine"
+   ]
+  ],
+  "hook": "Slimy olive cap with orange gills, appearing late in the year."
+ },
+ "Tapinella atrotomentosa": {
+  "spot": [
+   "Big, brown, rolled-rim cap",
+   "Thick, dark, velvety stem",
+   "On conifer stumps"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 8 to 25 cm"
+   ],
+   [
+    "Grows on",
+    "Conifer stumps and buried wood"
+   ]
+  ],
+  "hook": "A thick, dark, velvety stem on a conifer stump. Reported as mildly toxic."
+ },
+ "Bovistella utriformis": {
+  "spot": [
+   "Big, rounded puffball",
+   "Cracks into a mosaic of plates",
+   "Short, stalk-like base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Ball 10 to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Grassland and pasture"
+   ]
+  ],
+  "hook": "It cracks into a mosaic of plates as it ages."
+ },
+ "Tubaria conspersa": {
+  "spot": [
+   "Small, rust-brown cap",
+   "Scattered white fibres on the cap",
+   "Often on twigs and wood chips"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Twigs, wood chips and hedge bottoms"
+   ]
+  ],
+  "hook": "Small rust-brown caps flecked with white fibres."
+ },
+ "Gymnopus erythropus": {
+  "spot": [
+   "Brown, rubbery cap",
+   "Tough, red-brown stem",
+   "Often in clusters on wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood and litter"
+   ]
+  ],
+  "hook": "A red-brown stem and a tough, rubbery texture."
+ },
+ "Auriscalpium vulgare": {
+  "spot": [
+   "Small, hairy, kidney-shaped cap",
+   "Spines underneath",
+   "Long, hairy stem from a buried cone"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 2 cm"
+   ],
+   [
+    "Grows on",
+    "Buried pine cones"
+   ]
+  ],
+  "hook": "It grows from buried pine cones, with spines under a small hairy cap."
+ },
+ "Xerocomellus porosporus": {
+  "spot": [
+   "Dull brown, velvety cap",
+   "Cap cracks to show yellow flesh",
+   "Yellow pores"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf trees"
+   ]
+  ],
+  "hook": "A dull brown cap that cracks to show yellow flesh."
+ },
+ "Phellinus pomaceus": {
+  "spot": [
+   "Hard grey-brown to black cushion",
+   "Rusty pores underneath",
+   "On plum and cherry"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cushions 5 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Living and dead plum and cherry"
+   ]
+  ],
+  "hook": "A hard cushion on plum and cherry trees."
+ },
+ "Pleurotus dryinus": {
+  "spot": [
+   "Pale, scaly cap",
+   "Veil fragments on the cap edge",
+   "Gills run down the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 12 cm"
+   ],
+   [
+    "Grows on",
+    "Trunks of broadleaf trees"
+   ]
+  ],
+  "hook": "A pale oyster mushroom with veil fragments on the cap edge."
+ },
+ "Terana coerulea": {
+  "spot": [
+   "Deep blue, velvety crust",
+   "Flat on dead wood",
+   "Most seen in winter"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Patches 5 to 30 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood and bark"
+   ]
+  ],
+  "hook": "An intense blue, velvety crust on dead wood."
+ },
+ "Russula nitida": {
+  "spot": [
+   "Purple-red cap with olive tints",
+   "White to cream gills",
+   "Damp birch woods"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Damp soil under birch"
+   ]
+  ],
+  "hook": "A purple cap with olive tints, found in damp birch woods."
+ },
+ "Cyathus striatus": {
+  "spot": [
+   "Tiny shaggy brown cup",
+   "Fluted walls inside",
+   "Egg-like discs in the cup"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cup 1 to 1.5 cm"
+   ],
+   [
+    "Grows on",
+    "Twigs and woody litter"
+   ]
+  ],
+  "hook": "A tiny shaggy cup with fluted walls and egg-like discs inside."
+ },
+ "Hygrocybe acutoconica": {
+  "spot": [
+   "Yellow, pointed cone cap",
+   "Waxy and slippery",
+   "Keeps its cone shape"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 7 cm"
+   ],
+   [
+    "Grows on",
+    "Old grassland"
+   ]
+  ],
+  "hook": "Yellow cone caps that stay pointed as they age."
+ },
+ "Exidia recisa": {
+  "spot": [
+   "Amber-brown jelly lobes",
+   "Ear-shaped",
+   "On willow twigs"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Lobes 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Dead willow twigs"
+   ]
+  ],
+  "hook": "Amber-brown jelly lobes on willow twigs."
+ },
+ "Leratiomyces ceres": {
+  "spot": [
+   "Bright orange-red cap",
+   "Yellow-edged white patches",
+   "On bark mulch"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Bark chippings and mulch"
+   ]
+  ],
+  "hook": "A bright orange-red cap, common on bark chippings."
+ },
+ "Macrocystidia cucumis": {
+  "spot": [
+   "Small, red-brown cap",
+   "Dark velvety stem",
+   "Smell of cucumber or fish"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Litter, gardens and grass"
+   ],
+   [
+    "Smell",
+    "Cucumber or fish"
+   ]
+  ],
+  "hook": "It smells of cucumber and fish."
+ },
+ "Lactarius chrysorrheus": {
+  "spot": [
+   "Pinkish-orange, zoned cap",
+   "White milk turns yellow in minutes",
+   "Under oak"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under oak"
+   ]
+  ],
+  "hook": "White milk that turns yellow within minutes, and it is poisonous."
+ },
+ "Lactarius aurantiacus": {
+  "spot": [
+   "Bright orange, smooth cap",
+   "Orange gills",
+   "Cut the gills: white milk"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf and conifer trees"
+   ]
+  ],
+  "hook": "A small, bright orange milkcap."
+ },
+ "Hygrocybe intermedia": {
+  "spot": [
+   "Orange-red, fibrous cap",
+   "Long, fibrous stem",
+   "In grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 7 cm"
+   ],
+   [
+    "Grows on",
+    "Old grassland"
+   ]
+  ],
+  "hook": "A fibrous orange-red waxcap with a long stem."
+ },
+ "Mycena crocata": {
+  "spot": [
+   "Grey-brown bell cap",
+   "Stem leaks orange juice when damaged",
+   "On beech litter"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Dead beech wood and litter"
+   ]
+  ],
+  "hook": "The stem leaks saffron-orange juice when it is damaged."
+ },
+ "Russula rosea": {
+  "spot": [
+   "Rosy-red cap",
+   "Hard flesh",
+   "White to cream gills"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in woods"
+   ]
+  ],
+  "hook": "A hard, rosy-pink russula. Many pink russulas look alike."
+ },
+ "Suillus granulatus": {
+  "spot": [
+   "Slimy, tawny cap",
+   "Pores weep milky droplets when young",
+   "No ring"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine"
+   ]
+  ],
+  "hook": "Young pores weep milky droplets."
+ },
+ "Agrocybe pediades": {
+  "spot": [
+   "Small, smooth, yellow-tan cap",
+   "Slender stem",
+   "In grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Grass and hedge verges"
+   ]
+  ],
+  "hook": "Many small brown mushrooms look alike, and some are deadly."
+ },
+ "Mycena capillaris": {
+  "spot": [
+   "Tiny white-grey bell",
+   "Hair-thin stem",
+   "On fallen beech nutshells"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.3 to 1 cm"
+   ],
+   [
+    "Grows on",
+    "Fallen beech nutshells and litter"
+   ]
+  ],
+  "hook": "Tiny bells on hair-thin stems, on fallen beech nutshells."
+ },
+ "Russula heterophylla": {
+  "spot": [
+   "Greasy green cap",
+   "Crowded, often forked gills",
+   "White stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf woods"
+   ]
+  ],
+  "hook": "A greasy green cap with crowded, forked gills."
+ },
+ "Lactarius hepaticus": {
+  "spot": [
+   "Liver-brown cap",
+   "Cut the gills: white milk that yellows",
+   "Under pine"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under pine"
+   ]
+  ],
+  "hook": "A liver-brown cap under pine, with milk that turns yellow."
+ },
+ "Clavulinopsis laeticolor": {
+  "spot": [
+   "Golden-orange, slim club",
+   "Often wavy or flattened",
+   "In grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "3 to 8 cm tall"
+   ],
+   [
+    "Grows on",
+    "Old grassland"
+   ]
+  ],
+  "hook": "A slim golden-orange club, often wavy."
+ },
+ "Phellinus igniarius": {
+  "spot": [
+   "Hard, hoof-shaped",
+   "Grey-black, cracked top",
+   "Rusty-brown pores underneath"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 5 to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Living willow trunks"
+   ]
+  ],
+  "hook": "Hard, hoof-shaped and grey-black, found on willow."
+ },
+ "Hypholoma capnoides": {
+  "spot": [
+   "Tan to orange-tan caps in clusters",
+   "Grey-lilac gills, not greenish",
+   "On conifer stumps"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 7 cm"
+   ],
+   [
+    "Grows on",
+    "Conifer stumps and dead wood"
+   ]
+  ],
+  "hook": "Tan clusters on conifer stumps. Poisonous sulphur tuft has greener gills."
+ },
+ "Russula densifolia": {
+  "spot": [
+   "Dark brown, flat cap",
+   "Very crowded white gills",
+   "Gills bruise red, then black"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 8 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf and conifer woods"
+   ]
+  ],
+  "hook": "Crowded white gills that bruise red and then black."
+ },
+ "Mycena stylobates": {
+  "spot": [
+   "Tiny, pale, grooved cap",
+   "Stem stands on a flat disc",
+   "Fine hairs on the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 1 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter and twigs"
+   ]
+  ],
+  "hook": "A tiny bonnet standing on a flat disc at its base."
+ },
+ "Trametes ochracea": {
+  "spot": [
+   "Zoned buff, ochre and brown",
+   "Pale pore surface",
+   "On dead hardwood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Brackets 2 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood"
+   ]
+  ],
+  "hook": "Zoned in ochre and brown, with a pale pore surface."
+ },
+ "Caloboletus radicans": {
+  "spot": [
+   "Pale grey-buff cap",
+   "Yellow pores that stain blue",
+   "Rooting stem base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 6 to 20 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf trees"
+   ]
+  ],
+  "hook": "A pale grey cap, yellow pores that stain blue, and a rooting stem."
+ },
+ "Lepiota castanea": {
+  "spot": [
+   "Small chestnut-brown scales",
+   "Faint ring zone on the stem",
+   "Small cap"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf woods"
+   ]
+  ],
+  "hook": "Small and chestnut-brown, but deadly."
+ },
+ "Rhizomarasmius setosus": {
+  "spot": [
+   "Tiny pale parachute",
+   "Dark, bristly stem",
+   "On fallen beech leaves"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.5 to 1.5 cm"
+   ],
+   [
+    "Grows on",
+    "Fallen beech leaves"
+   ]
+  ],
+  "hook": "A tiny parachute on fallen beech leaves, with a dark, bristly stem."
+ },
+ "Lycoperdon lividum": {
+  "spot": [
+   "Small, pear-shaped, pale puffball",
+   "Fine grains or short spines",
+   "In dry grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "2 to 4 cm tall"
+   ],
+   [
+    "Grows on",
+    "Dry grassland"
+   ]
+  ],
+  "hook": "A small, pear-shaped puffball of dry grassland."
+ },
+ "Pseudoboletus parasiticus": {
+  "spot": [
+   "Small, olive-yellow cap",
+   "Yellow pores",
+   "Grows on earthballs"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "On common earthball"
+   ]
+  ],
+  "hook": "It grows only on earthballs."
+ },
+ "Coprinellus domesticus": {
+  "spot": [
+   "Buff cap with fine granules",
+   "Clusters on rotting wood",
+   "Orange felty mat at the base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Rotting wood and stumps"
+   ]
+  ],
+  "hook": "It often sits on an orange, felty mat of threads."
+ },
+ "Lepista sordida": {
+  "spot": [
+   "Small, dull lilac-brown cap",
+   "Thin, flexible cap",
+   "On lawns and compost"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Lawns, compost and disturbed ground"
+   ]
+  ],
+  "hook": "Small, dull and lilac-brown. Deadly webcaps can look similar."
+ },
+ "Russula velenovskyi": {
+  "spot": [
+   "Coppery-red cap with a paler centre",
+   "Cream-yellow gills",
+   "White stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 9 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf and conifer trees"
+   ]
+  ],
+  "hook": "A coppery-red cap with cream-yellow gills."
+ },
+ "Hygrocybe splendidissima": {
+  "spot": [
+   "Bright scarlet cap",
+   "Waxy and slightly slippery",
+   "Stout stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Old grassland"
+   ]
+  ],
+  "hook": "A bright scarlet waxcap, a sign of old grassland."
+ },
+ "Hydnum rufescens": {
+  "spot": [
+   "Small orange-buff cap",
+   "Spines, not gills, underneath",
+   "Spines run down the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 6 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf and conifer woods"
+   ]
+  ],
+  "hook": "Spines instead of gills, under a small terracotta cap."
+ },
+ "Resupinatus applicatus": {
+  "spot": [
+   "Tiny smoky-grey cups",
+   "Stuck on their side to wood",
+   "In groups on damp wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cups 0.5 to 1 cm"
+   ],
+   [
+    "Grows on",
+    "Damp dead wood"
+   ]
+  ],
+  "hook": "Tiny smoky-grey cups stuck to damp, dead wood."
+ },
+ "Craterellus cornucopioides": {
+  "spot": [
+   "Black-grey trumpet",
+   "Wavy rim",
+   "Hollow all the way down"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Leaf litter, esp. under beech"
+   ]
+  ],
+  "hook": "A black-grey trumpet that is hollow all the way down."
+ },
+ "Tricholoma saponaceum": {
+  "spot": [
+   "Grey-green to brown cap, variable",
+   "Flesh reddens at the stem base",
+   "Smell of soap"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 4 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf and conifer trees"
+   ],
+   [
+    "Smell",
+    "Soap"
+   ]
+  ],
+  "hook": "It smells of soap, and it can upset the stomach."
+ },
+ "Roridomyces roridus": {
+  "spot": [
+   "Tiny white-grey bell",
+   "Slimy stem with droplets",
+   "On damp dead wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 0.3 to 1 cm"
+   ],
+   [
+    "Grows on",
+    "Damp dead twigs and wood"
+   ]
+  ],
+  "hook": "A tiny bonnet with a slimy, droplet-covered stem."
+ },
+ "Coprinopsis nivea": {
+  "spot": [
+   "Snow-white, powdery cap",
+   "Slender stem",
+   "On dung"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Dung and manured grass"
+   ]
+  ],
+  "hook": "A snow-white, powdery cap on dung."
+ },
+ "Crucibulum laeve": {
+  "spot": [
+   "Tiny yellow-orange cup",
+   "Pale, egg-like discs inside",
+   "On twigs and wood chips"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cup 0.5 to 1 cm"
+   ],
+   [
+    "Grows on",
+    "Twigs, wood chips and woody litter"
+   ]
+  ],
+  "hook": "Tiny cups holding pale, egg-like discs, like bird's nests."
+ },
+ "Geastrum fimbriatum": {
+  "spot": [
+   "Star-shaped outer rays",
+   "Round, stalkless spore ball",
+   "Opens from a buried egg"
+  ],
+  "facts": [
+   [
+    "Size",
+    "4 to 6 cm across"
+   ],
+   [
+    "Grows on",
+    "Leaf litter in woods"
+   ]
+  ],
+  "hook": "A star that opens round a stalkless spore ball."
+ },
+ "Morchella esculenta": {
+  "spot": [
+   "Honeycomb cap",
+   "Hollow all the way down",
+   "Cap joined to the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "4 to 12 cm tall"
+   ],
+   [
+    "Grows on",
+    "Rich soil, woodland edges and gardens"
+   ]
+  ],
+  "hook": "A hollow honeycomb. False morels are poisonous and look similar."
+ },
+ "Clathrus archeri": {
+  "spot": [
+   "Red arms from a white egg",
+   "Slimy tips",
+   "Smell of rotting meat"
+  ],
+  "facts": [
+   [
+    "Size",
+    "5 to 12 cm tall"
+   ],
+   [
+    "Grows on",
+    "Wood chips, gardens and woods"
+   ],
+   [
+    "Smell",
+    "Rotting meat"
+   ]
+  ],
+  "hook": "Red arms burst from a white egg, with a foul, rotting-meat smell."
+ },
+ "Amanita virosa": {
+  "spot": [
+   "All white",
+   "White gills and a ring",
+   "Sack-like cup at the base"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 10 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf woods"
+   ]
+  ],
+  "hook": "Deadly. Pure white, and easily mistaken for other white mushrooms."
+ },
+ "Cortinarius rubellus": {
+  "spot": [
+   "Orange-brown cap with a pointed bump",
+   "Rust-coloured gills",
+   "Yellow bands on the stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Moss and soil under conifers"
+   ]
+  ],
+  "hook": "Deadly, and symptoms can be delayed by days."
+ },
+ "Hericium erinaceus": {
+  "spot": [
+   "White clump of long, soft spines",
+   "Hangs from a hardwood trunk",
+   "Scarce in the UK"
+  ],
+  "facts": [
+   [
+    "Size",
+    "10 to 25 cm across"
+   ],
+   [
+    "Grows on",
+    "Wounds on living and dead hardwood"
+   ]
+  ],
+  "hook": "A white cascade of long, soft spines on a hardwood trunk."
+ },
+ "Pholiotina rugosa": {
+  "spot": [
+   "Small pale brown cone cap",
+   "Ring on the stem",
+   "In grass"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 1 to 3 cm"
+   ],
+   [
+    "Grows on",
+    "Grass and lawns"
+   ]
+  ],
+  "hook": "Small, brown and deadly, with a ring on the stem."
+ },
+ "Cortinarius orellanus": {
+  "spot": [
+   "Orange-red, fine-scaly cap",
+   "Rust-coloured gills",
+   "Faint cobweb veil"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf and conifer woods"
+   ]
+  ],
+  "hook": "Deadly, with delayed symptoms that can strike days later."
+ },
+ "Clitocybe dealbata": {
+  "spot": [
+   "Small, white, dusty cap",
+   "Gills run down the stem",
+   "Grows in rings on lawns"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 2 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Lawns and short grass"
+   ]
+  ],
+  "hook": "A small white funnel in lawn rings, and it is poisonous."
+ },
+ "Bisporella citrina": {
+  "spot": [
+   "Tiny lemon-yellow discs",
+   "In dense masses",
+   "On dead wood"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Discs 1 to 3 mm"
+   ],
+   [
+    "Grows on",
+    "Dead hardwood"
+   ]
+  ],
+  "hook": "Tiny lemon-yellow discs, in masses on dead wood."
+ },
+ "Bulgaria inquinans": {
+  "spot": [
+   "Black, rubbery buttons",
+   "Top is flat and shiny",
+   "On fallen oak branches"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Buttons 1 to 4 cm"
+   ],
+   [
+    "Grows on",
+    "Fallen oak branches"
+   ]
+  ],
+  "hook": "Black rubbery buttons on fallen oak branches."
+ },
+ "Cordyceps militaris": {
+  "spot": [
+   "Orange-red club",
+   "Rough, dotted tip",
+   "Rises from a buried insect"
+  ],
+  "facts": [
+   [
+    "Size",
+    "2 to 6 cm tall"
+   ],
+   [
+    "Grows on",
+    "Soil, from buried insect pupae"
+   ]
+  ],
+  "hook": "It grows from a buried caterpillar or pupa."
+ },
+ "Entoloma sinuatum": {
+  "spot": [
+   "Large, pale, satiny cap",
+   "Pink gills",
+   "Mealy smell"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 5 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Soil in broadleaf woods"
+   ]
+  ],
+  "hook": "Pale and large, with pink gills. A well-known cause of poisoning."
+ },
+ "Helvella crispa": {
+  "spot": [
+   "Cream, saddle-shaped cap",
+   "Wavy and irregular",
+   "Deeply ribbed stem"
+  ],
+  "facts": [
+   [
+    "Size",
+    "4 to 10 cm tall"
+   ],
+   [
+    "Grows on",
+    "Soil in woods and verges"
+   ]
+  ],
+  "hook": "A wavy cream saddle on a deeply ribbed stem. Toxic when raw."
+ },
+ "Inocybe erubescens": {
+  "spot": [
+   "White to cream cap that stains red",
+   "Appears in spring",
+   "Fibrous, silky cap"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 3 to 8 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under broadleaf trees"
+   ]
+  ],
+  "hook": "Deadly, and it fruits in spring, when it can be mistaken for St George's mushroom."
+ },
+ "Leotia lubrica": {
+  "spot": [
+   "Slimy, olive-yellow head",
+   "Slender yellow stem",
+   "In groups"
+  ],
+  "facts": [
+   [
+    "Size",
+    "3 to 6 cm tall"
+   ],
+   [
+    "Grows on",
+    "Soil and moss in woods"
+   ]
+  ],
+  "hook": "Small, slimy, jelly-like heads on slender stems, in groups."
+ },
+ "Sarcoscypha austriaca": {
+  "spot": [
+   "Bright scarlet cup",
+   "Pale outside",
+   "On fallen sticks"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cup 2 to 5 cm"
+   ],
+   [
+    "Grows on",
+    "Fallen hardwood sticks"
+   ]
+  ],
+  "hook": "Bright scarlet cups on fallen sticks in late winter."
+ },
+ "Tricholoma pardinum": {
+  "spot": [
+   "Large, pale grey cap with dark scales",
+   "Thick white stem",
+   "White gills that can yellow"
+  ],
+  "facts": [
+   [
+    "Size",
+    "Cap 6 to 15 cm"
+   ],
+   [
+    "Grows on",
+    "Soil under beech and conifers"
+   ]
+  ],
+  "hook": "Poisonous, and easily mistaken for the grey knight."
  }
 }
