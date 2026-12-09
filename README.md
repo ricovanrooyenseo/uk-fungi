@@ -108,3 +108,7 @@ All names, hazard labels, seasons and look-alike notes are **draft and unreviewe
 ## Name and logo
 
 The app is called Hollowcap, with "UK fungi" as the small line under it. The mark is drawn in code (`lib/hollowcap_logo.dart`, all cubic Béziers on an 80 x 80 grid): an outline cap with tan gills, so it follows light, dark and high-contrast themes. `HollowcapMark` is the symbol alone (`inverted: true` gives the cream-on-green icon version), `HollowcapLockup` is the symbol plus wordmark. Run `python tool/apply_name.py` once to set the name in the web and phone platform files.
+
+### Launcher icon
+
+The phone icon is the mark in cream on the brand green (`assets/icon/`: `app_icon.png` full square, `app_icon_foreground.png` for Android adaptive icons, `app_icon_monochrome.png` for Android 13 themed icons). The gill band is drawn a little deeper than in the in-app logo so the tan still shows at icon size. To apply it to the platform folders run `dart run flutter_launcher_icons`. If Android or iOS folders are missing, run `flutter create --platforms=android,ios .` first.
