@@ -9,22 +9,34 @@ Run it on your own PC (it needs internet), from the project folder:
 What it uses (all free, no sign-in):
   * Natural Earth (public domain): coastline and islands, rivers, lakes, towns.
   * Terrain Tiles on AWS (Mapzen/Tilezen, open data): elevation, for hills and mountains.
-  * Corine Land Cover 2018 (EEA / Copernicus, free to use with credit): woods, heath, wetland.
+  * Land cover, for woods, heath, grass, wetland and farmland. Two sources:
+      - ESA WorldCover 2021, 10 m (free, CC BY 4.0), the default. Served by Terrascope.
+      - Corine Land Cover 2018 (EEA / Copernicus), with --landcover corine. Its server
+        has been refusing requests (503), which is why WorldCover is the default now.
 
 It writes lib/map/map_real.dart. The app uses that file when it has data and
 falls back to the hand-drawn map when it is empty. Downloads are cached in
 tool/map/cache so a re-run is quick.
 
 Useful options:
+    --landcover-test     download one small test picture from each land cover server, say
+                         whether it works and what colours came back, then stop
+    --landcover-no-verify  skip the certificate check for the land cover server only (use if
+                         you see CERTIFICATE_VERIFY_FAILED and 'pip install truststore' did not help)
+    --landcover NAME     worldcover (default) or corine
     --skip-landcover     use only elevation (and the hand-made zones) for habitats
     --skip-elevation     skip the terrain download
-    --clc-tile N         land cover image size in pixels (default 2000; try 800 if the server says 503)
+    --clc-tile N         land cover image size in pixels (default depends on the source;
+                         try 512 if a server says it is busy or refuses)
     --river-rank N       keep rivers up to this Natural Earth rank (default 12)
     --selftest           build from the hand-made data with no downloads (for testing)
 
 Credit to show in the app: Natural Earth; Terrain Tiles (Mapzen, Tilezen, SRTM and other sources);
+land cover: (c) ESA WorldCover project / Contains modified Copernicus Sentinel data (2021)
+processed by ESA WorldCover consortium (CC BY 4.0); or, if you used --landcover corine,
 Corine Land Cover 2018 (c) European Union, Copernicus Land Monitoring Service, EEA.
-The result is illustrative and for finding woods, not for navigation.
+WorldCover does not tell broadleaf woods from conifer, so pine woods come from the hand-made
+pine zones. The result is illustrative and for finding woods, not for navigation.
 """
 import argparse
 import io
@@ -35,6 +47,16 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+
+# Use the operating system's certificate store when the 'truststore' package is
+# installed (pip install truststore). Windows can complete a certificate chain that
+# Python's own list cannot, which fixes CERTIFICATE_VERIFY_FAILED on some servers.
+try:
+    import truststore  # noqa: WPS433
+    truststore.inject_into_ssl()
+except Exception:  # noqa: BLE001
+    pass
+SSL_CONTEXT = None  # set to an unverified context by --landcover-no-verify
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -78,10 +100,12 @@ def log(*a):
 
 # --------------------------------------------------------------------------- downloads
 
-def download(url, name, optional=False, attempts=3, wait=2):
+def download(url, name, optional=False, attempts=3, wait=2, expect_png=False):
     """Download to the cache. `url` may be a list of addresses to try in turn.
     A busy server (503) is retried with a growing pause. Files already in the
-    cache are reused, so running the script again carries on where it stopped."""
+    cache are reused, so running the script again carries on where it stopped.
+    With expect_png, a reply that is not a picture (a map server's error message
+    comes back as text) counts as a failure and the next address is tried."""
     os.makedirs(CACHE, exist_ok=True)
     path = os.path.join(CACHE, name)
     if os.path.exists(path) and os.path.getsize(path) > 0:
@@ -93,12 +117,21 @@ def download(url, name, optional=False, attempts=3, wait=2):
         for u in urls:
             req = urllib.request.Request(u, headers={'User-Agent': USER_AGENT})
             try:
-                with urllib.request.urlopen(req, timeout=180) as r, open(path + '.part', 'wb') as f:
+                ctx = SSL_CONTEXT if 'terrascope' in u else None
+                with urllib.request.urlopen(req, timeout=180, context=ctx) as r, \
+                        open(path + '.part', 'wb') as f:
                     while True:
                         chunk = r.read(1 << 16)
                         if not chunk:
                             break
                         f.write(chunk)
+                if expect_png:
+                    with open(path + '.part', 'rb') as f:
+                        head = f.read(400)
+                    if not head.startswith(b'\x89PNG'):
+                        os.remove(path + '.part')
+                        text = head.decode('utf-8', 'replace').replace('\n', ' ')
+                        raise RuntimeError('the server sent a message, not a picture: ' + text[:200])
                 os.replace(path + '.part', path)
                 return path
             except Exception as e:  # noqa: BLE001
@@ -443,13 +476,112 @@ def merc(lon, lat):
             r * math.log(math.tan(math.pi / 4 + math.radians(lat) / 2)))
 
 
+# ESA WorldCover 2021 legend colours (the product's standard palette).
+WC = {
+    10: (0, 100, 0),        # tree cover
+    20: (255, 187, 34),     # shrubland
+    30: (255, 255, 76),     # grassland
+    40: (240, 150, 255),    # cropland
+    50: (250, 0, 0),        # built-up
+    60: (180, 180, 180),    # bare / sparse vegetation
+    70: (240, 240, 240),    # snow and ice
+    80: (0, 100, 200),      # permanent water
+    90: (0, 150, 160),      # herbaceous wetland
+    95: (0, 207, 117),      # mangroves
+    100: (250, 230, 160),   # moss and lichen
+}
+
+
+def wc_group(code):
+    # WorldCover has one tree class. 'mixed' means "woods"; the pine zones decide pine.
+    return {10: 'mixed', 20: 'heath', 30: 'grass', 40: 'farm', 50: 'urban', 60: 'rock',
+            70: 'rock', 80: 'water', 90: 'wet', 95: 'none', 100: 'heath'}.get(code, 'none')
+
+
+def wc_urls(bbox, size):
+    """WorldCover 2021 map as a WMS picture, from two Terrascope services."""
+    b = ','.join(str(v) for v in bbox)
+    urls = []
+    for srs in ('EPSG:3857', 'EPSG:900913'):
+        q = urllib.parse.urlencode({
+            'service': 'WMS', 'version': '1.1.1', 'request': 'GetMap',
+            'layers': 'esa-worldcover-map-10m-2021-v2_map', 'styles': '',
+            'srs': srs, 'bbox': b, 'width': size, 'height': size,
+            'format': 'image/png', 'transparent': 'TRUE'})
+        urls.append('https://mapproxy.terrascope.be/mapproxy/service?' + q)
+    q = urllib.parse.urlencode({
+        'service': 'WMS', 'version': '1.3.0', 'request': 'GetMap',
+        'layers': 'WORLDCOVER_2021_MAP', 'styles': '', 'crs': 'EPSG:3857', 'bbox': b,
+        'width': size, 'height': size, 'format': 'image/png', 'transparent': 'TRUE'})
+    urls.append('https://services.terrascope.be/wms/v2?' + q)
+    return urls
+
+
+def clc_urls(bbox, size):
+    q = urllib.parse.urlencode({
+        'f': 'image', 'bbox': ','.join(str(v) for v in bbox), 'bboxSR': 3857, 'imageSR': 3857,
+        'size': f'{size},{size}', 'format': 'png32', 'transparent': 'true',
+        'layers': 'show:1', 'dpi': 96})
+    return [u + '?' + q for u in CLC_URLS]
+
+
+# name -> (palette, group function, address builder, colour tolerance, default picture size,
+#          text for the credits line)
+SOURCES = {
+    'worldcover': (WC, wc_group, wc_urls, 60, 1024,
+                   'ESA WorldCover 2021 (c) ESA WorldCover project / Contains modified '
+                   'Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, CC BY 4.0.'),
+    'corine': (CLC, clc_group, clc_urls, 30, 2000,
+               'Corine Land Cover 2018 (c) European Union, Copernicus Land Monitoring Service, EEA.'),
+}
+
+
+def probe_landcover(name):
+    """One small picture over the Midlands from each address; says what came back."""
+    from PIL import Image  # noqa: WPS433
+    palette, group, urls_for, tol, _tile, _credit = SOURCES[name]
+    x, y = merc(-1.9, 52.5)
+    half = 20000
+    bbox = (x - half, y - half, x + half, y + half)
+    log(f'Testing {name}')
+    ok = False
+    for i, u in enumerate(urls_for(bbox, 256)):
+        log(f'  address {i + 1}: {u.split("?")[0]}')
+        tmp = os.path.join(CACHE, f'probe_{name}_{i}.png')
+        if os.path.exists(tmp):
+            os.remove(tmp)
+        path = download(u, os.path.basename(tmp), optional=True, attempts=1, expect_png=True)
+        if not path:
+            continue
+        im = Image.open(path).convert('RGBA')
+        seen = {}
+        for py in range(0, im.size[1], 4):
+            for px in range(0, im.size[0], 4):
+                r, g, b, a = im.getpixel((px, py))
+                if a < 128:
+                    key = 'transparent'
+                else:
+                    best = min(palette, key=lambda c: sum((u_ - v) ** 2 for u_, v in zip((r, g, b), palette[c])))
+                    d = sum((u_ - v) ** 2 for u_, v in zip((r, g, b), palette[best])) ** 0.5
+                    key = group(best) if d <= tol else f'unknown {(r, g, b)}'
+                seen[key] = seen.get(key, 0) + 1
+        top = sorted(seen.items(), key=lambda kv: -kv[1])[:6]
+        log('    works. Picture made of:', top)
+        ok = True
+        break
+    if not ok:
+        log('  none of the addresses worked.')
+    return ok
+
+
 LANDCOVER_COMPLETE = False
 
 
-def build_landcover(res, tile_px):
+def build_landcover(res, tile_px, source='worldcover'):
     global LANDCOVER_COMPLETE
-    """Sample CLC at 2x2 points per map pixel. Returns counts[cell][group] or None."""
+    """Sample land cover at 2x2 points per map pixel. Returns counts[cell][group] or None."""
     from PIL import Image  # noqa: WPS433
+    palette, group_of, urls_for, tol, _tile, _credit = SOURCES[source]
     x0, y0 = merc(-10.9, 49.6)
     x1, y1 = merc(2.1, 59.3)
     ntx = int(math.ceil((x1 - x0) / (res * tile_px)))
@@ -480,15 +612,9 @@ def build_landcover(res, tile_px):
             continue
         bx0 = x0 + tx * tile_px * res
         by1 = y1 - ty * tile_px * res
-        bbox = f'{bx0},{by1 - tile_px * res},{bx0 + tile_px * res},{by1}'
-        q = urllib.parse.urlencode({
-            'f': 'image', 'bbox': bbox, 'bboxSR': 3857, 'imageSR': 3857,
-            'size': f'{tile_px},{tile_px}', 'format': 'png32', 'transparent': 'true',
-            'layers': 'show:1', 'dpi': 96,
-        })
-        path = download([u + '?' + q for u in CLC_URLS],
-                        f'clc_{res}_{tile_px}_{tx}_{ty}.png',
-                        optional=True, attempts=5, wait=4)
+        path = download(urls_for((bx0, by1 - tile_px * res, bx0 + tile_px * res, by1), tile_px),
+                        f'{"clc" if source == "corine" else "wc"}_{res}_{tile_px}_{tx}_{ty}.png',
+                        optional=True, attempts=4, wait=4, expect_png=True)
         if not path:
             failed += 1
             fail_run += 1
@@ -515,12 +641,12 @@ def build_landcover(res, tile_px):
                 gi = cache.get(key)
                 if gi is None:
                     best, bd = None, 1e9
-                    for code, c in CLC.items():
+                    for code, c in palette.items():
                         d = (r - c[0]) ** 2 + (g - c[1]) ** 2 + (b - c[2]) ** 2
                         if d < bd:
                             bd, best = d, code
-                    if bd <= 30 * 30:
-                        gi = G_IDX[clc_group(best)]
+                    if bd <= tol * tol:
+                        gi = G_IDX[group_of(best)]
                     else:
                         gi = G_IDX['none']
                         unknown[key] = unknown.get(key, 0) + 1
@@ -528,7 +654,7 @@ def build_landcover(res, tile_px):
             counts[cell][gi] += 1
     if failed:
         log(f'  {failed} land cover image(s) could not be downloaded. The ones that '
-            'worked are saved: run this script again later to fill the gaps. '
+            'worked are saved: run this script again to fill the gaps. '
             'Until then those areas use the hand-made woods and moors.')
     LANDCOVER_COMPLETE = failed == 0
     known = sum(sum(c[:-1]) for c in counts)
@@ -609,8 +735,10 @@ def cell_land_counts(mask):
     return out
 
 
-def pick_biomes(mask, counts, elev):
-    """One letter per detail cell: g grass, w wood, p pine, h hills, m mountain, e heath, t wet."""
+def pick_biomes(mask, counts, elev, one_tree_class=False):
+    """One letter per detail cell: g grass, w wood, p pine, h hills, m mountain, e heath, t wet.
+    one_tree_class: the land cover cannot tell broadleaf from conifer (WorldCover), so woods
+    are pine only inside the hand-made pine zones and broadleaf everywhere else."""
     land = cell_land_counts(mask)
     mean, mx = elev if elev else (None, None)
     out = []
@@ -634,8 +762,14 @@ def pick_biomes(mask, counts, elev):
                 if m_max >= 900 or m_mean >= 550 or f['rock'] >= 0.3:
                     letter = 'm'
                 elif forest >= 0.28:
-                    letter = 'w' if broad >= conif else 'p'
-                elif f['heath'] + 0.7 * f['bog'] >= 0.3:
+                    if one_tree_class:
+                        letter = 'p' if hand_zone_biome(fx, fy) == 'p' else 'w'
+                    else:
+                        letter = 'w' if broad >= conif else 'p'
+                elif f['heath'] + 0.7 * f['bog'] >= (0.15 if one_tree_class else 0.3):
+                    letter = 'e'
+                elif one_tree_class and m_mean >= 350 and f['heath'] + f['grass'] >= 0.6:
+                    # WorldCover calls upland moor "grassland", so high open ground is moor.
                     letter = 'e'
                 elif f['wet'] + 0.5 * f['bog'] >= 0.2:
                     letter = 't'
@@ -675,13 +809,13 @@ def dart_str(s):
     return "'" + s.replace('\\', '\\\\').replace("'", "\\'").replace('$', '\\$') + "'"
 
 
-def write_dart(mask, biomes, rivers, places, path, land_cover=False):
+def write_dart(mask, biomes, rivers, places, path, land_cover=False, credit=''):
     runs = rle(mask)
     o = []
     o.append('// GENERATED by tool/map/fetch_real_map.py. Do not edit by hand.')
     o.append('// Data: Natural Earth (public domain); Terrain Tiles on AWS (Mapzen, Tilezen, SRTM and others);')
     if land_cover:
-        o.append('// Corine Land Cover 2018 (c) European Union, Copernicus Land Monitoring Service, EEA.')
+        o.append('// Land cover: ' + credit)
     else:
         o.append('// Land cover not used in this build: woods and moors come from the hand-made zones.')
     o.append('// Illustrative and for finding woods. Never use it to navigate.\n')
@@ -693,7 +827,7 @@ def write_dart(mask, biomes, rivers, places, path, land_cover=False):
     o.append('  final int rank; // 1 big city .. 4 small town')
     o.append('}\n')
     o.append(f'const bool kHasRealMap = true;')
-    o.append('/// True only when every Corine land cover image was downloaded and used.')
+    o.append('/// True only when every land cover image was downloaded and used.')
     o.append(f'const bool kRealLandCover = {"true" if land_cover else "false"};')
     o.append(f'const int kRealW = {W};')
     o.append(f'const int kRealH = {H};')
@@ -780,17 +914,41 @@ def selftest_inputs():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--landcover', choices=sorted(SOURCES), default='worldcover',
+                    help='which land cover data to use (default worldcover)')
+    ap.add_argument('--landcover-no-verify', action='store_true',
+                    help='skip the certificate check for the Terrascope land cover server only')
+    ap.add_argument('--landcover-test', action='store_true',
+                    help='try one small picture from the land cover server and stop')
     ap.add_argument('--skip-landcover', action='store_true')
     ap.add_argument('--skip-elevation', action='store_true')
     ap.add_argument('--river-rank', type=int, default=12)
     ap.add_argument('--terrain-zoom', type=int, default=7)
     ap.add_argument('--clc-res', type=int, default=300, help='metres per pixel when sampling land cover')
-    ap.add_argument('--clc-tile', type=int, default=2000,
-                    help='size in pixels of each land cover image; smaller (e.g. 800) '
-                         'is gentler on a busy server but needs more downloads')
+    ap.add_argument('--clc-tile', type=int, default=0,
+                    help='size in pixels of each land cover image (default 1024 for worldcover, '
+                         '2000 for corine); smaller (e.g. 512) is gentler on a busy server '
+                         'but needs more downloads')
     ap.add_argument('--selftest', action='store_true')
     ap.add_argument('--out', default=OUT_DART)
     args = ap.parse_args()
+    if not args.clc_tile:
+        args.clc_tile = SOURCES[args.landcover][4]
+    if args.landcover_no_verify:
+        import ssl
+        global SSL_CONTEXT
+        SSL_CONTEXT = ssl._create_unverified_context()  # noqa: SLF001
+        log('Certificate check is OFF for the Terrascope land cover server only. '
+            'It only downloads public map pictures.')
+
+    if args.landcover_test:
+        try:
+            import PIL  # noqa: F401
+        except ImportError:
+            raise SystemExit('This needs Pillow. Run:  pip install pillow')
+        for name in sorted(SOURCES):
+            probe_landcover(name)
+        return
 
     if args.selftest:
         log('Self-test: using the hand-made outlines, no downloads.')
@@ -835,12 +993,12 @@ def main():
         if elev is None:
             log('  elevation unavailable, carrying on without it')
     if not args.skip_landcover:
-        log('4/5 Land cover (Corine 2018)')
-        counts = build_landcover(args.clc_res, args.clc_tile)
+        log('4/5 Land cover (' + args.landcover + ')')
+        counts = build_landcover(args.clc_res, args.clc_tile, args.landcover)
         if counts is None:
             log('  land cover unavailable, using the hand-made woods and moors instead')
     log('5/5 Habitats and output')
-    biomes = pick_biomes(mask, counts, elev)
+    biomes = pick_biomes(mask, counts, elev, one_tree_class=(args.landcover == 'worldcover'))
     # Drop repeated river lines (the same river is in more than one file).
     seen_lines, unique = set(), []
     for width, pts in rivers:
@@ -853,7 +1011,8 @@ def main():
         log(f'  rivers: dropped {len(rivers) - len(unique)} repeated lines, {len(unique)} left')
     rivers = unique
     write_dart(mask, biomes, rivers, places, args.out,
-               land_cover=bool(counts) and LANDCOVER_COMPLETE)
+               land_cover=bool(counts) and LANDCOVER_COMPLETE,
+               credit=SOURCES[args.landcover][5])
     write_preview(mask, biomes, rivers, places, OUT_PREVIEW if not args.selftest else
                   os.path.join(HERE, 'selftest_preview.png'))
     log('Done. Stop the app and start it again: flutter run -d chrome')

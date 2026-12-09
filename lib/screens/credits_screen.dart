@@ -135,8 +135,11 @@ class CreditsScreen extends ConsumerWidget {
           'Terrain Tiles on AWS, built from Mapzen and Tilezen data, with '
           'SRTM and other public elevation sources.'),
       item('Land cover',
-          'Corine Land Cover 2018. © European Union, Copernicus Land '
-          'Monitoring Service 2018, European Environment Agency (EEA).'),
+          'ESA WorldCover 2021. © ESA WorldCover project / Contains modified '
+          'Copernicus Sentinel data (2021) processed by ESA WorldCover '
+          'consortium. CC BY 4.0. (If the map was built from Corine Land '
+          'Cover 2018 instead: © European Union, Copernicus Land Monitoring '
+          'Service 2018, European Environment Agency.)'),
       item('Drawing',
           'The pixel-art map is drawn from these sources by this app. It is '
           'simplified and is not accurate enough to navigate by.'),

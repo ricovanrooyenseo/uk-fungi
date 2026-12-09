@@ -395,11 +395,12 @@ _Chunk _buildChunk(int cx, int cy) {
     if (pcx < fx0 || pcx >= fx1 || pcy < fy0 || pcy >= fy1) {
       continue;
     }
+    // Few houses, so the real map's many towns do not crowd the picture.
     final count = switch (place.rank) {
-      1 => 5,
-      2 => 3,
-      3 => 2,
-      _ => 1,
+      1 => 3,
+      2 => 2,
+      3 => 1,
+      _ => 0,
     };
     for (var i = 0; i < count; i++) {
       art(_house, place.px + offsets[i][0], place.py + 5 + offsets[i][1]);

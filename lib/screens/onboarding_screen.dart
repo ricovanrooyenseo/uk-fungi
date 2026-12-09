@@ -105,7 +105,10 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                             : null,
                       ),
                       Expanded(
-                        child: Row(
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: Row(
+                          mainAxisSize: MainAxisSize.min,
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
                             for (var i = 0; i < _pages; i++)
@@ -122,6 +125,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                                 ),
                               ),
                           ],
+                        ),
                         ),
                       ),
                       SizedBox(
