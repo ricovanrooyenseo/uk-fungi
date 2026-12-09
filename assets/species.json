@@ -30766,19 +30766,21 @@
   "hazard": "Deadly",
   "note": "Deadly small dapperling",
   "status": "Draft",
-  "features": "",
-  "lookalikes": "",
+  "features": "Small chestnut to red-brown cap, 2 to 4 cm, breaking into fine scales over a paler centre. White to cream gills. A faint ring zone on the stem that is easy to miss. Often fruits among leaf litter.",
+  "lookalikes": "Easily mistaken for other small dapperlings and for small brown mushrooms. Several small Lepiota species are deadly, so treat any small scaly cap with white gills and a ring zone as dangerous. Do not rely on looks alone.",
   "months": [
+   8,
    9,
    10,
    11
   ],
   "peak": [
+   9,
    10
   ],
-  "habitat": "",
-  "trees": "",
-  "frequency": "",
+  "habitat": "Broadleaf woodland, hedge bottoms and parks, in leaf litter",
+  "trees": "Oak, beech and other broadleaves",
+  "frequency": "Occasional",
   "photos": [
    {
     "file": "assets/photos/lepiota-castanea-1.jpg",
@@ -32421,19 +32423,23 @@
   "hazard": "Deadly",
   "note": "Deadly. All white with white gills. Look-alike of white mushrooms such as field mushroom",
   "status": "Draft",
-  "features": "",
-  "lookalikes": "",
+  "features": "All white, from the cap to the gills and the stem. Cap 5 to 10 cm, smooth, often slightly sticky when damp. A thin, delicate ring and a sack-like cup (volva) at the base, which can be hidden below ground. Shaggy, woolly stem.",
+  "lookalikes": "Easily mistaken for white field mushrooms and horse mushrooms when young. The difference is the gills: a field mushroom has pink or brown gills, never white, and no cup at the base. Dig the whole base up, with care, before you judge. Treat any all-white cap with white gills as dangerous.",
   "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "peak": [
    8,
    9,
    10
   ],
-  "peak": [
-   9
-  ],
-  "habitat": "",
-  "trees": "",
-  "frequency": "",
+  "habitat": "Broadleaf woodland, mostly on acid soil",
+  "trees": "Birch, oak and beech",
+  "frequency": "Rare",
   "photos": [
    {
     "file": "assets/photos/amanita-virosa-1.jpg",
@@ -32451,7 +32457,6 @@
   "habitats": [
    "Broadleaf woodland"
   ],
-  "seasonThin": true,
   "spot": [
    "All white",
    "White gills and a ring",
@@ -32601,21 +32606,22 @@
   "hazard": "Deadly",
   "note": "Deadly. Has been mistaken for chanterelle",
   "status": "Draft",
-  "features": "",
-  "lookalikes": "",
+  "features": "Orange-brown to tawny cap, 3 to 8 cm, with a pointed bump in the middle and fine fibres. Rust-coloured gills. A yellowish stem, often with faint yellow bands. Faint cobweb veil when young. Rusty-brown spore print.",
+  "lookalikes": "Has been mistaken for chanterelle and for other small brown woodland mushrooms. Chanterelles have blunt, forked ridges, not true gills. Webcaps are hard to tell apart even for experts, so never pick one. Symptoms can be delayed by days.",
   "months": [
    7,
    8,
    9,
-   10
+   10,
+   11
   ],
   "peak": [
-   8,
-   9
+   9,
+   10
   ],
-  "habitat": "",
-  "trees": "",
-  "frequency": "",
+  "habitat": "Conifer woodland and moorland edges, in moss on acid soil",
+  "trees": "Spruce, pine and birch",
+  "frequency": "Occasional",
   "photos": [
    {
     "file": "assets/photos/cortinarius-rubellus-1.jpg",
@@ -32634,7 +32640,6 @@
    "Broadleaf woodland",
    "Conifer woodland"
   ],
-  "seasonThin": true,
   "spot": [
    "Orange-brown cap with a pointed bump",
    "Rust-coloured gills",
@@ -32786,13 +32791,12 @@
   "hazard": "Deadly",
   "note": "Deadly. Small, grows in grass. Look-alike: brown dunce cap",
   "status": "Draft",
-  "features": "",
-  "lookalikes": "",
+  "features": "Small and slender, with a pale to rusty-brown bell or cone-shaped cap, 1 to 3 cm, that often looks wrinkled or ribbed when dry. A thin ring on the thin stem, which can fall away. Rusty-brown spore print.",
+  "lookalikes": "Easily mistaken for the brown dunce cap (Conocybe tenera) and for other small brown mushrooms in grass, and for harmless lawn species. Small brown mushrooms are hard to separate, so never pick them.",
   "months": [
-   1,
-   3,
    5,
    6,
+   7,
    8,
    9,
    10,
@@ -32800,12 +32804,13 @@
    12
   ],
   "peak": [
-   10,
-   11
+   8,
+   9,
+   10
   ],
-  "habitat": "",
-  "trees": "",
-  "frequency": "",
+  "habitat": "Grass, lawns and verges, sometimes woodchip and compost",
+  "trees": "None, grows in grass",
+  "frequency": "Occasional",
   "photos": [
    {
     "file": "assets/photos/pholiotina-rugosa-1.jpg",
@@ -32823,7 +32828,6 @@
   "habitats": [
    "Grassland"
   ],
-  "seasonThin": true,
   "spot": [
    "Small pale brown cone cap",
    "Ring on the stem",
@@ -32889,10 +32893,9 @@
   "hazard": "Deadly",
   "note": "Deadly",
   "status": "Draft",
-  "features": "",
-  "lookalikes": "",
+  "features": "Orange-brown to tawny cap, 3 to 8 cm, flat or with a low bump, finely fibrous to scaly. Rust-coloured, widely spaced gills. Yellowish stem. Faint cobweb veil when young. Sometimes a smell like radish. Rusty-brown spore print.",
+  "lookalikes": "Easily mistaken for other orange-brown webcaps, chanterelle and some edible-looking brown mushrooms. Webcaps are hard to identify even for experts, so never pick one. Symptoms can be delayed by days.",
   "months": [
-   1,
    8,
    9,
    10,
@@ -32900,14 +32903,12 @@
    12
   ],
   "peak": [
-   8,
    9,
-   10,
-   11
+   10
   ],
-  "habitat": "",
-  "trees": "",
-  "frequency": "",
+  "habitat": "Broadleaf woodland, on acid soil",
+  "trees": "Oak and beech",
+  "frequency": "Rare",
   "photos": [
    {
     "file": "assets/photos/cortinarius-orellanus-1.jpg",
@@ -32920,7 +32921,6 @@
    "Broadleaf woodland",
    "Conifer woodland"
   ],
-  "seasonThin": true,
   "spot": [
    "Orange-red, fine-scaly cap",
    "Rust-coloured gills",
@@ -33508,11 +33508,12 @@
   "records": 0,
   "beginner": false,
   "hazard": "Deadly",
-  "note": "Poisonous, can be fatal. Fruits in spring; look-alike of St George's mushroom",
+  "note": "Deadly. Fruits in spring; look-alike of St George's mushroom",
   "status": "Draft",
-  "features": "",
-  "lookalikes": "",
+  "features": "White to cream cap, 3 to 8 cm, silky and fibrous, starting bell-shaped and flattening with a low bump. The cap splits at the edge as it opens. Pale gills that turn olive-brown. It stains red, mainly with age or handling. Often a fruity smell.",
+  "lookalikes": "Can be mistaken in spring for St George's mushroom, which is firm and thick, has a mealy smell and does not stain red. Also easily confused with other small white to cream mushrooms. Do not rely on looks alone.",
   "months": [
+   4,
    5,
    6,
    7,
@@ -33522,11 +33523,12 @@
    11
   ],
   "peak": [
+   5,
    6
   ],
-  "habitat": "",
-  "trees": "",
-  "frequency": "",
+  "habitat": "Broadleaf woodland, hedge bottoms and parks, often on chalky soil",
+  "trees": "Beech, mainly",
+  "frequency": "Occasional",
   "photos": [
    {
     "file": "assets/photos/inocybe-erubescens-1.jpg",
@@ -33544,7 +33546,6 @@
   "habitats": [
    "Broadleaf woodland"
   ],
-  "seasonThin": true,
   "spot": [
    "White to cream cap that stains red",
    "Appears in spring",

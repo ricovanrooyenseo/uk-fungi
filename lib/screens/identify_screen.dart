@@ -600,7 +600,7 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
               ..sort((a, b) => _byDanger(a, b, month));
 
             if (onResults) {
-              return _results(basics, matches, steps, month);
+              return _results(all, basics, matches, steps, month);
             }
 
             final step = steps[idx];
@@ -731,6 +731,7 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
   }
 
   Widget _results(
+    List<Species> all,
     List<Species> basics,
     List<Species> matches,
     List<String> steps,
@@ -746,6 +747,13 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
             .where((s) => s.hazard == 'Deadly' && !_passesTraits(s))
             .toList()
           ..sort((a, b) => a.common.compareTo(b.common)));
+    // Deadly species the where, when or shape answers dropped. Seasons and
+    // habitats in this draft can be wrong, and a deadly one can turn up out of
+    // season, so these are never silently hidden.
+    final outsideAnswers = all
+        .where((s) => s.hazard == 'Deadly' && !_passesBasics(s, month))
+        .toList()
+      ..sort((a, b) => a.common.compareTo(b.common));
     final risky = matches
         .where((s) => s.hazard == 'Deadly' || s.hazard == 'Poisonous')
         .length;
@@ -796,8 +804,9 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
         const SizedBox(height: 12),
         if (matches.isEmpty)
           Text(
-            'Nothing in this draft list fits. That does not mean it is '
-            'not out there. Try changing an answer, or leave it be.',
+            'Nothing in this draft list fits. That does not mean it is safe. '
+            'It may be dangerous, or simply not in this app yet. Try '
+            'changing an answer, or leave it where it is.',
             style: text.bodyMedium?.copyWith(color: scheme.onSurfaceVariant),
           )
         else ...[
@@ -816,7 +825,29 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
         ],
         if (ruledOut.isNotEmpty) ...[
           const SizedBox(height: 10),
-          _RuledOut(species: ruledOut, month: month),
+          _RuledOut(
+            species: ruledOut,
+            month: month,
+            title: ruledOut.length == 1
+                ? '1 deadly species was ruled out by your clues'
+                : '${ruledOut.length} deadly species were ruled out by your '
+                    'clues',
+            note: 'Clues are easy to get wrong. Check these before you '
+                'decide.',
+          ),
+        ],
+        if (outsideAnswers.isNotEmpty) ...[
+          const SizedBox(height: 10),
+          _RuledOut(
+            species: outsideAnswers,
+            month: month,
+            title: outsideAnswers.length == 1
+                ? '1 deadly species is outside your answers'
+                : '${outsideAnswers.length} deadly species are outside your '
+                    'answers',
+            note: 'Out of season or another habitat or shape in this draft '
+                'list. Dates can be wrong. Check these too.',
+          ),
         ],
         const SizedBox(height: 16),
         Text(
@@ -834,13 +865,20 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
   }
 }
 
-/// Deadly species the clues ruled out, kept one tap away in case a clue was
-/// wrong. Clues are easy to misjudge, and these are the ones that matter most.
+/// Deadly species the answers or clues left out, kept one tap away in case an
+/// answer was wrong. These are the ones that matter most.
 class _RuledOut extends StatelessWidget {
-  const _RuledOut({required this.species, required this.month});
+  const _RuledOut({
+    required this.species,
+    required this.month,
+    required this.title,
+    required this.note,
+  });
 
   final List<Species> species;
   final int month;
+  final String title;
+  final String note;
 
   @override
   Widget build(BuildContext context) {
@@ -848,7 +886,6 @@ class _RuledOut extends StatelessWidget {
     final text = Theme.of(context).textTheme;
     final red = hazardColor('Deadly', Theme.of(context).brightness,
         highContrast: isHighContrast(context));
-    final n = species.length;
     return Material(
       color: red.withAlpha(18),
       clipBehavior: Clip.antiAlias,
@@ -862,14 +899,9 @@ class _RuledOut extends StatelessWidget {
           tilePadding: const EdgeInsets.symmetric(horizontal: 14),
           childrenPadding: const EdgeInsets.fromLTRB(12, 0, 12, 12),
           leading: Icon(Icons.warning_amber_rounded, color: red),
-          title: Text(
-            n == 1
-                ? '1 deadly species was ruled out by your clues'
-                : '$n deadly species were ruled out by your clues',
-            style: text.titleSmall,
-          ),
+          title: Text(title, style: text.titleSmall),
           subtitle: Text(
-            'Clues are easy to get wrong. Check these before you decide.',
+            note,
             style: text.bodySmall?.copyWith(color: scheme.onSurfaceVariant),
           ),
           children: [

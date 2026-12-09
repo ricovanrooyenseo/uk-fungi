@@ -1509,7 +1509,7 @@ add("Helvella crispa",
     "4 to 10 cm tall", "Soil in woods and verges",
     "A wavy cream saddle on a deeply ribbed stem. Toxic when raw.")
 add("Inocybe erubescens",
-    ["White to cream cap that stains red", "Appears in spring", "Fibrous, silky cap"],
+    ["White to cream cap that stains red", "Often appears in spring", "Fibrous, silky cap"],
     "Cap 3 to 8 cm", "Soil under broadleaf trees",
     "Deadly, and it fruits in spring, when it can be mistaken for St George's mushroom.")
 add("Leotia lubrica",
