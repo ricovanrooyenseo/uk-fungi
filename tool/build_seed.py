@@ -67,6 +67,10 @@ quick_notes = json.loads(quick_path.read_text(encoding="utf-8")) if quick_path.e
 traits_path = DATA / "traits.json"
 traits = json.loads(traits_path.read_text(encoding="utf-8")) if traits_path.exists() else {}
 
+# Extra clues (size, spore print, colour change, smell), from tool/data/make_clues.py.
+clues_path = DATA / "clues.json"
+clues = json.loads(clues_path.read_text(encoding="utf-8")) if clues_path.exists() else {}
+
 credits_path = ROOT / "assets" / "photos" / "credits.json"
 credits = json.loads(credits_path.read_text(encoding="utf-8")) if credits_path.exists() else {}
 
@@ -96,7 +100,12 @@ with open(DATA / "uk_fungi_shortlist.csv", newline="", encoding="utf-8") as fh:
             entry.update(quick_notes.pop(sci))
         if sci in traits:
             entry["traits"] = traits.pop(sci)
+        if sci in clues:
+            entry.setdefault("traits", {}).update(clues.pop(sci))
         species.append(entry)
+
+if clues:
+    sys.exit(f"Clues for species missing from shortlist: {sorted(clues)}")
 
 if traits:
     sys.exit(f"Traits for species missing from shortlist: {sorted(traits)}")
@@ -113,4 +122,5 @@ out.write_text(json.dumps(species, ensure_ascii=False, indent=1), encoding="utf-
 print(f"Wrote {len(species)} species ({sum(1 for s in species if s['months'])} with a season, "
       f"{sum(1 for s in species if s['photos'])} with photos, {sum(1 for s in species if s.get('spot'))} with quick notes, "
       f"{sum(1 for s in species if s.get('seasonThin'))} with a thin season, "
-      f"{sum(1 for s in species if s.get('traits'))} with traits) to {out}")
+      f"{sum(1 for s in species if s.get('traits'))} with traits, "
+      f"{sum(1 for s in species if s.get('traits', {}).get('size'))} with extra clues) to {out}")

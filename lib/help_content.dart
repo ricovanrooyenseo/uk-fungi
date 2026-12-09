@@ -177,6 +177,106 @@ HelpInfo helpFor(String step) => switch (step) {
             HelpItem('No', 'The stem simply goes into the ground.', Art.cupNo),
           ],
         ),
+      'size' => const HelpInfo(
+          'How wide is it?',
+          'Measure across the widest part of the cap. For puffballs, brackets, '
+              'jelly fungi and crusts, measure the whole fruiting body. Young '
+              'and old ones differ, so pick every size that could fit.',
+          [
+            HelpItem('Small', 'Under 3 cm. About a 2p coin or less.',
+                Art.sizeS),
+            HelpItem('Medium',
+                '3 to 8 cm. Bigger than a coin, up to about the width of '
+                    'your fist.',
+                Art.sizeM),
+            HelpItem('Large',
+                '8 to 15 cm. Wider than your fist, up to about a CD.',
+                Art.sizeL),
+            HelpItem('Very large',
+                'Over 15 cm. Wider than a CD, as big as a side plate or more.',
+                Art.sizeX),
+          ],
+        ),
+      'change' => const HelpInfo(
+          'Does it change colour when scratched or cut?',
+          'Many fungi stain a particular colour where the flesh is bruised, '
+              'and it can tell look-alikes apart. A fingernail scratch on the '
+              'stem or under the cap is enough, then wait a minute or two. '
+              'The change can be slow or faint, so skip if you are not sure. '
+              'Please do not pick one just to test it.',
+          [
+            HelpItem('No change', 'The flesh stays the same colour.',
+                Art.stainNone),
+            HelpItem('Turns yellow',
+                'A bright yellow stain. Some mushrooms do this slowly, and '
+                    'it can be strongest at the base of the stem.',
+                Art.stainYellow),
+            HelpItem('Turns red, pink or orange',
+                'A blush of red or pink, sometimes after a few minutes. '
+                    'Some also bleed a red or orange juice.',
+                Art.stainRed),
+            HelpItem('Turns blue or green',
+                'A blue or blue-green stain, often on pores or the cut '
+                    'flesh.',
+                Art.stainBlue),
+            HelpItem('Turns brown or black',
+                'The scratch darkens to brown, or goes black over time.',
+                Art.stainBrown),
+          ],
+        ),
+      'smell' => const HelpInfo(
+          'What does it smell like?',
+          'Give it one gentle sniff, ideally of the gills or a broken edge. '
+              'Never taste it, and wash your hands afterwards. Noses differ '
+              'and smells fade or grow stronger with age, so skip if you are '
+              'not sure.',
+          [
+            HelpItem('Little or none, or pleasantly mushroomy',
+                'The ordinary smell of a mushroom, or hardly anything.'),
+            HelpItem('Sweet, fruity, aniseed or almond',
+                'Apricot, aniseed, almond, coconut or a sweet perfume.'),
+            HelpItem('Mealy or radish',
+                'Like fresh flour or cucumber, or the sharp bite of a '
+                    'radish.'),
+            HelpItem('Unpleasant',
+                'Coal gas, soap, rotten cabbage, rubber, fish or something '
+                    'chemical.'),
+          ],
+        ),
+      'spore' => const HelpInfo(
+          'What colour is the spore print?',
+          'Spores fall from the gills or pores as a fine powder. Their colour '
+              'is one of the most reliable clues there is, but it takes a '
+              'cap home for a few hours. If you have not done one, skip this '
+              'question. A spore print never makes a mushroom safe to eat.',
+          [
+            HelpItem('White or cream', 'A pale print, easiest to see on dark '
+                'paper.'),
+            HelpItem('Pink or salmon', 'A soft pink or flesh colour.'),
+            HelpItem('Brown, rusty or olive',
+                'Anything from tan to rusty orange-brown to olive.'),
+            HelpItem('Purple-brown or black',
+                'Dark, easiest to see on white paper.'),
+            HelpItem('How to take a spore print',
+                'Only do this where picking is allowed, never on nature '
+                    'reserves or protected sites, and wash your hands after.',
+                Art.sporePrint),
+            HelpItem('1. Choose a mature cap',
+                'Gills or pores open and a little dusty, not rotten.'),
+            HelpItem('2. Cut off the stem',
+                'Trim it level with the underside so the cap lies flat.'),
+            HelpItem('3. Lay it gills down',
+                'On paper that is half white and half black, such as white '
+                    'paper with a strip of dark card.'),
+            HelpItem('4. Cover it and wait',
+                'A bowl over the top keeps the air still. Leave it for 2 to '
+                    '6 hours, or overnight.'),
+            HelpItem('5. Lift and read the colour',
+                'Raise the cap slowly. Pale prints show on the dark half, '
+                    'dark ones on the white half. Note the colour, then '
+                    'bin or compost the cap. Do not eat it.'),
+          ],
+        ),
       _ => const HelpInfo(
           'What is it growing on?',
           'Look at what is directly under or around it.',
@@ -229,6 +329,13 @@ const glossary = <HelpItem>[
       'A tough or leathery shelf growing out of wood, usually with pores '
           'underneath.'),
   HelpItem('Crust', 'A flat fungus spread across the surface of wood.'),
+  HelpItem('Spore print',
+      'The colour of the spores, found by leaving a cap gills down on paper '
+          'for a few hours. See the help on the spore print question.',
+      Art.sporePrint),
+  HelpItem('Staining',
+      'A colour change in the flesh when it is bruised, scratched or cut.',
+      Art.stainYellow),
   HelpItem('Fruiting body',
       'The part you see above ground. The main fungus is a network of fine '
           'threads hidden in the soil or wood.'),

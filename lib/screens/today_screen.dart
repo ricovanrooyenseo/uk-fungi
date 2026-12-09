@@ -11,6 +11,7 @@ import '../today_picks.dart';
 import '../widgets.dart';
 import 'coming_up_screen.dart';
 import 'compare_screen.dart';
+import 'life_list_screen.dart';
 import 'species_screen.dart';
 
 /// A short, calm page: up to three species in season now.
@@ -75,23 +76,24 @@ class TodayScreen extends ConsumerWidget {
                 picks.isEmpty ? 'Quiet month' : 'Worth looking for',
                 style: serif(text.headlineMedium),
               ),
-              const SizedBox(height: 4),
-              Text(
-                dated < picks.length
-                    ? (dated == 0
-                        ? 'No recorded season this month, so these are common '
-                            'species to look out for.'
-                        : 'Only $dated ${dated == 1 ? 'has' : 'have'} a recorded '
-                            'season this month. The rest are species we have not '
-                            'dated yet.')
-                    : (habitat.isEmpty
-                        ? 'Up to three. No pressure.'
-                        : 'Up to three, leaning towards ${habitat.toLowerCase()}.'),
-                style: text.bodyLarge?.copyWith(color: scheme.onSurfaceVariant),
-              ),
+              // Only said when something needs explaining. No filler line.
+              if (dated < picks.length) ...[
+                const SizedBox(height: 4),
+                Text(
+                  dated == 0
+                      ? 'No recorded season this month, so these are common '
+                          'species to look out for.'
+                      : 'Only $dated ${dated == 1 ? 'has' : 'have'} a recorded '
+                          'season this month. The rest are species we have not '
+                          'dated yet.',
+                  style: text.bodyLarge?.copyWith(color: scheme.onSurfaceVariant),
+                ),
+              ],
             ],
           ),
         ),
+        const SizedBox(height: 14),
+        const FadeSlideIn(index: 1, child: LifeListStrip()),
         const SizedBox(height: 14),
         FadeSlideIn(
           index: 1,

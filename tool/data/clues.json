@@ -1,0 +1,4519 @@
+{
+ "Trametes versicolor": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Hypholoma fasciculare": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "U"
+  ]
+ },
+ "Xylaria hypoxylon": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Stereum hirsutum": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Auricularia auricula-judae": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Fomitopsis betulina": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Amanita muscaria": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Laccaria laccata": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Rhytisma acerinum": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Amanita rubescens": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "R"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Russula ochroleuca": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Daedaleopsis confragosa": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "R"
+  ],
+  "smell": []
+ },
+ "Daldinia concentrica": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Cuphophyllus virgineus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Paxillus involutus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "K"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Mycena galericulata": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Coprinellus micaceus": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Scleroderma citrinum": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Coprinus comatus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Clitocybe nebularis": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "S",
+   "U"
+  ]
+ },
+ "Lycoperdon perlatum": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Gliophorus psittacinus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Rhodocollybia butyracea": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Cuphophyllus pratensis": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Pluteus cervinus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "P"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Armillaria mellea": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Hygrocybe conica": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "K"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Apioperdon pyriforme": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Phallus impudicus": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Laccaria amethystina": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Nectria cinnabarina": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Cerioporus squamosus": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Bjerkandera adusta": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Xerocomellus chrysenteron": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N",
+   "B"
+  ],
+  "smell": []
+ },
+ "Tremella mesenterica": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Laetiporus sulphureus": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Mycena galopus": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Dacrymyces stillatus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Calocera viscosa": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Gymnopus dryophilus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Leccinum scabrum": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N",
+   "K"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Lepista nuda": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "P"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Hygrophoropsis aurantiaca": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Hygrocybe chlorophana": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Hygrocybe coccinea": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Boletus edulis": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Mycena pura": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Ganoderma adspersum": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [],
+  "change": [
+   "K"
+  ],
+  "smell": []
+ },
+ "Imleria badia": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "B"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Stereum rugosum": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "R"
+  ],
+  "smell": []
+ },
+ "Amanita citrina": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Russula adusta": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "K"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Lactarius quietus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Tubaria furfuracea": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Schizopora paradoxa": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Russula cyanoxantha": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Collybiopsis peronata": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Cantharellus cibarius": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Amanita fulva": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Bolbitius titubans": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Flammulina velutipes": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Paralepista flaccida": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Russula atropurpurea": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Fistulina hepatica": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "R"
+  ],
+  "smell": []
+ },
+ "Hypoxylon fragiforme": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Pleurotus ostreatus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "S"
+  ]
+ },
+ "Oudemansiella mucida": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Gymnopilus penetrans": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Hypoxylon fuscum": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Jackrogersella multiformis": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Tricholomopsis rutilans": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Rickenella fibula": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Meripilus giganteus": {
+  "size": [
+   "X"
+  ],
+  "spore": [],
+  "change": [
+   "K"
+  ],
+  "smell": []
+ },
+ "Lactarius tabidus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N",
+   "Y"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Cystoderma amianthinum": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Lactarius turpis": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "K"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Chondrostereum purpureum": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Clavulinopsis helvola": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Crepidotus variabilis": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Trametes gibbosa": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Heterobasidion annosum": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Inocybe geophylla": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Calocera cornea": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Hygrocybe ceracea": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Coprinopsis atramentaria": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Marasmius oreades": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Hymenopellis radicata": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Mycena vitilis": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Diatrype stigma": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Chlorophyllum rhacodes": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "R"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Candolleomyces candolleanus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Coprinellus disseminatus": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Macrolepiota procera": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Exidia glandulosa": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Ascocoryne sarcoides": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Protostropharia semiglobata": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Parasola plicatilis": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Xylaria polymorpha": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Gymnopus confluens": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Chlorociboria aeruginascens": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Fomes fomentarius": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Byssomerulius corium": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Russula nobilis": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Clitocybe fragrans": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Hebeloma crustuliniforme": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Entoloma conferendum": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "P"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Lepiota cristata": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Lactarius blennius": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Suillus grevillei": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Marasmius rotula": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Rhodocollybia maculata": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Mycena inclinata": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Kuehneromyces mutabilis": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Mycena arcangeliana": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Hygrocybe punicea": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Clavulinopsis corniculata": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Mycena filopes": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Clitopilus prunulus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "P"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Lacrymaria lacrymabunda": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Lactarius subdulcis": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Xylodon sambuci": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Psathyrella piluliformis": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Polyporus leptocephalus": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Pholiota squarrosa": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Collybiopsis ramealis": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Clavulina coralloides": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Hygrocybe reidii": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Mycena leptocephala": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Hygrocybe insipida": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Agaricus campestris": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N",
+   "R"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Hygrocybe quieta": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Lycoperdon nigrescens": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Ganoderma applanatum": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [],
+  "change": [
+   "K"
+  ],
+  "smell": []
+ },
+ "Mycena epipterygia": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Russula fellea": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Russula betularum": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Panaeolus papilionaceus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Phlebia radiata": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Crepidotus mollis": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Trichaptum abietinum": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Stereum gausapatum": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "R"
+  ],
+  "smell": []
+ },
+ "Kretzschmaria deusta": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Mycena haematopus": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "R"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Gliophorus laetus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Gliophorus irrigatus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Hymenochaete rubiginosa": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Hydnum repandum": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "N",
+   "Y"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Phaeolus schweinitzii": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Mycena polygramma": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Exidia nucleata": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Calocybe gambosa": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Infundibulicybe geotropa": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "S"
+  ]
+ },
+ "Lactarius glyciosmus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Tricholoma fulvum": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Porpolomopsis calyptriformis": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Russula fragilis": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Aleuria aurantia": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Exidia thuretiana": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Lactarius rufus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Xerocomus subtomentosus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N",
+   "B"
+  ],
+  "smell": []
+ },
+ "Suillus luteus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Phloeomana speirea": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Geastrum triplex": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Gymnopus fusipes": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Crepidotus cesatii": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Chalciporus piperatus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Lycoperdon excipuliforme": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Clitocybe rivulosa": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Infundibulicybe gibba": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "S"
+  ]
+ },
+ "Megacollybia platyphylla": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Clavulina rugosa": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Mycena tenerrima": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Psilocybe semilanceata": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "B"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Coprinopsis lagopus": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Auricularia mesenterica": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Agaricus sylvaticus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "R"
+  ],
+  "smell": [
+   "N",
+   "S"
+  ]
+ },
+ "Russula vesca": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Panellus stipticus": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Clavulina cinerea": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Lactarius torminosus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Suillus bovinus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Lycoperdon pratense": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Atheniella flavoalba": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Entoloma rhodopolium": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "P"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M",
+   "U"
+  ]
+ },
+ "Cyanosporus caesius": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "B"
+  ],
+  "smell": []
+ },
+ "Psathyrella corrugis": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Gymnopus androsaceus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Pluteus salicinus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "P"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Amanita excelsa": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "M"
+  ]
+ },
+ "Leccinum versipelle": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "K"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Scutellinia scutellata": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Inonotus hispidus": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Amaropostia stiptica": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Russula sardonia": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Picipes badius": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Amanita phalloides": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "S",
+   "U"
+  ]
+ },
+ "Mycena sanguinolenta": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "R"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Inocybe lilacina": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Russula emetica": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "S"
+  ]
+ },
+ "Cuphophyllus russocoriaceus": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Mensularia radiata": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Armillaria gallica": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Clitocybe odora": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Pseudosperma rimosum": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Agaricus arvensis": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "Y"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Mutinus caninus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Lactarius pyrogalus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N",
+   "Y"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Clavaria fragilis": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Coprinopsis picacea": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Russula claroflava": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Daedalea quercina": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Clavulinopsis fusiformis": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Agaricus xanthodermus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "Y"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Calvatia gigantea": {
+  "size": [
+   "X"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Volvopluteus gloiocephalus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "P"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Stereum sanguinolentum": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "R"
+  ],
+  "smell": []
+ },
+ "Lyophyllum decastes": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [],
+  "smell": []
+ },
+ "Stropharia aeruginosa": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Rickenella swartzii": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Schizophyllum commune": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Clavulinopsis luteoalba": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Baeospora myosura": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Lactarius vietus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "K"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Phaeotremella foliacea": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Amanita vaginata": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Tricholoma sulphureum": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Lactarius deliciosus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "B"
+  ],
+  "smell": [
+   "N",
+   "S"
+  ]
+ },
+ "Mycena acicula": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Laccaria proxima": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Tricholoma terreum": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "M"
+  ]
+ },
+ "Mycena aetites": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Craterellus tubaeformis": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "S"
+  ]
+ },
+ "Hebeloma mesophaeum": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Plicatura crispa": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Lentinus brumalis": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Lactarius camphoratus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Bovista plumbea": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Hygrocybe glutinipes": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Scleroderma areolatum": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Sparassis crispa": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Galerina marginata": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "M"
+  ]
+ },
+ "Lactarius pubescens": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Grifola frondosa": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Clitocybe vibecina": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Lactarius deterrimus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "B"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Stereum subtomentosum": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "Y"
+  ],
+  "smell": []
+ },
+ "Pholiota gummosa": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Russula xerampelina": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N",
+   "K"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Coniophora puteana": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Hydnellum peckii": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "R"
+  ],
+  "smell": []
+ },
+ "Thelephora terrestris": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Hygrocybe miniata": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Entoloma sericellum": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "P"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Pleurotus cornucopiae": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Lactifluus vellereus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Xerocomellus pruinatus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N",
+   "B"
+  ],
+  "smell": []
+ },
+ "Cortinarius hemitrichus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Rhodotus palmatus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "P"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Suillus variegatus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Sarcomyxa serotina": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Pseudoclitocybe cyathiformis": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Rugosomyces carneus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Agaricus sylvicola": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "Y"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Cortinarius anomalus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Stropharia caerulea": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N",
+   "B"
+  ],
+  "smell": []
+ },
+ "Entoloma sericeum": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "P"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Tricholoma ustale": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N",
+   "K"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Russula delica": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Macrolepiota mastoidea": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Abortiporus biennis": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "R"
+  ],
+  "smell": []
+ },
+ "Agrocybe praecox": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Ramaria stricta": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Psathyrella spadiceogrisea": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Trametes hirsuta": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Polyporus tuberaster": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Gloeophyllum sepiarium": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Russula foetens": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Panaeolus semiovatus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Hypholoma lateritium": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Echinoderma asperum": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Peziza badia": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Marasmius epiphyllus": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Clavaria fumosa": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Agaricus augustus": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "Y"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Chroogomphus rutilus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [],
+  "smell": []
+ },
+ "Pseudoinonotus dryadeus": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Mycena pelianthina": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Inocybe asterospora": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Lepista personata": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "P"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Bovista nigrescens": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Suillellus luridus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "B"
+  ],
+  "smell": []
+ },
+ "Armillaria ostoyae": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Tricholoma scalpturatum": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N",
+   "Y"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Conocybe tenera": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Russula caerulea": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Hygrophorus hypothejus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Tapinella atrotomentosa": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "K"
+  ],
+  "smell": []
+ },
+ "Bovistella utriformis": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Tubaria conspersa": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Gymnopus erythropus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Auriscalpium vulgare": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Xerocomellus porosporus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N",
+   "B"
+  ],
+  "smell": []
+ },
+ "Phellinus pomaceus": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Pleurotus dryinus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Terana coerulea": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Russula nitida": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Cyathus striatus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Hygrocybe acutoconica": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N",
+   "K"
+  ],
+  "smell": []
+ },
+ "Exidia recisa": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Leratiomyces ceres": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Macrocystidia cucumis": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "P"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M",
+   "U"
+  ]
+ },
+ "Lactarius chrysorrheus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "Y"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Amanita pantherina": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "M"
+  ]
+ },
+ "Lactarius aurantiacus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Hygrocybe intermedia": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Mycena crocata": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "R"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Russula rosea": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Suillus granulatus": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Agrocybe pediades": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Mycena capillaris": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Russula heterophylla": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Lactarius hepaticus": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Clavulinopsis laeticolor": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Phellinus igniarius": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Hypholoma capnoides": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Russula densifolia": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "R",
+   "K"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Mycena stylobates": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Trametes ochracea": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Caloboletus radicans": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "B"
+  ],
+  "smell": []
+ },
+ "Lepiota castanea": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "U"
+  ]
+ },
+ "Rhizomarasmius setosus": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Lycoperdon lividum": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Pseudoboletus parasiticus": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Coprinellus domesticus": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Lepista sordida": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "P"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "S"
+  ]
+ },
+ "Russula velenovskyi": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Hygrocybe splendidissima": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Hydnum rufescens": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Resupinatus applicatus": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Craterellus cornucopioides": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "S"
+  ]
+ },
+ "Tricholoma saponaceum": {
+  "size": [
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N",
+   "R",
+   "B"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Roridomyces roridus": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Coprinopsis nivea": {
+  "size": [
+   "S"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Crucibulum laeve": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Geastrum fimbriatum": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Morchella esculenta": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N"
+  ]
+ },
+ "Clathrus archeri": {
+  "size": [
+   "M"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "U"
+  ]
+ },
+ "Amanita virosa": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "S",
+   "U"
+  ]
+ },
+ "Psilocybe cyanescens": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "D"
+  ],
+  "change": [
+   "B"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Cortinarius rubellus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "M"
+  ]
+ },
+ "Hericium erinaceus": {
+  "size": [
+   "L",
+   "X"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Pholiotina rugosa": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "M"
+  ]
+ },
+ "Cortinarius orellanus": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "N",
+   "M"
+  ]
+ },
+ "Clitocybe dealbata": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Bisporella citrina": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Bulgaria inquinans": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Cordyceps militaris": {
+  "size": [
+   "S",
+   "M"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Entoloma sinuatum": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "P"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ },
+ "Helvella crispa": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [],
+  "change": [
+   "N"
+  ],
+  "smell": []
+ },
+ "Inocybe erubescens": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "N"
+  ],
+  "change": [
+   "N",
+   "R"
+  ],
+  "smell": [
+   "N",
+   "S"
+  ]
+ },
+ "Leotia lubrica": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Sarcoscypha austriaca": {
+  "size": [
+   "S"
+  ],
+  "spore": [],
+  "change": [],
+  "smell": []
+ },
+ "Tricholoma pardinum": {
+  "size": [
+   "M",
+   "L"
+  ],
+  "spore": [
+   "W"
+  ],
+  "change": [
+   "N"
+  ],
+  "smell": [
+   "M"
+  ]
+ }
+}

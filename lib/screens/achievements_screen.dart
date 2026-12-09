@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../achievements.dart';
 import '../theme.dart';
 import '../widgets.dart';
+import 'life_list_screen.dart';
 
 /// Quiet progress list. Next up first, then what you have done, then the rest.
 /// Nothing here can be lost, expires or counts days in a row.
@@ -34,6 +35,8 @@ class AchievementsScreen extends ConsumerWidget {
         const SizedBox(height: 10),
         ThinProgress(
             value: all.isEmpty ? 0 : unlocked.length / all.length),
+        const SizedBox(height: 16),
+        const LifeListStrip(),
         if (next.isNotEmpty) ...[
           const SizedBox(height: 24),
           const Overline('Next up'),

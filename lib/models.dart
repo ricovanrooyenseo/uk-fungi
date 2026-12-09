@@ -40,6 +40,10 @@ class Traits {
     this.ring = '?',
     this.cup = '?',
     this.on = const {},
+    this.size = const {},
+    this.spore = const {},
+    this.change = const {},
+    this.smell = const {},
   });
 
   final Set<String> cap;
@@ -50,6 +54,12 @@ class Traits {
   final String ring;
   final String cup;
   final Set<String> on;
+
+  // Extra clues. Empty means unknown, and unknown never rules a species out.
+  final Set<String> size; // S under 3 cm, M 3-8, L 8-15, X over 15
+  final Set<String> spore; // W white or cream, P pink, N brown, D dark
+  final Set<String> change; // N none, Y yellow, R red, B blue or green, K brown or black
+  final Set<String> smell; // N little or none, S sweet, M mealy, U unpleasant
 
   factory Traits.fromJson(Map<String, dynamic> j) {
     Set<String> set(String k) => ((j[k] as List?) ?? const []).cast<String>().toSet();
@@ -62,6 +72,10 @@ class Traits {
       ring: (j['ring'] as String?) ?? '?',
       cup: (j['cup'] as String?) ?? '?',
       on: set('on'),
+      size: set('size'),
+      spore: set('spore'),
+      change: set('change'),
+      smell: set('smell'),
     );
   }
 }

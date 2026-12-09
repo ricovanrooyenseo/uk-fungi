@@ -69,6 +69,35 @@ const _onOpts = [
   _Opt('D', 'Dung or compost'),
 ];
 
+const _sizeOpts = [
+  _Opt('S', 'Small (under 3 cm)'),
+  _Opt('M', 'Medium (3 to 8 cm)'),
+  _Opt('L', 'Large (8 to 15 cm)'),
+  _Opt('X', 'Very large (over 15 cm)'),
+];
+
+const _sporeOpts = [
+  _Opt('W', 'White or cream', [Color(0xFFF3EBD8)]),
+  _Opt('P', 'Pink or salmon', [Color(0xFFE2A495)]),
+  _Opt('N', 'Brown, rusty or olive', [Color(0xFF9B6A43)]),
+  _Opt('D', 'Purple-brown or black', [Color(0xFF3F3340)]),
+];
+
+const _changeOpts = [
+  _Opt('N', 'No change'),
+  _Opt('Y', 'Turns yellow', [Color(0xFFE3C21F)]),
+  _Opt('R', 'Turns red, pink or orange', [Color(0xFFD0453B)]),
+  _Opt('B', 'Turns blue or green', [Color(0xFF3B86B8)]),
+  _Opt('K', 'Turns brown or black', [Color(0xFF6B4A2E)]),
+];
+
+const _smellOpts = [
+  _Opt('N', 'Little or none, or pleasantly mushroomy'),
+  _Opt('S', 'Sweet, fruity, aniseed or almond'),
+  _Opt('M', 'Mealy (flour or cucumber) or radish'),
+  _Opt('U', 'Unpleasant (gas, soap, rotten, rubbery)'),
+];
+
 /// "What could this be?" A few taps narrow the list. It never names one answer.
 ///
 /// It uses only the app's own draft data: where you are, the broad shape, the
@@ -96,7 +125,13 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
     'gills': <String>{},
     'attach': <String>{},
     'on': <String>{},
+    'size': <String>{},
+    'spore': <String>{},
+    'change': <String>{},
+    'smell': <String>{},
   };
+  // Set once you ask for the extra clues, so the main questions stay short.
+  bool _extras = false;
   String _ring = ''; // '', '1' or '0'
   String _cup = '';
 
@@ -171,6 +206,10 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
         pick('gills', t.gills, applicable: hasGills) &&
         pick('attach', t.attach, applicable: hasGills && capStem) &&
         pick('on', t.on) &&
+        pick('size', t.size) &&
+        pick('spore', t.spore, applicable: capStem) &&
+        pick('change', t.change) &&
+        pick('smell', t.smell) &&
         flag('ring', _ring, t.ring) &&
         flag('cup', _cup, t.cup);
   }
@@ -227,6 +266,7 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
         }
         _ring = '';
         _cup = '';
+        _extras = false;
         _i = 0;
         _editing = false;
       });
@@ -275,8 +315,8 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
         ],
       );
 
-  /// The questions, in order. Some only appear after earlier answers.
-  List<String> get _steps {
+  /// The main questions, in order. Some only appear after earlier answers.
+  List<String> get _coreSteps {
     final gillsMatter =
         _sel['under']!.isEmpty || _sel['under']!.contains('G');
     return [
@@ -292,6 +332,32 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
       if (_capQuestions) 'cup',
       'on',
     ];
+  }
+
+  /// Optional extra clues, asked only after "Add more clues". The spore print
+  /// is last because it takes hours.
+  List<String> get _extraSteps {
+    final poreOrGill = _sel['under']!.isEmpty ||
+        _sel['under']!.contains('G') ||
+        _sel['under']!.contains('P');
+    return [
+      'size',
+      'change',
+      'smell',
+      if (_capQuestions && poreOrGill) 'spore',
+    ];
+  }
+
+  List<String> get _steps => [..._coreSteps, if (_extras) ..._extraSteps];
+
+  /// Moves on to the extra clues from the results.
+  void _addExtras() {
+    final first = _coreSteps.length;
+    setState(() {
+      _extras = true;
+      _editing = false;
+    });
+    _go(first);
   }
 
   /// True while changing one answer from the results, so the next tap or
@@ -340,6 +406,15 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
             ? null
             : (_cup == '1' ? 'Sack, cup or bulb at base' : 'No cup at base'),
         'on' => _sel['on']!.isEmpty ? null : 'On: ${_join('on', _onOpts)}',
+        'size' => _sel['size']!.isEmpty ? null : 'Size: ${_join('size', _sizeOpts)}',
+        'spore' => _sel['spore']!.isEmpty
+            ? null
+            : 'Spore print: ${_join('spore', _sporeOpts)}',
+        'change' => _sel['change']!.isEmpty
+            ? null
+            : 'Colour change: ${_join('change', _changeOpts)}',
+        'smell' =>
+          _sel['smell']!.isEmpty ? null : 'Smell: ${_join('smell', _smellOpts)}',
         _ => null,
       };
 
@@ -354,6 +429,10 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
         'attach' => 'How do the gills meet the stem?',
         'ring' => 'Is there a ring on the stem?',
         'cup' => 'Is there a sack, cup or bulb at the base?',
+        'size' => 'How wide is it?',
+        'change' => 'Does it change colour when scratched or cut?',
+        'smell' => 'What does it smell like?',
+        'spore' => 'What colour is the spore print?',
         _ => 'What is it growing on?',
       };
 
@@ -366,6 +445,13 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
         'ring' => 'Tap one and it moves on. Rings can fall off or be missed, so skip if unsure.',
         'cup' => 'Tap one and it moves on. The base may be hidden below the soil, so photograph first.',
         'when' => 'Tap one to move on.',
+        'size' => 'Measure across the widest part. Pick every size that could fit.',
+        'change' =>
+          'A fingernail scratch on the stem or under the cap is enough. Wait a minute or two. Skip if unsure.',
+        'smell' =>
+          'A gentle sniff only. Never taste it, and wash your hands after. Smell is personal, so skip if unsure.',
+        'spore' =>
+          'Needs the cap taken home for a few hours. Tap the ? for how. Skip this if you have not done one.',
         _ => null,
       };
 
@@ -453,6 +539,14 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
           no: 'No',
           onChanged: (v) => _cup = v,
         );
+      case 'size':
+        return _chips('size', _sizeOpts);
+      case 'change':
+        return _chips('change', _changeOpts);
+      case 'smell':
+        return _chips('smell', _smellOpts);
+      case 'spore':
+        return _chips('spore', _sporeOpts);
       default:
         return _chips('on', _onOpts);
     }
@@ -537,7 +631,10 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
                       ),
                       const SizedBox(height: 8),
                       Text(
-                        'Question ${idx + 1} of ${steps.length}',
+                        idx >= _coreSteps.length
+                            ? 'Extra clue ${idx - _coreSteps.length + 1} of '
+                                '${steps.length - _coreSteps.length}'
+                            : 'Question ${idx + 1} of ${_coreSteps.length}',
                         style: text.labelMedium
                             ?.copyWith(color: scheme.onSurfaceVariant),
                       ),
@@ -681,6 +778,21 @@ class _IdentifyScreenState extends ConsumerState<IdentifyScreen> {
         ),
         const SizedBox(height: 20),
         _Summary(count: matches.length, risky: risky),
+        if (!_extras) ...[
+          const SizedBox(height: 10),
+          OutlinedButton.icon(
+            onPressed: _addExtras,
+            icon: const Icon(Icons.tune_rounded, size: 18),
+            label: const Text('Narrow it down with extra clues'),
+          ),
+          Padding(
+            padding: const EdgeInsets.only(top: 4, left: 4),
+            child: Text(
+              'Size, colour change, smell and spore print. All optional.',
+              style: text.bodySmall?.copyWith(color: scheme.onSurfaceVariant),
+            ),
+          ),
+        ],
         const SizedBox(height: 12),
         if (matches.isEmpty)
           Text(

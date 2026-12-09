@@ -32,7 +32,7 @@ class FungiApp extends ConsumerWidget {
     final highContrast = ref.watch(highContrastProvider);
     final comfort = ref.watch(comfortProvider);
     return MaterialApp(
-      title: 'UK Fungi',
+      title: 'Hollowcap',
       debugShowCheckedModeBanner: false,
       theme: buildTheme(Brightness.light,
           highContrast: highContrast, comfort: comfort),

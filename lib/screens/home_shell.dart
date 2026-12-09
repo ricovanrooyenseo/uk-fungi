@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../hollowcap_logo.dart';
 import '../motion.dart';
 import '../providers.dart';
 import '../theme.dart';
@@ -34,9 +35,10 @@ class _HomeShellState extends ConsumerState<HomeShell> {
         backgroundColor: Colors.transparent,
         surfaceTintColor: Colors.transparent,
         scrolledUnderElevation: 0,
-        title: Text(
-          'UK Fungi',
-          style: serif(TextStyle(color: scheme.primary, fontSize: 22)),
+        title: const FittedBox(
+          fit: BoxFit.scaleDown,
+          alignment: Alignment.centerLeft,
+          child: HollowcapLockup(),
         ),
         actions: [
           IconButton(

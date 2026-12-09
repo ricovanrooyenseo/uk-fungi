@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../hollowcap_logo.dart';
 import '../motion.dart';
 import '../providers.dart';
 import '../settings.dart';
@@ -179,22 +180,30 @@ class _WelcomePage extends StatelessWidget {
     final text = Theme.of(context).textTheme;
     return _PageFrame(
       children: [
-        const SizedBox(height: 24),
+        const SizedBox(height: 16),
+        const Center(
+          child: Sway(child: HollowcapMark(size: 120)),
+        ),
+        const SizedBox(height: 10),
         Center(
-          child: Sway(
-            child: Container(
-              width: 112,
-              height: 112,
-              decoration: BoxDecoration(
-                color: scheme.primaryContainer,
-                shape: BoxShape.circle,
-              ),
-              child: Icon(Icons.forest_rounded,
-                  size: 60, color: scheme.onPrimaryContainer),
+          child: Text('Hollowcap',
+              style: serif(text.displaySmall?.copyWith(
+                color: scheme.primary,
+                height: 1.0,
+              ))),
+        ),
+        const SizedBox(height: 6),
+        Center(
+          child: Text(
+            'UK FUNGI',
+            style: text.labelMedium?.copyWith(
+              color: ochreOf(context),
+              letterSpacing: 3,
+              fontWeight: FontWeight.w600,
             ),
           ),
         ),
-        const SizedBox(height: 32),
+        const SizedBox(height: 28),
         Text('A quiet checklist\nfor UK fungi',
             style: serif(text.displaySmall?.copyWith(
               color: scheme.primary,

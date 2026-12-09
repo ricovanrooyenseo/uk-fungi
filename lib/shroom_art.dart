@@ -23,6 +23,16 @@ enum Art {
   cupYes,
   cupNo,
   anatomy,
+  sizeS,
+  sizeM,
+  sizeL,
+  sizeX,
+  sporePrint,
+  stainNone,
+  stainYellow,
+  stainRed,
+  stainBlue,
+  stainBrown,
 }
 
 class ShroomArt extends StatelessWidget {
@@ -289,6 +299,65 @@ class _ArtPainter extends CustomPainter {
     _ground();
   }
 
+  /// Four circles that grow in size, with the [n]th one picked out.
+  void _sizeLadder(int n) {
+    const radii = [4.5, 8.0, 12.0, 16.5];
+    var x = 3.0;
+    for (var i = 0; i < 4; i++) {
+      final r = radii[i];
+      final c = Offset(_x(x + r), _y(66));
+      final on = i == n;
+      _c.drawCircle(c, _x(r), _fill(fill, on ? 160 : 24));
+      _c.drawCircle(
+          c, _x(r), _stroke..color = line.withAlpha(on ? 230 : 110));
+      x += r * 2 + 4;
+    }
+    _c.drawLine(Offset(_x(6), _y(88)), Offset(_x(94), _y(88)),
+        _stroke..color = line.withAlpha(90));
+  }
+
+  /// A cap lying gills down on paper that is half white and half dark, with the
+  /// print it leaves behind.
+  void _sporePrint() {
+    const paper = Rect.fromLTRB(10, 22, 90, 78);
+    final left = Rect.fromLTRB(_x(paper.left), _y(paper.top), _x(50), _y(paper.bottom));
+    final right = Rect.fromLTRB(_x(50), _y(paper.top), _x(paper.right), _y(paper.bottom));
+    _c.drawRect(left, Paint()..color = const Color(0xFFF4F1E8));
+    _c.drawRect(right, Paint()..color = const Color(0xFF3B3B3B));
+    final c = Offset(_x(50), _y(50));
+    final p = Paint()
+      ..color = const Color(0xFFC08C62).withAlpha(190)
+      ..strokeWidth = _x(2.2)
+      ..strokeCap = StrokeCap.round;
+    for (var i = 0; i < 20; i++) {
+      final a = i * math.pi * 2 / 20;
+      _c.drawLine(c + Offset(math.cos(a), math.sin(a)) * _x(6),
+          c + Offset(math.cos(a), math.sin(a)) * _x(22), p);
+    }
+    _c.drawRect(
+        Rect.fromLTRB(_x(paper.left), _y(paper.top), _x(paper.right), _y(paper.bottom)),
+        _stroke);
+  }
+
+  /// A cap and stem scratched or cut, with a patch of [colour] where the flesh
+  /// changed. Null means no change.
+  void _stained(Color? colour) {
+    _stem(50);
+    _shape(_domed());
+    if (colour != null) {
+      _c.drawOval(
+          Rect.fromLTRB(_x(43), _y(58), _x(57), _y(84)), _fill(colour, 220));
+      _c.drawLine(
+          Offset(_x(26), _y(40)),
+          Offset(_x(40), _y(30)),
+          Paint()
+            ..color = colour.withAlpha(230)
+            ..strokeWidth = _x(5)
+            ..strokeCap = StrokeCap.round);
+    }
+    _ground();
+  }
+
   @override
   void paint(Canvas canvas, Size size) {
     _c = canvas;
@@ -330,6 +399,26 @@ class _ArtPainter extends CustomPainter {
         _cup(false);
       case Art.anatomy:
         _anatomy();
+      case Art.sizeS:
+        _sizeLadder(0);
+      case Art.sizeM:
+        _sizeLadder(1);
+      case Art.sizeL:
+        _sizeLadder(2);
+      case Art.sizeX:
+        _sizeLadder(3);
+      case Art.sporePrint:
+        _sporePrint();
+      case Art.stainNone:
+        _stained(null);
+      case Art.stainYellow:
+        _stained(const Color(0xFFE3C21F));
+      case Art.stainRed:
+        _stained(const Color(0xFFD0453B));
+      case Art.stainBlue:
+        _stained(const Color(0xFF3B86B8));
+      case Art.stainBrown:
+        _stained(const Color(0xFF6B4A2E));
     }
   }
 
